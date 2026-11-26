@@ -13,9 +13,6 @@
       document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230c1b2e'/%3E%3Ctext x='20' y='26' font-family='Georgia, serif' font-size='17' fill='%23ffffff' text-anchor='middle'%3ELg%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Gentium+Book+Plus:wght@400;700&display=swap">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
 
@@ -24,33 +21,25 @@
 
   <div class="content-area">
     <main id="main">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="eyebrow">Vocabulario</p>
-          <h1>Vocabulario</h1>
-          <p>Escolle a materia. No latín podes ver só o vocabulario ata o teu curso.</p>
-        </header>
-        <div class="subject-grid page-body">
-          <div class="glass-card subject-card latin">
-            <p class="kicker">Materia</p>
-            <h2>Latín</h2>
-            <ul>
-              <li><a href="./latin/?curso=4ESO">Ata 4.º ESO</a><span>textos de 4.º</span></li>
-              <li><a href="./latin/?curso=1BAC">Ata 1.º BAC</a><span>Latín I</span></li>
-              <li><a href="./latin/?curso=2BAC">Ata 2.º BAC</a><span>Fedro e Eutropio</span></li>
-            </ul>
-            <a class="btn btn-latin btn-small" href="./latin/">Abrir</a>
-          </div>
-          <div class="glass-card subject-card greek">
-            <p class="kicker">Materia</p>
-            <h2>Grego</h2>
-            <ul>
-              <li><a href="./grego/">Léxico dos textos</a><span>Grego I e II</span></li>
-              <li><a href="./grego/vocabulario_grego.pdf">Versión para imprimir</a><span>PDF</span></li>
-            </ul>
-            <a class="btn btn-greek btn-small" href="./grego/">Abrir</a>
-          </div>
-        </div>
+      <h1 class="page-title">Vocabulario</h1>
+      <p class="page-intro">Escolle a materia. No latín podes ver só o vocabulario ata o teu curso.</p>
+      <div class="cols">
+        <section>
+          <h2 class="section-title subject-latin">Latín</h2>
+          <ul class="links">
+            <li><a href="./latin/">Todo o vocabulario</a></li>
+            <li><a href="./latin/?curso=4ESO">Ata 4.º ESO</a> <span class="desc">— textos de 4.º</span></li>
+            <li><a href="./latin/?curso=1BAC">Ata 1.º BAC</a> <span class="desc">— Latín I</span></li>
+            <li><a href="./latin/?curso=2BAC">Ata 2.º BAC</a> <span class="desc">— Fedro e Eutropio</span></li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="section-title subject-greek">Grego</h2>
+          <ul class="links">
+            <li><a href="./grego/">Léxico dos textos</a> <span class="desc">— Grego I e II</span></li>
+            <li><a href="./grego/vocabulario_grego.pdf">Versión en PDF</a></li>
+          </ul>
+        </section>
       </div>
     </main>
 
