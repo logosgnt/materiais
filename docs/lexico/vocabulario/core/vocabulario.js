@@ -173,6 +173,29 @@ function update() {
   if (state.letra) list = list.filter(e => e.initial === state.letra);
 
   render(list, Boolean(q), base.length);
+
+  // Se non aparece no curso escollido, avisar de que está noutro posterior
+  if (q && state.curso && list.length === 0) {
+    const fora = data.filter(e => !inCurso(e) && score(e, q, qAlt) > 0);
+    if (fora.length) {
+      results.innerHTML = "";
+      const p = document.createElement("p");
+      p.className = "empty";
+      const cursos = [...new Set(fora.map(e => cursoLabel(e.curso)))].join(", ");
+      p.append(`«${state.q}» non está no vocabulario ata ${cursoLabel(state.curso)}. Aparece en ${cursos}. `);
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "link-btn";
+      btn.textContent = "Ver en todos os cursos";
+      btn.addEventListener("click", () => {
+        state.curso = "";
+        markCursos();
+        update();
+      });
+      p.appendChild(btn);
+      results.appendChild(p);
+    }
+  }
   syncUrl();
 }
 

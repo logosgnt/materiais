@@ -2,5444 +2,7050 @@
 
 ## A
 
-- a, ab + abl.: de, desde; por (c. axente).
+- a, ab + abl.: de, desde; por (c. axente). [4ESO]
 
-- abacta: ver abigo
+- abacta: ver abigo [1BAC]
 
-- abduco, abducis, abducere, abduxi, abductum: levar fóra, sacar
+- abduco, abducis, abducere, abduxi, abductum: levar fóra, sacar [1BAC]
 
-- abduxi: ver abduco
+- abduxi: ver abduco [1BAC]
 
-- abegi: ver abigo
+- abegi: ver abigo [1BAC]
 
-- abeo, abire, abii: marchar, partir, irse
+- abeo, abire, abii: marchar, partir, irse [1BAC]
 
-- abfero: ver affero
+- abfero: ver affero [1BAC]
 
-- abhinc: hai /X/ anos, desde hai /X/ anos
+- abhinc: hai /X/ anos, desde hai /X/ anos [1BAC]
 
-- abhorreo, abhorrere, abhorrui: odiar, aborrecer, discrepar
+- abhorreo, abhorrere, abhorrui: odiar, aborrecer, discrepar [1BAC]
 
-- abi: = abii
+- abi: = abii [1BAC]
 
-- abicio, abicere, abieci, abiectum: tirar, bater, lanzar
+- abicio, abicere, abieci, abiectum: tirar, bater, lanzar [1BAC]
 
-- abigo, abigis, abigere, abegi: botar, tirar
+- abigo, abigis, abigere, abegi: botar, tirar [1BAC]
 
-- abnuo, -uis, -ere, abnui: menear a cabeza, dicir que non,repeler
+- abnuo, -uis, -ere, abnui: menear a cabeza, dicir que non,repeler [1BAC]
 
-- abripio, -ere, -ui, -ptum: arrincar, arrebatar, apartar á forza.
+- aboleo, -ere, -evi, -itum: abolir, borrar, destruír [2BAC]
 
-- abrumpo, abrumpere, abrupi, abruptum: desgarrar, resgar
+- abripio, -ere, -ui, -ptum: arrincar, arrebatar, apartar á forza. [1BAC]
 
-- absens, absentis: ausente
+- abrumpo, abrumpere, abrupi, abruptum: desgarrar, resgar [1BAC]
 
-- abstineo, abstines, abstinere, abstinui: absterse
+- absens, absentis: ausente [1BAC]
 
-- abstuli: ver aufero
+- abstineo, abstines, abstinere, abstinui: absterse [1BAC]
 
-- absum, abesse, afui: estar ausente, estar fóra
+- abstuli: ver aufero [1BAC]
 
-- absurdus, absurda, absurdum: absurdo, ilóxico
+- absum, abesse, afui: estar ausente, estar fóra [4ESO]
 
-- ac: e
+- absurdus, absurda, absurdum: absurdo, ilóxico [1BAC]
 
-- accensus, accensa, accensum: inflamado, afervoado
+- ac: e [1BAC]
 
-- accepi: ver accipio
+- accedo, -ere, -cessi, -cessum: achegarse [2BAC]
 
-- acceptus: ver accipio
+- accensus, accensa, accensum: inflamado, afervoado [1BAC]
 
-- Accerronia, Accerroniae: Acerronia (nome propio)
+- accepi: ver accipio [1BAC]
 
-- accido, accidere, accidi: suceder
+- acceptus: ver accipio [1BAC]
 
-- accipio, accipere, accepi, acceptum: recibir, acoller
+- Accerronia, Accerroniae: Acerronia (nome propio) [1BAC]
 
-- accommodo, accommodare, accommodavi, accommodatum: adaptar
+- accido, accidere, accidi: suceder [4ESO]
 
-- accurrens, xen. accurrentis: ir correndo
+- accipio, accipere, accepi, acceptum: recibir, acoller [1BAC]
 
-- accurro, -is, -ere, accucurri, accursum: acudir, ir correndo
+- accommodo, accommodare, accommodavi, accommodatum: adaptar [1BAC]
 
-- accusatio, accusationis (f.): acusación
+- accurrens, xen. accurrentis: ir correndo [1BAC]
 
-- accusator, accusatoris (m.): acusador, fiscal
+- accurro, -is, -ere, accucurri, accursum: acudir, ir correndo [1BAC]
 
-- accuso, accusare, accusavi, accusatum: acusar
+- accusatio, accusationis (f.): acusación [1BAC]
 
-- acer, acris, acre: afervoado, entusiasmado
+- accusator, accusatoris (m.): acusador, fiscal [1BAC]
 
-- acetum, aceti (n.): vinagre
+- accuso, accusare, accusavi, accusatum: acusar [4ESO]
 
-- Acilius, Acilii: Acilio
+- acer, acris, acre: afervoado, entusiasmado [1BAC]
 
-- acriter: intensamente, vivamente
+- acerbitas, -atis (f.): dureza, amargura [2BAC]
 
-- actor, actoris (m.): actor
+- acerbus, -a, -um: verde, agre (sen madurar) [2BAC]
 
-- actus: ver ago
+- acetum, aceti (n.): vinagre [4ESO]
 
-- acutus, acuta, acutum: afiado, agudo
+- Achaia, -ae (f.): Acaia (Grecia) [2BAC]
 
-- ad + ac.: a, cara a, ata.
+- Achilles, -is (m.): Aquiles [2BAC]
 
-- ad convalescendum: para restablecerse
+- Achillia, -ae f.: Aquilia (nome de gladiadora) [4ESO]
 
-- ad praesens: polo momento
+- acies, -ei (f.): liña de batalla, tropa; batalla [2BAC]
 
-- ad vigilandum: para vixiar
+- Acilius, Acilii: Acilio [1BAC]
 
-- addere gradum: acelerar o paso, apresurar a marcha
+- acriter: intensamente, vivamente [4ESO]
 
-- addidi: ver addo
+- Actium, -ii (n.): Accio [2BAC]
 
-- addo, addere, addidi, additus: engadir, sumar
+- actor, actoris (m.): actor [1BAC]
+
+- actus: ver ago [4ESO]
+
+- acutus, acuta, acutum: afiado, agudo [1BAC]
+
+- ad + ac.: a, cara a, ata. [4ESO]
+
+- ad convalescendum: para restablecerse [1BAC]
+
+- ad praesens: polo momento [1BAC]
+
+- ad vigilandum: para vixiar [1BAC]
+
+- adclamo, -are, -avi, -atum: aclamar [2BAC]
+
+- addere gradum: acelerar o paso, apresurar a marcha [1BAC]
+
+- addidi: ver addo [1BAC]
+
+- addo, addere, addidi, additus: engadir, sumar [1BAC]
   1. addere gradum: acelerar o paso
 
-- adduco, -cere, adduxi, -ctum: levar, conducir, empuxar
+- adduco, -cere, adduxi, -ctum: levar, conducir, empuxar [1BAC]
 
-- adductus: ver adduco
+- adductus: ver adduco [1BAC]
 
-- adduxi: ver adduco
+- adduxi: ver adduco [1BAC]
 
-- ademptus, adempta, ademptum: arrancado, arrebatado
+- ademptus, adempta, ademptum: arrancado, arrebatado [1BAC]
 
-- adeo: de tal modo, tanto, tan
+- adeo: de tal modo, tanto, tan [1BAC]
   1. adeo, adire, adii: acudir, ir a
   2. tres adeo: até tres
 
-- adeptus: ver adipiscor
+- adeo, adis, adire, adii, aditum (irreg.): achegarse a, ir a [4ESO]
 
-- adest, adfui: ver adsum
+- adeptus: ver adipiscor [1BAC]
 
-- adfinis, adfinis (m.): parente
+- adest, adfui: ver adsum [4ESO]
 
-- adfinitas, -tatis: parentesco
+- adfinis, adfinis (m.): parente [1BAC]
 
-- adfore: ver ad_sum
+- adfinitas, -tatis: parentesco [1BAC]
 
-- adhibeo, adhibere, adhibui, adhibitum: aplicar
+- adfore: ver ad_sum [1BAC]
+
+- adgredior, -i, -gressus sum: achegarse; atacar; emprender [2BAC]
+
+- Adherbal, -alis (m.): Adérbal [2BAC]
+
+- adhibeo, adhibere, adhibui, adhibitum: aplicar [4ESO]
   1. preces adhibere: ofrecer preces
 
-- adhuc: até agora, aínda
+- adhuc: até agora, aínda [4ESO]
   1. usque adhuc: até agora
 
-- adibo: ver adeo
+- Adiabeni, -orum (m. pl.): adiabenos (pobo de Asiria); Adiabenicus: Adiabénico [2BAC]
 
-- adii: ver adeo
+- adibo: ver adeo [4ESO]
 
-- adipiscor, adipisci, adeptus sum: conseguir, obter
+- adicio, -ere, -ieci, -iectum: engadir [2BAC]
 
-- aditus, aditus (m.): acceso, entrada
+- adii: ver adeo [4ESO]
 
-- adiutor, adiutoris (m.): colaborador, axudante
+- adimo, -ere, -emi, -emptum: quitar, arrebatar [2BAC]
 
-- adiuvo, adiuvare, adiuvi, adiutum: axudar
+- adipiscor, adipisci, adeptus sum: conseguir, obter [1BAC]
 
-- adligo, adligare, adligavi, adligatum: atar, amarrar
+- aditus, aditus (m.): acceso, entrada [1BAC]
 
-- adlocutus, -a,: um ver adloquor
+- adiungo, -ere, -iunxi, -iunctum: unir, engadir [2BAC]
 
-- adloquor, adloqui, adlocutus sum: dirixir a palabra a
+- adiutor, adiutoris (m.): colaborador, axudante [1BAC]
 
-- administro, -trare, -travi, -tratum: administrar
+- adiuvo, adiuvare, adiuvi, adiutum: axudar [4ESO]
 
-- admiratio, admirationis (f.): admiración
+- adligo, adligare, adligavi, adligatum: atar, amarrar [1BAC]
 
-- admiror, admirari, admiratum sum: admirar
+- adlocutus, -a,: um ver adloquor [1BAC]
 
-- admisi: ver admitto
+- adloquor, adloqui, adlocutus sum: dirixir a palabra a [1BAC]
 
-- admitto, admittere, admisi, admissum: admitir
+- administratio, -onis (f.): goberno, administración [2BAC]
 
-- admoneo, admonere, admonui, admonitum: advertir, amoestar
+- administro, -trare, -travi, -tratum: administrar [1BAC]
 
-- adnitor, adniti, adnixus sum: esforzarse
+- admiratio, admirationis (f.): admiración [1BAC]
 
-- adoro, adorare, adoravi: adorar
+- admiror, admirari, admiratum sum: admirar [1BAC]
 
-- adpropinquo, 1ª: achegarse, aproximarse
+- admisi: ver admitto [1BAC]
 
-- adscendo: ver ascendo
+- admitto, admittere, admisi, admissum: admitir [1BAC]
 
-- adsideo, -es, -ere, assedi, assesum: asistir, socorrer; asediar
+- admodum (adv.): moi, totalmente [2BAC]
 
-- adsto, adstare, adstiti: estar de pé; estar presente; deterse
+- admoneo, admonere, admonui, admonitum: advertir, amoestar [1BAC]
 
-- adsum, adesse, adfui: estar presente, presentarse
+- adnitor, adniti, adnixus sum: esforzarse [1BAC]
 
-- adsumo, adsumis, adsumere, adsumpsi: asumir, acoller
+- adoptio, -onis (f.): adopción [2BAC]
 
-- adulatio, adulationis (f.): adulación
+- adopto, -are, -avi, -atum: adoptar [2BAC]
 
-- adulo, adulare: adular, louvar con intención
+- adoro, adorare, adoravi: adorar [1BAC]
 
-- aduncus, adunca, aduncum: curvo
+- adpeto, -ere, -ivi, -itum: tentar alcanzar; atacar [2BAC]
 
-- aduro, adurere, adussi, adustum: queimar
+- adpono, -ere, -posui, -positum: pór diante, servir (á mesa) [2BAC]
 
-- advenio, advenire, adveni: vir, chegar a
+- adpropinquo, 1ª: achegarse, aproximarse [1BAC]
 
-- adventus, adventus (m.): chegada
+- adscendo: ver ascendo [4ESO]
 
-- adversus: contra, frente a  (+ ac.)
+- adsentor, -ari, -atus sum: adular, dar a razón [2BAC]
 
-- adversus, adversa, adversum: hostil, adverso
+- adsertor, -oris (m.): defensor [2BAC]
 
-- advesperasco, -scis, scere: comezar a amencer
+- adsideo, -es, -ere, assedi, assesum: asistir, socorrer; asediar [1BAC]
 
-- aedificium, aedificii (n.): edificio
+- adsto, adstare, adstiti: estar de pé; estar presente; deterse [1BAC]
 
-- aedifico, aedificare, aedificavi, aedificatum: edificar
+- adsum, adesse, adfui: estar presente, presentarse [4ESO]
 
-- aedilis, -is: edil.
+- adsumo, adsumis, adsumere, adsumpsi: asumir, acoller [1BAC]
 
-- aeger, aegra, aegrum: enfermo
+- adsurgo, -ere, -surrexi: erguerse, pórse de pé [2BAC]
 
-- aegrotus, aegrota, aegrotum: enfermo
+- adtestor (attestor), -ari, -atus sum: confirmar, testemuñar [2BAC]
 
-- Aegyptius, -ia, -ium: exipcio
+- adversum, adversus (prep. + ac.): contra, fronte a [2BAC]
 
-- Aegyptus, -i: Exipto
+- adulatio, adulationis (f.): adulación [1BAC]
 
-- aeneus, aenea, aeneum: de bronce, de metal
+- adulescens, -entis (m.): mozo, adolescente [2BAC]
 
-- aeolius, -a, -um: Eolio, da Eolia
+- adulo, adulare: adular, louvar con intención [1BAC]
 
-- aequatus, aequata, aequatum: igualado, á par
+- aduncus, adunca, aduncum: curvo [1BAC]
 
-- aequo discrimine: a igual distancia
+- advocatus, -i (m.): avogado [2BAC]
 
-- aequor, aequoris (n.): mar, chaira
+- advolo, -are, -avi, -atum: voar cara a; botarse enriba, acudir rapidamente [2BAC]
 
-- aequus, aequa, aequum: igual, xusto, tranquilo
+- aduro, adurere, adussi, adustum: queimar [1BAC]
+
+- advenio, advenire, adveni: vir, chegar a [4ESO]
+
+- adventus, adventus (m.): chegada [1BAC]
+
+- adversus: contra, frente a  (+ ac.) [1BAC]
+
+- adversus, adversa, adversum: hostil, adverso [1BAC]
+
+- advesperasco, -scis, scere: comezar a amencer [1BAC]
+
+- aedificium, aedificii (n.): edificio [4ESO]
+
+- aedifico, aedificare, aedificavi, aedificatum: edificar [4ESO]
+
+- aedilis, -is: edil. [4ESO]
+
+- aeger, aegra, aegrum: enfermo [4ESO]
+
+- aegroto, -are: estar enfermo [2BAC]
+
+- aegrotus, aegrota, aegrotum: enfermo [1BAC]
+
+- Aegyptius, -ia, -ium: exipcio [4ESO]
+
+- Aegyptus, -i: Exipto [4ESO]
+
+- Aelius, -ii (m.): Elio [2BAC]
+
+- Aemilia, -ae f.: Emilia [4ESO]
+
+- Aemilius, -ii (m.): Emilio [2BAC]
+
+- aeneus, aenea, aeneum: de bronce, de metal [4ESO]
+
+- aeolius, -a, -um: Eolio, da Eolia [1BAC]
+
+- aequalis, -e: igual [2BAC]
+
+- aequatus, aequata, aequatum: igualado, á par [1BAC]
+
+- aeque (adv.): igualmente [2BAC]
+
+- Aequi, -orum (m. pl.): ecuos [2BAC]
+
+- aequitas, -atis (f.): equidade, xustiza [2BAC]
+
+- aequo discrimine: a igual distancia [1BAC]
+
+- aequor, aequoris (n.): mar, chaira [1BAC]
+
+- aequus, aequa, aequum: igual, xusto, tranquilo [1BAC]
   1. aequo animo: con serenidade
   2. aequo discrimine: a igual distancia
 
-- aer, aeris (m.): aire.
+- aer, aeris (m.): aire. [1BAC]
 
-- aerarius, -a, aerarum: de bronce, de cobre // do erario público
+- aerarium, -ii (n.): erario, tesouro público [2BAC]
 
-- aestas, aestatis (f.): verán
+- aerarius, -a, aerarum: de bronce, de cobre // do erario público [1BAC]
 
-- aestimo, -mare, -timavi, aestimatum: valorar, estimar, importar
+- Aesopus, -i (m.): Esopo (fabulista grego) [2BAC]
 
-- aestus, aestus (m.): calor
+- aestas, aestatis (f.): verán [1BAC]
 
-- aeternus, -a, -um: eterno
+- aestimo, -mare, -timavi, aestimatum: valorar, estimar, importar [1BAC]
 
-- aether, aetheris (m.): ceo, éter
+- aestus, aestus (m.): calor [1BAC]
 
-- Aethiops, Aethiopis: etíope, de Etiopía
+- aetas, -atis (f.): idade; época [2BAC]
 
-- afer, afra, afrum: negro, de África
+- aeternus, -a, -um: eterno [1BAC]
 
-- affectus, affecta, afffectum: provisto, dotado, disposto
+- aether, aetheris (m.): ceo, éter [1BAC]
 
-- affero, -ferre, -tuli, -latum: traer/levar noticia, anunciar
+- Aethiops, Aethiopis: etíope, de Etiopía [1BAC]
 
-- afficio, afficere, affeci, affectum: afectar, tratar
+- Aetoli, -orum (m. pl.): etolios [2BAC]
 
-- affinis, -e: limítrofe affigo, -is, -ere, ixi, -ixum -fixar, suxeitar, pegar, cravar
+- afer, afra, afrum: negro, de África [1BAC]
 
-- affirmo 1ª: afirmar, confirmar, dar por certo
+- Afer, Afri (m.): africano, cartaxinés; Afri: os africanos (cartaxineses) [2BAC]
 
-- affixus, affixa, affixum (affigo): fixado, pegado
+- affectus, affecta, afffectum: provisto, dotado, disposto [1BAC]
 
-- afflictus, -a, -um: arruinado, abatido
+- affero, -ferre, -tuli, -latum: traer/levar noticia, anunciar [1BAC]
 
-- affligo, affligere, afflixi, afflictum: golpear de Alexandría
+- afficio, afficere, affeci, affectum: afectar, tratar [1BAC]
 
-- affluo, affluere, affluxi: afluír, congregarse
+- affinis, -e: limítrofe affigo, -is, -ere, ixi, -ixum -fixar, suxeitar, pegar, cravar [1BAC]
 
-- afigo, afigere, afixi, afixum: golpear
+- affirmo 1ª: afirmar, confirmar, dar por certo [1BAC]
 
-- Africa, Africae: África, de África
+- affixus, affixa, affixum (affigo): fixado, pegado [1BAC]
 
-- age: ver ago
+- afflictus, -a, -um: arruinado, abatido [1BAC]
 
-- agellus, agelli (m.): campo, campiño
+- affligo, affligere, afflixi, afflictum: golpear de Alexandría [4ESO]
 
-- agendus, -a,: um ver ago
+- affluo, affluere, affluxi: afluír, congregarse [1BAC]
 
-- ager, agri (m.): campo
+- afigo, afigere, afixi, afixum: golpear [1BAC]
 
-- agger, aggeris: terraplén, fortaleza do campamento
+- Afranius, -ii (m.): Afranio [2BAC]
 
-- aggredior, aggredi, -sus sum: atacar, lanzarse al asalto de
+- Africa, Africae: África, de África [1BAC]
 
-- agito, agitare, agitavi, agitatum: perseguir, cazar
+- Africanus, -i (m.): Africano (sobrenome dos Escipións) [2BAC]
 
-- agmen, agminis (n.): fila (de persoas), exército en marcha, gando
+- age: ver ago [4ESO]
 
-- agna, agnae: ovella, ovelliña
+- agellus, agelli (m.): campo, campiño [1BAC]
 
-- agnitus, agnita, agnitum: ver agnosco
+- agendus, -a,: um ver ago [1BAC]
 
-- agnosco, -scis, -scere, -novi, -nitum: recoñecer, percibir
+- ager, agri (m.): campo [4ESO]
 
-- agnus, agni (m.): año, fillo da ovella, cordeiro
+- agger, aggeris: terraplén, fortaleza do campamento [1BAC]
 
-- ago, agere, egi, actum: facer, conducir, levar, moverse, rodar
+- aggredior, aggredi, -sus sum: atacar, lanzarse al asalto de [1BAC]
+
+- agito, agitare, agitavi, agitatum: perseguir, cazar [4ESO]
+
+- agmen, agminis (n.): fila (de persoas), exército en marcha, gando [1BAC]
+
+- agna, agnae: ovella, ovelliña [1BAC]
+
+- agnitus, agnita, agnitum: ver agnosco [1BAC]
+
+- agnosco, -scis, -scere, -novi, -nitum: recoñecer, percibir [1BAC]
+
+- agnus, agni (m.): año, fillo da ovella, cordeiro [1BAC]
+
+- ago, agere, egi, actum: facer, conducir, levar, moverse, rodar [4ESO]
   1. officium agere: cumprir co seu deber
   2. negotium agere: negociar, traballar
   3. gratias agere: dar as gracias.
   4. fabulam agere: representar una obra
   5. iter agere: viaxar, marchar
 
-- agricola, agricolae (m.): agricultor, labrador
+- agricola, agricolae (m.): agricultor, labrador [4ESO]
 
-- Agricola, Agricolae: Agrícola (nome)
+- Agricola, Agricolae: Agrícola (nome) [1BAC]
 
-- Agripina, Agripinae: Agripina
+- Agrigentum, -i (n.): Agrixento [2BAC]
 
-- ait: di, dixo
+- Agripina, Agripinae: Agripina [1BAC]
 
-- ala, alae (f.): ala
+- Agrippina, -ae (f.): Colonia Agripina (Colonia) [2BAC]
 
-- alacriter: vivamente, con ardor
+- aio (defect.): dicir; ut aiunt: como din [2BAC]
 
-- Alator, Alatoris: Alator
+- ait: di, dixo [1BAC]
 
-- alea, aleae: sorte, xogo, dados
+- ala, alae (f.): ala [4ESO]
 
-- ales, alitis, m. f.: ave, alado, paxaro
+- alacriter: vivamente, con ardor [1BAC]
 
-- Alexander, -dri: Alexandre
+- Alator, Alatoris: Alator [4ESO]
 
-- Alexandria, Alexandriae: Alexandría
+- Albani, -orum (m. pl.): albanos (de Alba Longa; tamén pobo do Cáucaso) [2BAC]
 
-- Alexandrin-us, -a, -um: alexandrino,
+- Albinus, -i m.: Albino [4ESO]
 
-- aliquando: algunhas veces, ás veces
+- Albis, -is (m.): Elba (río) [2BAC]
 
-- aliquanto: algo, un pouco
+- alea, aleae: sorte, xogo, dados [1BAC]
 
-- aliqui, aliqua, aliquod: algún
+- ales, alitis, m. f.: ave, alado, paxaro [1BAC]
 
-- aliquis, aliquid: algún, algo
+- Alexander, -dri: Alexandre [4ESO]
 
-- alius, alia, aliud: outro
+- Alexandria, Alexandriae: Alexandría [4ESO]
+
+- Alexandrin-us, -a, -um: alexandrino, [1BAC]
+
+- Algidus, -i (m.): monte Álxido [2BAC]
+
+- alienus, -a, -um: alleo, doutro [2BAC]
+
+- aliquando: algunhas veces, ás veces [4ESO]
+
+- aliquanto: algo, un pouco [1BAC]
+
+- aliquantus, -a, -um: bastante grande, considerábel [2BAC]
+
+- aliqui, aliqua, aliquod: algún [1BAC]
+
+- aliquis, aliquid: algún, algo [1BAC]
+
+- aliquot (indecl.): algúns, varios [2BAC]
+
+- aliter (adv.): doutro modo [2BAC]
+
+- alius, alia, aliud: outro [4ESO]
   1. in aliud: para outra cousa, para outro fin
   2. alii... alii: uns... outros
 
-- alo, alere, alui, alitum: animar, alentar, alimentar
+- Allia, -ae (f.): Alia (río) [2BAC]
 
-- alte: no alto, ao alto,
+- alo, alere, alui, alitum: animar, alentar, alimentar [1BAC]
 
-- alter, altera, alterum: o outro, o segundo (de dous)
+- Alpes, -ium (f. pl.): Alpes; Alpes Cottiae: Alpes Cotianos [2BAC]
+
+- alte: no alto, ao alto, [1BAC]
+
+- alter, altera, alterum: o outro, o segundo (de dous) [4ESO]
   1. usque alter: aínda outro
   2. alter... alter: un... o outro
 
-- altum, alti (n.): alta mar
+- Altinum, -i (n.): Altino [2BAC]
 
-- altus, alta, altum: alto, profundo
+- altitudo, -inis (f.): altura [2BAC]
 
-- amans, amantis (m.): amante
+- altum, alti (n.): alta mar [1BAC]
 
-- amarus, amara, amarum: amargo
+- altus, alta, altum: alto, profundo [4ESO]
 
-- ambitio, -ionis: ambición
+- amabilis, -e: amábel [2BAC]
 
-- ambo, ambae, ambo: ambos, ámbolos dous
+- amans, amantis (m.): amante [1BAC]
 
-- ambulo, ambulare, ambulavi: andar, pasear
+- amarus, amara, amarum: amargo [1BAC]
 
-- amens, xen. amentis: louco, tolo, fóra de si
+- Amazon, -onis f.: Amazona (nome de gladiadora) [4ESO]
 
-- amica, amicae (f.): amiga, querida
+- ambitio, -ionis: ambición [1BAC]
 
-- amice: amigablemente
+- ambo, ambae, ambo: ambos, ámbolos dous [4ESO]
 
-- amicitia, amicitiae (f.): amizade
+- ambulo, ambulare, ambulavi: andar, pasear [4ESO]
 
-- amicus, amici (m.): amigo
+- amens, xen. amentis: louco, tolo, fóra de si [1BAC]
 
-- amisi: ver amitto
+- Amerimnus, -i m.: Amerimno [4ESO]
 
-- amissus: ver amitto
+- amica, amicae (f.): amiga, querida [4ESO]
 
-- amitto, amittere, amisi, amissum: perder
+- amice: amigablemente [1BAC]
 
-- amo, amare, amavi, amatum: amar
+- amicitia, amicitiae (f.): amizade [1BAC]
 
-- amor, amoris (m.): amor
+- amicus, amici (m.): amigo [4ESO]
 
-- amphitheatrum, amphitheatri (n.): anfiteatro
+- amisi: ver amitto [1BAC]
 
-- amphora, amphorae (f.): ánfora
+- amissus: ver amitto [1BAC]
 
-- amplector, amplecti, amplexus sum: abrazar, agarrar, apertar amplexus, amplexa, amplexum ver amplector
+- amitto, amittere, amisi, amissum: perder [1BAC]
 
-- amplissimus, amplissima, amplissimum: moi grande, moi amplo
+- amnis, -is (m.): río [2BAC]
 
-- amplius: máis amplamente, máis
+- amo, amare, amavi, amatum: amar [4ESO]
 
-- amputo, amputare: amputar, cortar
+- amor, amoris (m.): amor [1BAC]
 
-- amuletum, amuleti (n.): amuleto
+- amphitheatrum, amphitheatri (n.): anfiteatro [4ESO]
 
-- an: ou
+- amphora, amphorae (f.): ánfora [1BAC]
 
-- ancilla, ancillae (f.): escrava
+- amplector, amplecti, amplexus sum: abrazar, agarrar, apertar amplexus, amplexa, amplexum ver amplector [1BAC]
 
-- angelus, -i: anxo, un enviado
+- amplifico, -are: ampliar [2BAC]
 
-- angulum, anguli: ángulo, esquina
+- amplio, -are, -avi, -atum: ampliar, agrandar [2BAC]
 
-- angustus, angusta, angustum: estreito
+- amplissimus, amplissima, amplissimum: moi grande, moi amplo [1BAC]
 
-- Anicetus, Aniceti (m.): Aniceto
+- amplius: máis amplamente, máis [1BAC]
 
-- anima, animae (f.): alma
+- amputo, amputare: amputar, cortar [1BAC]
 
-- animadverto, -tere, -verti, -versum: prestar atención
+- amuletum, amuleti (n.): amuleto [1BAC]
 
-- animal, animalis (n.): animal
+- an: ou [1BAC]
 
-- animus, animi (m.): espírito, alma, mente
+- ancilla, ancillae (f.): escrava [4ESO]
+
+- Ancus, -i (m.): Anco (Marcio) [2BAC]
+
+- Andriscus, -i (m.): Andrisco [2BAC]
+
+- angelus, -i: anxo, un enviado [1BAC]
+
+- angulum, anguli: ángulo, esquina [1BAC]
+
+- angustus, angusta, angustum: estreito [1BAC]
+
+- Anicetus, Aniceti (m.): Aniceto [1BAC]
+
+- anima, animae (f.): alma [1BAC]
+
+- animadverto, -tere, -verti, -versum: prestar atención [1BAC]
+
+- animal, animalis (n.): animal [1BAC]
+
+- animus, animi (m.): espírito, alma, mente [4ESO]
   1. animum recipere: recobrar o coñecemento
   2. in animo volvere: meditar, pensar, reflexionar
 
-- Annia, -iae: Ania (nome propio)
+- Anio, -enis (m.): Anio, Aniene (río) [2BAC]
 
-- annus anni (m.): ano
+- Annia, -iae: Ania (nome propio) [1BAC]
 
-- ante: prep. (+ ac.) antes de, diante de; adv. diante
+- Annius, -ii (m.): Annio [2BAC]
 
-- antea: antes
+- annus anni (m.): ano [4ESO]
 
-- antequam: antes que
+- annuus, -a, -um: anual [2BAC]
 
-- anterior, -ius: anterior
+- ante: prep. (+ ac.) antes de, diante de; adv. diante [4ESO]
 
-- Anthrax, -racis: Antrax (nome propio)
+- antea: antes [4ESO]
 
-- antidotum, antidoti: antídoto
+- Antemnates, -ium (m. pl.): antemnates [2BAC]
 
-- Antiloquax, -acis: Antilocuaz (nome dun escravo)
+- antequam: antes que [1BAC]
 
-- antiquus, antiqua, antiquum: antigo, vello
+- anterior, -ius: anterior [1BAC]
 
-- anulus, anuli (m.): anel
+- Anthemusium, -ii (n.): Antemusia [2BAC]
 
-- anus, anus (f.): vella, anciá
+- Anthrax, -racis: Antrax (nome propio) [1BAC]
 
-- anxius, anxia, anxium: preocupado, inquedo
+- antidotum, antidoti: antídoto [1BAC]
 
-- aparecido: ver cohorior
+- Antiloquax, -acis: Antilocuaz (nome dun escravo) [1BAC]
 
-- aper, apri (m.): xabalí, porco bravo
+- Antiochia, -ae (f.): Antioquía [2BAC]
 
-- aperio, aperire, aperui, apertum: abrir, revelar
+- Antiochus, -i (m.): Antíoco [2BAC]
 
-- aperte: abertamente, sen rodeos
+- antiquus, antiqua, antiquum: antigo, vello [1BAC]
 
-- aperui: ver aperio
+- Antoninus, -i (m.): Antonino [2BAC]
 
-- apodyterium, -rii (n.): gardarroupa, armario
+- Antonius, -ii (m.): Antonio [2BAC]
 
-- Apollonius, -ii: Apolonio (nome propio)
+- anulus, anuli (m.): anel [4ESO]
 
-- appareo, apparere, apparui: aparecer
+- anus, anus (f.): vella, anciá [4ESO]
 
-- appello, appellare, appellavi, appellatum: chamar
+- anxius, anxia, anxium: preocupado, inquedo [4ESO]
 
-- appropinquo, appropinquare, appropinquavi + dat.: achegarse
+- aparecido: ver cohorior [1BAC]
 
-- Apronianus, -i: Aproniano (nome propio)
+- aper, apri (m.): xabalí, porco bravo [1BAC]
 
-- aptus, apta, aptum: apropiado, conveniente, propio
+- aperio, aperire, aperui, apertum: abrir, revelar [4ESO]
 
-- apud + ac.: xunto a, en casa de, entre
+- aperte: abertamente, sen rodeos [1BAC]
 
-- aqua, aquae (f.): agua
+- aperui: ver aperio [4ESO]
 
-- aquaeductus, aquaeductus (m.): acueducto
+- apodyterium, -rii (n.): gardarroupa, armario [4ESO]
 
-- aquila, aquilae (f.): aguia, ave
+- Apollonius, -ii: Apolonio (nome propio) [1BAC]
 
-- aquilex, aquilegis (m.): enxeñeiro hidráulico
+- apoplexis, -is (f.): apoplexía [2BAC]
 
-- Aquilon, onis: Aquilón, un vento
+- apparatus, -us (m.): preparativos, material [2BAC]
 
-- ara, arae (f.): altar, ara
+- appareo, apparere, apparui: aparecer [4ESO]
 
-- Arabia, Arabiae: Arabia
+- appello, appellare, appellavi, appellatum: chamar [1BAC]
 
-- Arabs, XEN. Arabis: Árabe
+- appeto (adpeto), -ere, -ivi, -itum: desexar, cobizar; tentar alcanzar [2BAC]
 
-- aranea, araneae (f.): araña
+- Appius, -a, -um: Apio; via Appia: vía Apia [2BAC]
 
-- arator, aratoris (m.): labrador, agricultor
+- appropinquo, appropinquare, appropinquavi + dat.: achegarse [4ESO]
 
-- aratrum, aratri (n.): arado
+- Apronianus, -i: Aproniano (nome propio) [1BAC]
 
-- arbiter, arbitri: árbitro, intermediario
+- aptus, apta, aptum: apropiado, conveniente, propio [1BAC]
 
-- arbitror, arbitrari, arbitratus sum: crer, pensar, opinar
+- apud + ac.: xunto a, en casa de, entre [1BAC]
 
-- arbor, arboris (f.): árbore
+- Apulia, -ae (f.): Apulia [2BAC]
 
-- arca, arcae (f.): caixa forte, arca, cofre
+- aqua, aquae (f.): auga [4ESO]
 
-- arcesso, arcessere, -ssivi, arcessitum: facer vir
+- aquaeductus, aquaeductus (m.): acueducto [1BAC]
 
-- architectus, architecti: arquitecto, constructor
+- aquila, aquilae (f.): aguia, ave [1BAC]
 
-- arcuatus, arcuata, arcuatum: arqueado
+- aquilex, aquilegis (m.): enxeñeiro hidráulico [1BAC]
 
-- arcus, arcus (m.): arco
+- Aquilius, -ii (m.): Aquilio [2BAC]
 
-- ardenter: ardentemente
+- Aquilon, onis: Aquilón, un vento [1BAC]
 
-- ardeo, ardes, ardere, arsi, arsurum: arder
+- Aquitania, -ae (f.): Aquitania [2BAC]
 
-- ardor, -oris: ardor
+- ara, arae (f.): altar, ara [4ESO]
 
-- area, areae: eira, patio, solar
+- Arabes, -um (m. pl.): árabes; Arabia: Arabia; Arabicus: Arábico [2BAC]
 
-- arena, -ae: area
+- Arabia, Arabiae: Arabia [4ESO]
 
-- argentaria, -ae: banco
+- Arabs, XEN. Arabis: Árabe [4ESO]
 
-- argentarius, -ii: banqueiro
+- aranea, araneae (f.): araña [4ESO]
 
-- argenteus, -a, -um: prateado, de prata
+- arator, aratoris (m.): labrador, agricultor [4ESO]
 
-- argumentum, -i: tema, argumento
+- aratrum, aratri (n.): arado [1BAC]
 
-- aries, -tis: ariete
+- arbiter, arbitri: árbitro, intermediario [1BAC]
 
-- Aristo, -onis: Aristón (nome propio)
+- arbitrium, -ii (n.): xuízo, criterio, vontade [2BAC]
 
-- arma, armorum n. pl.: armas
+- arbitror, arbitrari, arbitratus sum: crer, pensar, opinar [1BAC]
 
-- armarium, armarii (n.): armario
+- arbor, arboris (f.): árbore [1BAC]
 
-- armatus, armata, armatum: armado
+- arca, arcae (f.): caixa forte, arca, cofre [1BAC]
 
-- aro 1ª: arar, cultivar a terra
+- arcesso, arcessere, -ssivi, arcessitum: facer vir [4ESO]
 
-- arripio, -is, -ere, arripui, arreptum: coller, apoderarse
+- Archelaus, -i (m.): Arquelao [2BAC]
 
-- arrogantia, arrogatiae (f.): arrogancia, descaro
+- architectus, architecti: arquitecto, constructor [1BAC]
 
-- ars, artis (f.): técnica, arte
+- arcuatus, arcuata, arcuatum: arqueado [1BAC]
 
-- arte: adv. estreitamente
+- arcus, arcus (m.): arco [1BAC]
+
+- Ardea, -ae (f.): Árdea [2BAC]
+
+- ardenter: ardentemente [1BAC]
+
+- ardeo, ardes, ardere, arsi, arsurum: arder [1BAC]
+
+- ardor, -oris: ardor [1BAC]
+
+- area, areae: eira, patio, solar [4ESO]
+
+- arena, -ae: area [4ESO]
+
+- argentaria, -ae: banco [4ESO]
+
+- argentarius, -ii: banqueiro [4ESO]
+
+- argenteus, -a, -um: prateado, de prata [1BAC]
+
+- argentum, -i (n.): prata [2BAC]
+
+- Argi, -orum (m. pl.): Argos [2BAC]
+
+- argumentum, -i: tema, argumento [4ESO]
+
+- arguo, -ere, -ui, -utum: acusar [2BAC]
+
+- aries, -tis: ariete [1BAC]
+
+- Ariminum, -i (n.): Arímino (Rímini) [2BAC]
+
+- Aristo, -onis: Aristón (nome propio) [4ESO]
+
+- arma, armorum n. pl.: armas [1BAC]
+
+- armarium, armarii (n.): armario [4ESO]
+
+- armatus, armata, armatum: armado [1BAC]
+
+- Armenes, -is (m.): Armenes (fillo de Nabis) [2BAC]
+
+- Armenia, -ae (f.): Armenia [2BAC]
+
+- aro 1ª: arar, cultivar a terra [1BAC]
+
+- arripio, -is, -ere, arripui, arreptum: coller, apoderarse [1BAC]
+
+- arrogantia, arrogatiae (f.): arrogancia, descaro [1BAC]
+
+- Arruns, -untis (m.): Arrunte [2BAC]
+
+- ars, artis (f.): técnica, arte [4ESO]
+
+- arte: adv. estreitamente [1BAC]
 1. artius: máis estreitamente
 
-- artifex, artificis (m.): artífice, artista
+- artifex, artificis (m.): artífice, artista [1BAC]
 
-- artus, artus, m: membro
+- artus, artus, m: membro [1BAC]
 
-- as, assis (m.): as, a moeda máis pequena
+- Arverni, -orum (m. pl.): arvernos [2BAC]
 
-- ascendo, -dis, -dere, ascendi, ascensum: ascender, subir
+- as, assis (m.): as, a moeda máis pequena [4ESO]
 
-- ascisco, -is, -ere, ascivi, ascitum: acoller, atraer, admitir
+- ascendo, -dis, -dere, ascendi, ascensum: ascender, subir [4ESO]
 
-- Asclepias, Asclepiadis: de Asclepio, asclepiadeo
+- ascisco, -is, -ere, ascivi, ascitum: acoller, atraer, admitir [1BAC]
 
-- asinus, asini (m.): asno, burro
+- Asclepias, Asclepiadis: de Asclepio, asclepiadeo [1BAC]
 
-- aspectus, aspestus (m.): mirada, observación
+- ascribo, -ere, -scripsi, -scriptum: aplicar, atribuír [2BAC]
 
-- Asphaltis, -titis: Asfaltite (nome propio)
+- Asia, -ae f.: Asia [4ESO]
 
-- aspicio, aspicere, aspexi, aspectum: mirar, percibir
+- Asiagenes, -is (m.): Asiáxeno (sobrenome de L. Escipión) [2BAC]
 
-- assidue adverb.: asiduamente
+- Asina, -ae (m.): Ásina (sobrenome de Cn. Cornelio) [2BAC]
 
-- assiduus, -a, -um: continuo, constante
+- asinus, asini (m.): asno, burro [4ESO]
 
-- assigno, assignare: atribuír, achacar
+- aspectus, aspestus (m.): mirada, observación [1BAC]
 
-- astrologus, astrologi (m.): astrólogo, adiviño
+- Asphaltis, -titis: Asfaltite (nome propio) [1BAC]
 
-- at, conx.: polo contrario
+- aspicio, aspicere, aspexi, aspectum: mirar, percibir [1BAC]
 
-- ater, atra, atrum: negro
+- aspis, -idis (f.): áspide (serpe) [2BAC]
 
-- Athenae, athenarum, f., pl.: Atenas
+- assidue adverb.: asiduamente [1BAC]
 
-- Atheniensis, atheniens: ateniense
+- assiduus, -a, -um: continuo, constante [1BAC]
 
-- athleta, athletae (m.): atleta
+- assigno, assignare: atribuír, achacar [1BAC]
 
-- Atlas: monte de África
+- Assyria, -ae (f.): Asiria [2BAC]
 
-- atque: e
+- astrologus, astrologi (m.): astrólogo, adiviño [4ESO]
 
-- atrium, atrii (n.): adro
+- at, conx.: polo contrario [1BAC]
 
-- atrox, atrocis: atroz, cruel, terrible
+- Atella, -ae (f.): Atela [2BAC]
 
-- attollo, attollis, attollere,: levantar, elevar
+- ater, atra, atrum: negro [1BAC]
+
+- Athenae, athenarum, f., pl.: Atenas [1BAC]
+
+- Atheniensis, atheniens: ateniense [1BAC]
+
+- athleta, athletae (m.): atleta [4ESO]
+
+- Atilius, -ii (m.): Atilio [2BAC]
+
+- Atlanticus, -a, -um: Atlántico [4ESO]
+
+- Atlas: monte de África [1BAC]
+
+- atque: e [1BAC]
+
+- atrium, atrii (n.): adro [4ESO]
+
+- atrox, atrocis: atroz, cruel, terrible [1BAC]
+
+- Attalus, -i (m.): Átalo [2BAC]
+
+- Attice, -es f.: Ática (cognome feminino) [4ESO]
+
+- attingo, -ere, -tigi, -tactum: alcanzar, conseguir [2BAC]
+
+- attollo, attollis, attollere,: levantar, elevar [1BAC]
   1. se attollere: levantarse, erguerse
 
-- attollor, attolli,: levantarse, erguerse, alzarse
+- attollor, attolli,: levantarse, erguerse, alzarse [1BAC]
 
-- attonitus, -nita, -mitum: atónito, estupefacto.
+- attonitus, -nita, -mitum: atónito, estupefacto. [4ESO]
 
-- attuli: ver affero
+- attuli: ver affero [1BAC]
 
-- auctor, auctoris (m.): autor, responsable
+- auctor, auctoris (m.): autor, responsable [4ESO]
 
-- auctoritas, auctoritatis (f.): autoridade
+- auctoritas, auctoritatis (f.): autoridade [1BAC]
 
-- auctus, -a,: um ver augeo
+- auctus, -a,: um ver augeo [1BAC]
 
-- audacia, audaciae (f.): audacia, atrevemento, ousadía
+- audacia, audaciae (f.): audacia, atrevemento, ousadía [1BAC]
 
-- audacter: audazmente, con audacia, con atrevemento
+- audacter: audazmente, con audacia, con atrevemento [1BAC]
 
-- audax, xen. audacis: audaz, ousado, atrevido
+- audax, xen. audacis: audaz, ousado, atrevido [4ESO]
 
-- audeo, audere, ausus sum semidep: ousar, atreverse
+- audeo, audere, ausus sum semidep: ousar, atreverse [1BAC]
 
-- audio, audis, audire: oír
+- audio, audis, audire: oír [4ESO]
 
-- auditor, auditoris: auditor, oínte
+- auditor, auditoris: auditor, oínte [1BAC]
 
-- auditorium, auditorii: auditorio
+- auditorium, auditorii: auditorio [1BAC]
 
-- aufero, aufers, auferre, abstuli, ablatum: quitar, roubar
+- Aventinus, -i (m.): Aventino (monte) [2BAC]
 
-- augeo, auges, agere, auxi, auctum: aumentar, acrecentar
+- aufero, aufers, auferre, abstuli, ablatum: quitar, roubar [1BAC]
 
-- augur, auguris (m.): augur
+- augeo, auges, agere, auxi, auctum: aumentar, acrecentar [1BAC]
 
-- Augustalis, -le: propio de Augusto, augustal
+- augur, auguris (m.): augur [1BAC]
 
-- Augustus, Augusti: Augusto, o emperador
+- Augustalis, -le: propio de Augusto, augustal [1BAC]
 
-- aula, aulae (f.): palacio, corte
+- Augustus, Augusti: Augusto, o emperador [4ESO]
 
-- Aulus, -li: Aulo (nome propio)
+- aviditas, -atis (f.): cobiza, avidez [2BAC]
 
-- aura, aurae (f.): aura, brisa, aire
+- aula, aulae (f.): palacio, corte [1BAC]
 
-- auratus, aurata, auratum: dourado, da cor do ouro
+- Aulus, -li: Aulo (nome propio) [1BAC]
 
-- aureus, -a, -um: áureo, de ouro, dourado; moeda de ouro
+- aura, aurae (f.): aura, brisa, aire [4ESO]
 
-- auriga, -gae: auriga
+- auratus, aurata, auratum: dourado, da cor do ouro [4ESO]
 
-- aurum, auri: ouro
+- Aurelius, -ii (m.): Aurelio; via Aurelia: vía Aurelia [2BAC]
 
-- aus, auris (f.): oído, orella
+- aureus, -a, -um: áureo, de ouro, dourado; moeda de ouro [4ESO]
 
-- ausus, -a,: um ver audeo
+- auriga, -gae: auriga [1BAC]
 
-- aut: ou
+- auris, -is f.: orella [4ESO]
+
+- aurum, auri: ouro [1BAC]
+
+- Aurunculeius, -i (m.): Aurunculeio [2BAC]
+
+- aus, auris (f.): oído, orella [1BAC]
+
+- auspicium, -ii (n.): auspicio, agoiro [2BAC]
+
+- ausus, -a,: um ver audeo [1BAC]
+
+- aut: ou [1BAC]
   1. aut... aut: ou.. ou, ben... ben
 
-- autem: pero, en cambio, sen embargo
+- autem: pero, en cambio, sen embargo [1BAC]
 
-- auxilium, auxilii (n.): axuda
+- auxilium, auxilii (n.): axuda [4ESO]
   1. auxilio esse: servir de axuda, axudar, socorrer (+ dat)
 
-- avaritia, avariatiae (f.): avaricia
+- avaritia, avariatiae (f.): avaricia [1BAC]
 
-- avarus, avari (m.): avaro
+- avarus, avari (m.): avaro [4ESO]
 
-- ave: Hola!
+- ave: Hola! [1BAC]
   1. ave atque vale: adeus para sempre
 
-- avena, avenae (f.): avea, cana de avea, frauta
+- avena, avenae (f.): avea, cana de avea, frauta [1BAC]
 
-- averto, averti, aversum: desviar
+- averto, averti, aversum: desviar [1BAC]
 
-- avia, -ae: avoa
+- avia, -ae: avoa [1BAC]
 
-- avidus, -a, -um: ávido, desexoso
+- avidus, -a, -um: ávido, desexoso [1BAC]
 
-- avis, avis (f.): ave, paxaro
+- avis, avis (f.): ave, paxaro [1BAC]
 
-- avulsus, -sa,: sum ver avello
+- avulsus, -sa,: sum ver avello [1BAC]
 
-- avunculus, avunculi (m.): tío
+- avunculus, avunculi (m.): tío [1BAC]
 
-- avus, -i: avó
+- avus, -i: avó [1BAC]
 
 ## B
 
-- Baba, -bae: Baba (nome propio)
+- Baba, -bae: Baba (nome propio) [1BAC]
 
-- baculum, baculi (n.): bastón
+- Babylon, -onis (f.): Babilonia [2BAC]
 
-- Baebius, -bii: Baebio (nome propio)
+- baculum, baculi (n.): bastón [4ESO]
 
-- Baiae, Baiarum: Baias, cidade da Campania en Italia 
+- Baebius, -bii: Baebio (nome propio) [1BAC]
 
-- Balbus, -bi: Balvo
+- Baiae, Baiarum: Baias, cidade da Campania en Italia  [1BAC]
 
-- balneum, balnei (n.): baño
+- Balbus, -bi: Balvo [1BAC]
 
-- balo 1ª: bear, botar beos a ovella
+- balneum, balnei (n.): baño [1BAC]
 
-- barba, barbae (f.): barba
+- balo 1ª: bear, botar beos a ovella [1BAC]
 
-- barbarus, barbara, barbarum: bárbaro
+- barba, barbae (f.): barba [1BAC]
 
-- Barbillus, -i: Barbilo (nome propio)
+- barbaria, -ae (f.): os bárbaros, terra bárbara [2BAC]
 
-- basilica, basilicae (f.): basílica
+- barbaricum, -i (n.): territorio bárbaro [2BAC]
 
-- basio, bassiare, basiavi: bicar
+- barbarus, barbara, barbarum: bárbaro [4ESO]
 
-- basium, basii (n.): bico
+- Barbillus, -i: Barbilo (nome propio) [4ESO]
 
-- Bauli, -orum: Baulos, cidade da Campania
+- basilica, basilicae (f.): basílica [4ESO]
 
-- beatus, beata, beatum: próspero, florecente, rico
+- basio, bassiare, basiavi: bicar [1BAC]
 
-- Beelzebub: Belcebú, o demo, en hebreo
+- basium, basii (n.): bico [1BAC]
 
-- Belemicus, -ci: Belemico
+- Bassianus, -i (m.): Basiano (Caracala) [2BAC]
 
-- bellum, belli (n.): guerra
+- Bauli, -orum: Baulos, cidade da Campania [1BAC]
+
+- beatus, beata, beatum: próspero, florecente, rico [1BAC]
+
+- Beelzebub: Belcebú, o demo, en hebreo [1BAC]
+
+- Belemicus, -ci: Belemico [1BAC]
+
+- bellicosus, -a, -um: belicoso, guerreiro [2BAC]
+
+- bellicus, -a, -um: bélico, militar [2BAC]
+
+- bellum, belli (n.): guerra [1BAC]
   1. bellum gerere: facer a guerra
 
-- bellus, bella, bellum: bonito, fermoso
+- bellus, bella, bellum: bonito, fermoso [1BAC]
 
-- bene: ben
+- bene: ben [4ESO]
   1. bene velle: querer ben, ser cariñoso
 
-- bene velle: querer, ser cariñoso
+- bene velle: querer, ser cariñoso [1BAC]
 
-- beneficium, beneficii (n.): beneficio
+- beneficium, beneficii (n.): beneficio [1BAC]
 
-- benignitas, benignitatis (f.): benevolencia, interese, afabilidade
+- benignitas, benignitatis (f.): benevolencia, interese, afabilidade [1BAC]
 
-- benignus, benigna, benignum: amable, afable
+- benignus, benigna, benignum: amable, afable [4ESO]
 
-- bestia, bestiae (f.): besta, fera
+- Bestia, -ae (m.): Bestia [2BAC]
 
-- bestiarius, -ii: besteiro, coidador de animais
+- bestia, bestiae (f.): besta, fera [4ESO]
 
-- bibo, bibere, bibi: beber
+- bestiarius, -ii: besteiro, coidador de animais [4ESO]
 
-- bis: dúas veces
+- Betriacum, -i (n.): Betríaco [2BAC]
 
-- Bithinia, -niae: Bitinia, unha provincia romana
+- bibo, bibere, bibi: beber [4ESO]
 
-- Bithyni, Bithynorum, m. pl.: os bitinios
+- Bibulus, -i (m.): Bíbulo [2BAC]
 
-- blanditiae, -ditiarum, f. pl.: adulacións, boas palabras
+- biennium, -ii (n.): bienio, dous anos [2BAC]
 
-- blandus, -a, -um: brando, mol
+- bini, -ae, -a: dous cada un, de dous en dous [2BAC]
 
-- bona, bonorum, n. pl.: bens, riquezas
+- bis: dúas veces [1BAC]
 
-- bonus, bona, bonum: bo
+- Bithinia, -niae: Bitinia, unha provincia romana [1BAC]
 
-- Bootes, Bootae (m.): o Boieiro (constelación)
+- Bithyni, Bithynorum, m. pl.: os bitinios [1BAC]
 
-- bracchium, bracchii (n.): brazo
+- Bithynia, -ae (f.): Bitinia [2BAC]
 
-- Bregans, -ant-is: Bregans (nome propio)
+- Blaesus, -i (m.): Bleso [2BAC]
 
-- brevis, breve: curto, breve, pouco profundo
+- blanditia, -ae (f.): afago; (pl.) palabras aloumiñantes [2BAC]
 
-- breviter: brevemente
+- blanditiae, -ditiarum, f. pl.: adulacións, boas palabras [1BAC]
 
-- Britanni, Britannorum: Britanos
+- blandus, -a, -um: brando, mol [1BAC]
 
-- Britannia, Britanniae (f.): Britania
+- blattinus, -a, -um: de púrpura, de seda púrpura [2BAC]
 
-- Britannus, -a, -um: británico
+- Bocchus, -i (m.): Boco [2BAC]
 
-- Brundisium, -ii: Brindisi (cidade italiana)
+- Boionius, -ii (m.): Boionio [2BAC]
 
-- Bulbus, -bi: Bulbo (nome propio)
+- bona, bonorum, n. pl.: bens, riquezas [1BAC]
+
+- bonitas, -atis (f.): bondade [2BAC]
+
+- bonus, bona, bonum: bo [4ESO]
+
+- Bootes, Bootae (m.): o Boieiro (constelación) [1BAC]
+
+- Bosphorani, -orum (m. pl.): habitantes do Bósforo [2BAC]
+
+- Bosphorus, -i (m.): Bósforo (cimerio) [2BAC]
+
+- Bracara, -ae f.: Braga [4ESO]
+
+- bracchium, bracchii (n.): brazo [1BAC]
+
+- Bregans, -ant-is: Bregans (nome propio) [4ESO]
+
+- brevis, breve: curto, breve, pouco profundo [1BAC]
+
+- breviter: brevemente [1BAC]
+
+- Brigantium, -ii n.: Betanzos [4ESO]
+
+- Britanni, Britannorum: Britanos [1BAC]
+
+- Britannia, Britanniae (f.): Britania [4ESO]
+
+- Britannus, -a, -um: británico [1BAC]
+
+- Brundisium, -ii: Brindisi (cidade italiana) [4ESO]
+
+- Bruttii (Brittii), -orum (m. pl.): brucios [2BAC]
+
+- Brutus, -i (m.): Bruto [2BAC]
+
+- Bulbus, -bi: Bulbo (nome propio) [1BAC]
+
+- Byzantium, -ii (n.): Bizancio [2BAC]
 
 ## C
 
-- cachinno, -as, -are: escachar coa risa
+- cachinno, -as, -are: escachar coa risa [1BAC]
 
-- cadaver, cadaveris: cadáver
+- cadaver, cadaveris: cadáver [1BAC]
 
-- cado, cadere, cecidi, casum: caer, morrer
+- cado, cadere, cecidi, casum: caer, morrer [4ESO]
 
-- Caecilius, Caecilii: Cecilio
+- Caecilia, -ae f.: Cecilia [4ESO]
 
-- caecus, caeca, caecum: cego, tenebroso, invisible, sombrío
+- Caecilius, Caecilii: Cecilio [4ESO]
 
-- caedes, caedis (f.): asasinato, matanza
+- caecus, caeca, caecum: cego, tenebroso, invisible, sombrío [1BAC]
 
-- caedo, caedere, cecidi, caesum: ferir, matar
+- caedes, caedis (f.): asasinato, matanza [1BAC]
 
-- caelebs, caelibis (m.): célibe, solteiro
+- caedo, caedere, cecidi, caesum: ferir, matar [1BAC]
 
-- caelum, caeli (n.): ceo
+- caelebs, caelibis (m.): célibe, solteiro [1BAC]
 
-- caerimonia, caerimoniae: cerimonia
+- Caelius, -ii (m.): Celio (monte) [2BAC]
 
-- caeruleus, caerulea, caeruleum: azul, escuro
+- caelum, caeli (n.): ceo [4ESO]
 
-- Caesar, Caesaris: César, o César
+- Caeninenses, -ium (m. pl.): ceninenses [2BAC]
 
-- Caesares, Caesarum, m. pl.: os Césares
+- Caepio, -onis (m.): Cepión [2BAC]
 
-- caesi: ver caedo
+- caerimonia, caerimoniae: cerimonia [1BAC]
 
-- caesus, caesa, caesum: ferido, matado
+- caeruleus, caerulea, caeruleum: azul, escuro [1BAC]
 
-- calceus, calcei: calzado, zapato
+- Caesar, Caesaris: César, o César [1BAC]
 
-- calco, calcas, calcare: pisar
+- Caesarea, -ae (f.): Cesarea [2BAC]
 
-- caldarium, -a -um: baños quentes, terma de auga quente
+- Caesares, Caesarum, m. pl.: os Césares [1BAC]
 
-- Caledonia, -niae: Caledonia, rexión do imperio romano
+- caesi: ver caedo [1BAC]
 
-- Caledonii, Caledoniorum, m. pl.: os caledonios
+- caesus, caesa, caesum: ferido, matado [1BAC]
 
-- calidus, calida, calidum: quente
+- Calabria, -ae (f.): Calabria [2BAC]
 
-- caligo, caliginis (f.): escuridade, néboa
+- calamitas, -atis (f.): desgraza, mala sorte [2BAC]
 
-- callide: habilmente, sagazmente
+- calceus, calcei: calzado, zapato [1BAC]
 
-- calliditas, -tatis (f.): habilidade, destreza, astucia
+- calco, calcas, calcare: pisar [4ESO]
 
-- callidus, callida, callidum: hábil, destro, astuto
+- caldarium, -a -um: baños quentes, terma de auga quente [4ESO]
 
-- camera, camerae (f.): teito, bóveda
+- Caledonia, -niae: Caledonia, rexión do imperio romano [1BAC]
 
-- Campania, Campaniae: a Campania, unha rexión de Italia
+- Caledonii, Caledoniorum, m. pl.: os caledonios [1BAC]
 
-- campus, campi (m.): chaira, campo
+- calidus, calida, calidum: quente [4ESO]
 
-- candelabrum, candelabri: candelabro
+- caligo, caliginis (f.): escuridade, néboa [1BAC]
 
-- candens, candentis: branco
+- Caligula, -ae (m.): Calígula [2BAC]
 
-- candidatus, -ti: candidato
+- callide: habilmente, sagazmente [1BAC]
 
-- candidus, candida, candidum: branco, brillante, radiante
+- calliditas, -tatis (f.): habilidade, destreza, astucia [1BAC]
 
-- canis, canis (m.): can
+- callidus, callida, callidum: hábil, destro, astuto [1BAC]
 
-- canistrum, canisti (n.): cesto, canastro
+- calor, -oris m.: calor [4ESO]
 
-- Canticus, -a, -um: Cántico, unha rexión de Bretaña
+- Calpurnia, -ae f.: Calpurnia [4ESO]
 
-- canto, cantare, cantavi: cantar
+- Calpurnius, -ii (m.): Calpurnio [2BAC]
 
-- capax, xen. capacis: propicio, apto, idóneo
+- calvus, -a, -um / calvus, -i (m.): calvo [2BAC]
 
-- capella, -ae: cabra
+- camera, camerae (f.): teito, bóveda [1BAC]
 
-- capilli, capillorum, m. pl.: cabelos, cabeleira
+- Camillus, -i (m.): Camilo [2BAC]
 
-- capio, capere, cepi, captum: coller, tomar, capturar
+- Campania, Campaniae: a Campania, unha rexión de Italia [1BAC]
 
-- capite: ver caput
+- campus, campi (m.): chaira, campo [1BAC]
 
-- Capitolium, -ii: Capitolio, monte de Roma
+- candelabrum, candelabri: candelabro [4ESO]
 
-- Capreae, Caprearum, f. pl.: Capri
+- candens, candentis: branco [1BAC]
 
-- captiva, -ae: prisioneira
+- candidatus, -ti: candidato [4ESO]
 
-- captivus, captivi: prisioneiro
+- candidus, candida, candidum: branco, brillante, radiante [1BAC]
 
-- capto, captare, captavi, captatum: tentar coller captus, capta, captum, partic. de capio
+- canis, canis (m.): can [4ESO]
 
-- caput, capitis (n.): cabeza
+- canistrum, canisti (n.): cesto, canastro [4ESO]
 
-- carcer, carceris (m.): cárcere
+- Cannae, -arum (f. pl.): Cannas [2BAC]
 
-- careo, carere, carui + abl.: carecer, estar privado de
+- Cantabria, -ae (f.): Cantabria [2BAC]
 
-- carma, carmae (f.): quilla, nave
+- Canticus, -a, -um: Cántico, unha rexión de Bretaña [1BAC]
 
-- carmen, carminis (n.): canto, poema
+- canto, cantare, cantavi: cantar [4ESO]
 
-- carnifex, carnificis (m.): carniceiro, verdugo
+- cantus, -us (m.): canto, melodía [2BAC]
 
-- carpo, -pere, -psi, carptum: coller, recoller, arrincar,recorrer
+- capax, xen. capacis: propicio, apto, idóneo [1BAC]
 
-- carus, cara, carum: querido
+- capella, -ae: cabra [1BAC]
 
-- casa, casae: casa, cabana
+- capilli, capillorum, m. pl.: cabelos, cabeleira [1BAC]
 
-- castellum, -li: castelo, praza forte
+- capio, capere, cepi, captum: coller, tomar, capturar [4ESO]
 
-- castigo, castigare, castigavi, castigatum: reprender
+- capite: ver caput [4ESO]
 
-- castra, castrorum, n. pl.: campamento
+- Capitolium, -ii: Capitolio, monte de Roma [1BAC]
 
-- castus, casta, castum: casto puro
+- capitulum, -i n.: capítulo [4ESO]
 
-- casus, casus (m.): azar, sorte
+- Cappadox, -ocis: capadocio [2BAC]
 
-- catena, catenae (f.): cadea
+- Capreae, Caprearum, f. pl.: Capri [1BAC]
 
-- Catullus, -li: Catulo, poeta romano
+- captiva, -ae: prisioneira [1BAC]
 
-- caudex, caudicis: zoquete, estúpido
+- captivus, captivi: prisioneiro [1BAC]
 
-- caupo, cauponis (m.): pousadeiro
+- capto, captare, captavi, captatum: tentar coller captus, capta, captum, partic. de capio [1BAC]
 
-- caupona, -ae: pousada
+- Capua, -ae f.: Capua [4ESO]
 
-- causa, causae (f.): motivo, razón; causa, proceso
+- caput, capitis (n.): cabeza [4ESO]
+
+- carbo, -onis (m.): carbón [2BAC]
+
+- carcer, carceris (m.): cárcere [1BAC]
+
+- Carduenti (Cardueni), -orum (m. pl.): carduenos [2BAC]
+
+- careo, carere, carui + abl.: carecer, estar privado de [1BAC]
+
+- carma, carmae (f.): quilla, nave [1BAC]
+
+- carmen, carminis (n.): canto, poema [4ESO]
+
+- carnifex, carnificis (m.): carniceiro, verdugo [4ESO]
+
+- Carnuntum, -i (n.): Carnunto [2BAC]
+
+- caro, carnis (f.): carne [2BAC]
+
+- carpo, -pere, -psi, carptum: coller, recoller, arrincar,recorrer [1BAC]
+
+- Carthaginiensis, -e: cartaxinés [2BAC]
+
+- Carthago, -inis (f.): Cartago; Carthago Hispaniae: Cartago Nova [2BAC]
+
+- Carthalo, -onis (m.): Cartalón [2BAC]
+
+- carus, cara, carum: querido [4ESO]
+
+- casa, casae: casa, cabana [1BAC]
+
+- Casca, -ae (m.): Casca [2BAC]
+
+- Cassius, -ii (m.): Casio [2BAC]
+
+- castellum, -li: castelo, praza forte [4ESO]
+
+- castigo, castigare, castigavi, castigatum: reprender [1BAC]
+
+- castra, castrorum, n. pl.: campamento [1BAC]
+
+- castus, casta, castum: casto puro [1BAC]
+
+- casus, casus (m.): azar, sorte [1BAC]
+
+- catena, catenae (f.): cadea [1BAC]
+
+- Catilina, -ae (m.): Catilina [2BAC]
+
+- Catinenses, -ium (m. pl.): catanenses (de Catania) [2BAC]
+
+- Cato, -onis (m.): Catón [2BAC]
+
+- Catti, -orum (m. pl.): catos (pobo xermano) [2BAC]
+
+- Catullus, -li: Catulo, poeta romano [1BAC]
+
+- Catulus, -i (m.): Cátulo [2BAC]
+
+- caudex, caudicis: zoquete, estúpido [1BAC]
+
+- caupo, cauponis (m.): pousadeiro [4ESO]
+
+- caupona, -ae: pousada [4ESO]
+
+- causa, causae (f.): motivo, razón; causa, proceso [1BAC]
   1. causam inferre: alegar unha escusa, inventar un pretexto
 
-- caute: cautelosamente
+- causidicus, -i (m.): avogado [2BAC]
 
-- cautus, cauta, cautum: cauto, precavido
+- caute: cautelosamente [1BAC]
 
-- cavea, -ae: cavidade;bancadas do circo
+- cautus, cauta, cautum: cauto, precavido [1BAC]
 
-- caveo, cavere, cavi: ter coidado, precaverse
+- cavea, -ae: cavidade;bancadas do circo [1BAC]
 
-- caverna, cavernae (f.): caverna, cova
+- caveo, cavere, cavi: ter coidado, precaverse [1BAC]
 
-- cavo, cavare, cavavi, cavatum: cavar, furar no chan
+- caverna, cavernae (f.): caverna, cova [1BAC]
 
-- cecidi: ver cado
+- cavo, cavare, cavavi, cavatum: cavar, furar no chan [1BAC]
 
-- cedo, cedere, cessi: marcharse, ceder
+- cecidi: ver cado [4ESO]
 
-- celatus, -a, -um: gardado, secreto, encerrado
+- cedo, cedere, cessi: marcharse, ceder [4ESO]
 
-- celebro, celebrare, celebravi, celebratum: celebrar
+- celatus, -a, -um: gardado, secreto, encerrado [1BAC]
 
-- celer, celera, celerum: rápido
+- celeber, -bris, -bre: célebre; concorrido [2BAC]
 
-- celeriter: rapidamente
+- celebro, celebrare, celebravi, celebratum: celebrar [1BAC]
 
-- cella, cellae: cela; santuario
+- celer, celera, celerum: rápido [1BAC]
 
-- cellarius, cellarii: gardián
+- celeritas, -atis (f.): rapidez [2BAC]
 
-- celo, celare, celavi, celatum: ocultar, manter en secreto
+- celeriter: rapidamente [4ESO]
 
-- celsus, celsa, celsum: alto, elevado
+- cella, cellae: cela; santuario [4ESO]
 
-- cena, cenae (f.): cea
+- cellarius, cellarii: gardián [1BAC]
 
-- ceno, cenare, cenavi: cear
+- celo, celare, celavi, celatum: ocultar, manter en secreto [4ESO]
 
-- centum: cen
+- celsus, celsa, celsum: alto, elevado [1BAC]
 
-- centurio, centurionis (m.): centurión
+- Celtiberia, -ae (f.): Celtiberia [2BAC]
 
-- cenula, cenulae (f.): cea pequena
+- cena, cenae (f.): cea [4ESO]
 
-- Cephalus, -i: Céfalo (nome propio)
+- ceno, cenare, cenavi: cear [4ESO]
 
-- cepi: ver capio
+- censor, -oris (m.): censor, crítico severo [2BAC]
 
-- cera, cerae (f.): cera, táboa de cera
+- Censorinus, -i (m.): Censorino [2BAC]
 
-- ceratus, -a, -um: de cera
+- census, -us (m.): censo [2BAC]
 
-- certamen, certaminis (n.): certame, concurso,loita
+- centeni, -ae, -a: cen cada un [2BAC]
 
-- certe: sen dúbida, de seguro
+- centesimus, -a, -um: centésimo [2BAC]
 
-- certo, certare, certavi: competir, combater, loitar
+- centum: cen [4ESO]
 
-- certus, certa, certum: seguro, certo
+- centurio, centurionis (m.): centurión [1BAC]
 
-- cervix, cervicis: colo, caluga, cabeza, pescozo
+- cenula, cenulae (f.): cea pequena [1BAC]
 
-- cervus, cervi: cervo
+- Cephalus, -i: Céfalo (nome propio) [1BAC]
 
-- cesso 1ª: interromper, parar
+- cepi: ver capio [4ESO]
 
-- ceteri, ceterae, cetera: os demais
+- cera, cerae (f.): cera, táboa de cera [4ESO]
 
-- Chaldaei, Chaldaeorum, m. pl.: os Caldeos
+- ceratus, -a, -um: de cera [1BAC]
 
-- Chaldeus, -a, -um: Caldeo
+- cerno, -ere, crevi, cretum: ver, distinguir, contemplar [2BAC]
 
-- Chio Chionis: Chión
+- certamen, certaminis (n.): certame, concurso,loita [1BAC]
 
-- Chistianus, -a, -um: cristián
+- certatim (adv.): á porfía [2BAC]
 
-- chorus, chori (m.): coro
+- certe: sen dúbida, de seguro [1BAC]
 
-- chorus, -ri: coro
+- certo, certare, certavi: competir, combater, loitar [1BAC]
 
-- Chrysogonus, ni: Crisógono
+- certus, certa, certum: seguro, certo [4ESO]
 
-- cibus, cibi (m.): comida, alimento
+- cervix, cervicis: colo, caluga, cabeza, pescozo [1BAC]
 
-- cinis, cineris (m.): cinza
+- cervus, cervi: cervo [4ESO]
 
-- circa: prep. arredor de (+ac); adv.: arredor
+- cesso 1ª: interromper, parar [1BAC]
 
-- circiter: aproximadamente, pouco máis ou menos
+- ceteri, ceterae, cetera: os demais [4ESO]
 
-- circuit: = circumit
+- Chaeronensis, -e: de Queronea [2BAC]
 
-- circulus, -i: círculo
+- Chalcedonius, -a, -um: de Calcedonia [2BAC]
 
-- circum, prep. + ac.: arredor de
+- Chaldaei, Chaldaeorum, m. pl.: os Caldeos [4ESO]
 
-- circumeo, circumire, circumii: recorrer, visitar, rodear
+- Chaldeus, -a, -um: Caldeo [1BAC]
 
-- circumflectere cursum: xirar, volver dando un rodeo
+- charta, -ae f.: papiro, papel [4ESO]
 
-- circumflecto, -flectere, -flexi, circumflexum: volver, xirar
+- Chio Chionis: Chión [1BAC]
 
-- circumsilio, circumsilire: saltar en derredor
+- Chistianus, -a, -um: cristián [1BAC]
 
-- circumsisto, -sistere, -steti: rodear, tomar posición arredor
+- chorda, -ae (f.): corda (dun instrumento) [2BAC]
 
-- circumspecto, circumspectare, circumspectavi: examinar, observar
+- chorus, chori (m.): coro [1BAC]
 
-- circumvenio, -venire, -veni, circumventum: rodear
+- chorus, -ri: coro [1BAC]
 
-- circumventus, -a, -um: rodeado
+- Chrysogonus, ni: Crisógono [1BAC]
 
-- circus, circi (m.): circo
+- cibus, cibi (m.): comida, alimento [4ESO]
 
-- citharoedus, citharoedi (m.): tocador da cítara, citarista
+- Cicero, -onis (m.): Cicerón [2BAC]
 
-- cito: rapidamente
+- Cilicia, -ae (f.): Cilicia [2BAC]
 
-- civis, civis, m./ f.: cidadán
+- Cincinnatus, -i (m.): Cincinato [2BAC]
 
-- civitas, civitatis: cidade
+- Cineas, -ae (m.): Cineas [2BAC]
 
-- clades, cladis (f.): desastre, calamidade
+- cingo, -ere, cinxi, cinctum: cinguir, rodear [2BAC]
 
-- clam: ocultamente, a escondidas
+- cinis, cineris (m.): cinza [4ESO]
 
-- clamo, clamare, clamavi: berrar
+- circa: prep. arredor de (+ac); adv.: arredor [1BAC]
 
-- clamor, clamoris (m.): berro
+- circiter: aproximadamente, pouco máis ou menos [1BAC]
 
-- clarus, clara, clarum: distinguido; claro, sonoro
+- circuit: = circumit [1BAC]
 
-- claudico, 1ª: coxear, dubidar, ter defectos
+- circuitus, -us (m.): perímetro, contorno [2BAC]
 
-- Claudius, Claudii: Claudio, un emperador romano
+- circulus, -i: círculo [1BAC]
 
-- claudo, -dere, clausi, clausum: cerrar, bloquear, concluír
+- circum, prep. + ac.: arredor de [4ESO]
 
-- clausi: ver claudo
+- circumduco, -ere, -duxi, -ductum: levar arredor [2BAC]
 
-- clausus: ver claudo
+- circumeo, circumire, circumii: recorrer, visitar, rodear [1BAC]
 
-- clavus, clavi (m.): temón, goberno do barco
+- circumflectere cursum: xirar, volver dando un rodeo [1BAC]
 
-- Clemens, Clementis: Clemente (nome propio)
+- circumflecto, -flectere, -flexi, circumflexum: volver, xirar [1BAC]
 
-- cliens, clientis (m.): cliente
+- circumsilio, circumsilire: saltar en derredor [1BAC]
 
-- clivus, clivi (m.): pendente, costa
+- circumsisto, -sistere, -steti: rodear, tomar posición arredor [1BAC]
 
-- cloaca, cloaca (f.): cloaca
+- circumspecto, circumspectare, circumspectavi: examinar, observar [1BAC]
 
-- coactus: ver coago
+- circumvenio, -venire, -veni, circumventum: rodear [1BAC]
 
-- coago, coegi, coactum: reunir, xuntar
+- circumventus, -a, -um: rodeado [1BAC]
 
-- coegi: ver coago
+- circus, circi (m.): circo [1BAC]
 
-- coepi: comecei
+- citharoedicus, -a, -um: de citarista [2BAC]
 
-- coeptum, coepti (n.): obra, empresa, proxecto
+- citharoedus, citharoedi (m.): tocador da cítara, citarista [1BAC]
 
-- Cogidubnus, Cogidubni: Cogidubno, rei de Britania
+- cito: rapidamente [1BAC]
 
-- cogito, 1ª: pensar, considerar
+- civilis, -e: civil; afábel, sinxelo (cos cidadáns) [2BAC]
 
-- cognatus, -a, -um: parente, consanguíneo, emparentado, cuñado
+- civilitas, -atis (f.): afabilidade, trato sinxelo [2BAC]
 
-- cognitio, cognitionis: investigación, instrucción dun proceso
+- civis, civis, m./ f.: cidadán [4ESO]
 
-- cognitus, cognita, cognitum: coñecido
+- civitas, civitatis: cidade [1BAC]
 
-- cognomen, cognominis: sobrenome, alcume, alias
+- clades, cladis (f.): desastre, calamidade [1BAC]
 
-- cognosco, cognoscere, cognovi, cognitum: coñecer
+- clam: ocultamente, a escondidas [1BAC]
 
-- cognovi: ver cognosco
+- clamo, clamare, clamavi: berrar [4ESO]
 
-- cogo, cogere, coegi, coactum: obrigar, forzar
+- clamor, clamoris (m.): berro [4ESO]
 
-- cohors, cohortis (f.): cohorte
+- clarus, clara, clarum: distinguido; claro, sonoro [1BAC]
 
-- colere: ver colo collectus, collecta, collectum ver colligo
+- classis, -is (f.): frota [2BAC]
 
-- collegi: ver colligo
+- claudico, 1ª: coxear, dubidar, ter defectos [1BAC]
 
-- collegium, collegii (n.): colexio, asociación, brigada
+- Claudius, Claudii: Claudio, un emperador romano [1BAC]
 
-- colligo, colligere, collegi, collectum: reunir, xuntar
+- claudo, -dere, clausi, clausum: cerrar, bloquear, concluír [4ESO]
 
-- colloco, collocare, collocavi, collocatum: colocar, pór
+- clausi: ver claudo [4ESO]
 
-- colloquium, colloquii (n.): entrevista, conversación
+- clausus: ver claudo [4ESO]
 
-- colloquor, dep.: falar
+- clavus, clavi (m.): temón, goberno do barco [1BAC]
 
-- colo, -lis, -lere colui, cultum: cultivar colonus, -i -colono, campesiño, traballador, granxeiro, habitante
+- Clemens, Clementis: Clemente (nome propio) [4ESO]
 
-- columba, columbae (f.): pomba
+- clementia, -ae (f.): clemencia [2BAC]
 
-- columna, columna: columna, pilastra
+- Cleopatra, -ae (f.): Cleopatra [2BAC]
 
-- coma, comae (f.): cabeleira, ramada
+- cliens, clientis (m.): cliente [4ESO]
 
-- comes, comitis, m. f.: compañeiro
+- clivus, clivi (m.): pendente, costa [1BAC]
 
-- comis, come: educado, fino, cortés
+- cloaca, cloaca (f.): cloaca [1BAC]
 
-- comitattus, -a, -um: acompañado comitatus, -us -acompañamento, comitiva, séquito
+- Clypea, -ae (f.): Clípea [2BAC]
 
-- comiter: amablemente, cortesmente
+- coactus: ver coago [1BAC]
 
-- comito: acompañar
+- coago, coegi, coactum: reunir, xuntar [1BAC]
 
-- comitor, comitari, comitatus sum: acompañar
+- coegi: ver coago [1BAC]
 
-- commeatus, commeatus: convoi, aprovisionamento de víveres
+- coepi: comecei [4ESO]
 
-- commemoro, 1ª: lembrar
+- coeptum, coepti (n.): obra, empresa, proxecto [1BAC]
 
-- commendo, commendare, commendavi, commendatum: recomendar
+- coerceo, -ere, -ui, -itum: conter, reprimir [2BAC]
 
-- commisi: ver committo
+- coercitor, -oris (m.): o que mantén (a disciplina), corrector [2BAC]
 
-- commissus, -a, -um: unido, xunto
+- Cogidubnus, Cogidubni: Cogidubno, rei de Britania [1BAC]
 
-- committo, -ttere, commisi, commissum: unir, xuntar, cometer
+- cogito, 1ª: pensar, considerar [4ESO]
 
-- commodo 1º: pór a disposición, prestar
+- cognatus, -a, -um: parente, consanguíneo, emparentado, cuñado [1BAC]
 
-- commodus, commoda, commodum: conveniente
+- cognitio, cognitionis: investigación, instrucción dun proceso [1BAC]
 
-- commotus, -ota, -otum: conmovido, axitado, alarmado
+- cognitus, cognita, cognitum: coñecido [1BAC]
 
-- communis, commune: común
+- cognomen, cognominis: sobrenome, alcume, alias [1BAC]
 
-- comoedia, -ae: comedia
+- cognomentum, -i (n.): sobrenome, alcume [2BAC]
 
-- comoedus, -i: comediante
+- cognosco, cognoscere, cognovi, cognitum: coñecer [4ESO]
 
-- comparo, lª: adquirir, lograr; comparar
+- cognovi: ver cognosco [4ESO]
 
-- compello, -llere, -pulli, compulsum: empuxar, impeler, empurrar
+- cogo, cogere, coegi, coactum: obrigar, forzar [1BAC]
 
-- competitor, competitoris (m.): competidor, rival
+- cohors, cohortis (f.): cohorte [1BAC]
 
-- complector, complecti, complexus sum: abrazar
+- Colchi, -orum (m. pl.): colcos (da Cólquida) [2BAC]
 
-- compleo, complere, complevi, completum: encher
+- colere: ver colo collectus, collecta, collectum ver colligo [1BAC]
 
-- complexus, complexus (m.): abrazo
+- Collatinus, -i (m.): Colatino [2BAC]
 
-- complures, complura: moitos
+- collega, -ae (m.): colega (no cargo) [2BAC]
 
-- compluvium, compluvii (n.): compluvio, estanque
+- collegi: ver colligo [4ESO]
 
-- compono, -ponere, -posui, -positum: arranxar, reunir
+- collegium, collegii (n.): colexio, asociación, brigada [1BAC]
 
-- compositus, -a, -um: ver compono
+- colligo, colligere, collegi, collectum: reunir, xuntar [4ESO]
 
-- composui: ver compono
+- colloco, collocare, collocavi, collocatum: colocar, pór [4ESO]
 
-- comprehendo, -hendere, -prehendi, -prehensum: deter, prender
+- colloquium, colloquii (n.): entrevista, conversación [1BAC]
 
-- comprehensus, -sa,: sum ver comprehendo
+- colloquor, dep.: falar [1BAC]
 
-- compulsus: ver compello
+- collum, -i n.: colo, pescozo [4ESO]
 
-- conatus, conatus: intento, esforzo
+- colo, -lis, -lere colui, cultum: cultivar colonus, -i -colono, campesiño, traballador, granxeiro, habitante [1BAC]
 
-- concido, concidere, concidi: derramarse, abaterse, caer, decaer
+- colubra, -ae (f.): cobra, serpe [2BAC]
 
-- concilio, 1ª: conciliar, unir, atraer, inclinar
+- columba, columbae (f.): pomba [4ESO]
 
-- conclave, conclavis (n.): habitación
+- columna, columna: columna, pilastra [1BAC]
 
-- concrepo, -is, -ere, -pui, -pitum: facer ruído, crepitar, rinchar
+- coma, comae (f.): cabeleira, ramada [1BAC]
 
-- concrepui: ver concrepo
+- comes, comitis, m. f.: compañeiro [4ESO]
 
-- condicio, condicionis (f.): rango, condición
+- comis, come: educado, fino, cortés [1BAC]
 
-- conditorium, conditorii: féretro, sepulcro, nicho
+- comitattus, -a, -um: acompañado comitatus, -us -acompañamento, comitiva, séquito [1BAC]
 
-- condo, condere, condidi, conditum: encerrar, ocultar
+- comiter: amablemente, cortesmente [4ESO]
+
+- comito: acompañar [1BAC]
+
+- comitor, comitari, comitatus sum: acompañar [1BAC]
+
+- Commagene, -es (f.): Comaxene [2BAC]
+
+- commeatus, commeatus: convoi, aprovisionamento de víveres [1BAC]
+
+- commemoro, 1ª: lembrar [1BAC]
+
+- commendo, commendare, commendavi, commendatum: recomendar [1BAC]
+
+- commisi: ver committo [1BAC]
+
+- commissus, -a, -um: unido, xunto [1BAC]
+
+- committo, -ttere, commisi, commissum: unir, xuntar, cometer [1BAC]
+
+- commodo 1º: pór a disposición, prestar [1BAC]
+
+- commodus, commoda, commodum: conveniente [4ESO]
+
+- Commodus, -i (m.): Cómodo [2BAC]
+
+- commotus, -ota, -otum: conmovido, axitado, alarmado [1BAC]
+
+- commoveo, -es, commovere, commovi, commotum (2): conmover, abalar [4ESO]
+
+- communis, commune: común [1BAC]
+
+- comoedia, -ae: comedia [4ESO]
+
+- comoedus, -i: comediante [4ESO]
+
+- compareo, -ere, -parui: aparecer, estar presente [2BAC]
+
+- comparo, lª: adquirir, lograr; comparar [1BAC]
+
+- compello, -llere, -pulli, compulsum: empuxar, impeler, empurrar [1BAC]
+
+- comperio, -ire, -peri, -pertum: descubrir, saber [2BAC]
+
+- competitor, competitoris (m.): competidor, rival [1BAC]
+
+- complector, complecti, complexus sum: abrazar [1BAC]
+
+- compleo, complere, complevi, completum: encher [4ESO]
+
+- complexus, complexus (m.): abrazo [1BAC]
+
+- complures, complura: moitos [1BAC]
+
+- compluvium, compluvii (n.): compluvio, estanque [1BAC]
+
+- compono, -ponere, -posui, -positum: arranxar, reunir [4ESO]
+
+- compositus, -a, -um: ver compono [4ESO]
+
+- composui: ver compono [4ESO]
+
+- comprehendo, -hendere, -prehendi, -prehensum: deter, prender [1BAC]
+
+- comprehensus, -sa,: sum ver comprehendo [1BAC]
+
+- compulsus: ver compello [1BAC]
+
+- conatus, conatus: intento, esforzo [1BAC]
+
+- concedo, -ere, -cessi, -cessum: conceder; ceder [2BAC]
+
+- concido, concidere, concidi: derramarse, abaterse, caer, decaer [1BAC]
+
+- concilio, 1ª: conciliar, unir, atraer, inclinar [1BAC]
+
+- concito, -are, -avi, -atum: excitar, sublevar, provocar [2BAC]
+
+- conclave, conclavis (n.): habitación [1BAC]
+
+- Concordia, -ae (f.): Concordia (cidade) [2BAC]
+
+- concrepo, -is, -ere, -pui, -pitum: facer ruído, crepitar, rinchar [1BAC]
+
+- concrepui: ver concrepo [1BAC]
+
+- condicio, condicionis (f.): rango, condición [1BAC]
+
+- conditor, -oris (m.): fundador [2BAC]
+
+- conditorium, conditorii: féretro, sepulcro, nicho [1BAC]
+
+- condo, condere, condidi, conditum: encerrar, ocultar [1BAC]
   1. se condere: refuxiarse
 
-- conduco: conducir
+- conduco: conducir [1BAC]
 
-- conduxi: ver conduco
+- conduxi: ver conduco [1BAC]
 
-- confarreatio, tionis: confarreación, unha forma de matrimonio
+- confarreatio, tionis: confarreación, unha forma de matrimonio [1BAC]
 
-- confeci: ver conficio
+- confeci: ver conficio [4ESO]
 
-- confectus, confecta, confectum: acabado; abatido
+- confectus, confecta, confectum: acabado; abatido [1BAC]
 
-- conficio, conficere, confeci, confectum: acabar; abater, matar
+- confero, -ferre, -tuli, collatum: levar, reunir; comparar; se conferre: dirixirse [2BAC]
 
-- confido, -dis, -dere, -si,: fisum + dat. - confiar
+- confestim (adv.): inmediatamente [2BAC]
 
-- configo, is, -ere, -fixi, fixum: cravar, atravesar, fundir
+- conficio, conficere, confeci, confectum: acabar; abater, matar [4ESO]
 
-- confisi: ver confido
+- confido, -dis, -dere, -si,: fisum + dat. - confiar [1BAC]
 
-- conicio, conicere, conieci, coniectum: lanzar, arroxar, tirar
+- configo, is, -ere, -fixi, fixum: cravar, atravesar, fundir [1BAC]
 
-- conieci: ver conicio
+- confisi: ver confido [1BAC]
 
-- coniungo, coniungere, coniunxi, coniunctum: xuntar, unir
+- confligo, -ere, -flixi, -flictum: combater, loitar [2BAC]
 
-- coniuratio, coniurationis: conxura, conspiración
+- confodio, -ere, -fodi, -fossum: traspasar, cravar [2BAC]
 
-- coniuro, coniurare, coniuravi, coniuratum: conspirar, conxurar
+- confugio, -ere, -fugi: refuxiarse [2BAC]
 
-- coniux, coniugis (f.): esposa, consorte
+- confundo, -ere, -fudi, -fusum: confundir, mesturar [2BAC]
 
-- conor, conari, conatus sum: tentar
+- congero, -ere, -gessi, -gestum: amontoar, acumular [2BAC]
 
-- conscendo, conscendere, conscendi: subir, montar, ascender
+- congrego, -are, -avi, -atum: reunir, congregar [2BAC]
 
-- conscientia, conscientiae: coñecemento
+- conicio, conicere, conieci, coniectum: lanzar, arroxar, tirar [1BAC]
 
-- conscisco: decidir
+- conieci: ver conicio [1BAC]
 
-- conscius, conscii (m.): cómplice
+- coniungo, coniungere, coniunxi, coniunctum: xuntar, unir [1BAC]
 
-- consecro, consecrare, consecravi: consagrar
+- coniuratio, coniurationis: conxura, conspiración [4ESO]
 
-- consedi: ver consido
+- coniuro, coniurare, coniuravi, coniuratum: conspirar, conxurar [4ESO]
 
-- consensi: ver consentio
+- coniux, coniugis (f.): esposa, consorte [1BAC]
 
-- consensus, censensus (m.): acordo, consenso
+- conor, conari, conatus sum: tentar [1BAC]
 
-- consentio, consentire, consensi, consensum: estar de acordo
+- conscendo, conscendere, conscendi: subir, montar, ascender [1BAC]
 
-- consequor, -qui, -cutus sum: seguir, ir detrás; lograr
+- conscientia, conscientiae: coñecemento [1BAC]
 
-- consero, conserere, conserui: suturar, coser
+- conscisco: decidir [1BAC]
 
-- conserui: ver consero
+- conscius, conscii (m.): cómplice [4ESO]
 
-- considero, 1ª: considerar, examinar
+- consecro, consecrare, consecravi: consagrar [1BAC]
 
-- consido, considere, consedi, consessum: sentar, acampar, durmir
+- consedi: ver consido [4ESO]
 
-- consilium, consilii (n.): plano, idea, consello
+- consenesco, -ere, -senui: envellecer [2BAC]
+
+- consensi: ver consentio [4ESO]
+
+- consensus, censensus (m.): acordo, consenso [1BAC]
+
+- consentio, consentire, consensi, consensum: estar de acordo [4ESO]
+
+- consequor, -qui, -cutus sum: seguir, ir detrás; lograr [1BAC]
+
+- consero, conserere, conserui: suturar, coser [1BAC]
+
+- conserui: ver consero [1BAC]
+
+- considero, 1ª: considerar, examinar [1BAC]
+
+- consido, considere, consedi, consessum: sentar, acampar, durmir [4ESO]
+
+- consilium, consilii (n.): plano, idea, consello [4ESO]
   1. consilium capere: facer un plano,idea,tomar unha decisión
 
-- consisto, consistere, constiti: deterse, quedar quieto
+- consisto, consistere, constiti: deterse, quedar quieto [1BAC]
 
-- consolatio, consolationis: consolo, axuda
+- consobrinus, -i (m.) / consobrina, -ae (f.): curmán, curmá [2BAC]
 
-- consolor 1ª dep.: consolar, calmar
+- consolatio, consolationis: consolo, axuda [1BAC]
 
-- conspectus, conspectus (m.): vista, mirada
+- consolor 1ª dep.: consolar, calmar [1BAC]
 
-- conspectus, -a,: um ver conspicio
+- conspectus, conspectus (m.): vista, mirada [1BAC]
 
-- conspexi: ver conspicio
+- conspectus, -a,: um ver conspicio [1BAC]
 
-- conspicio, conspicere, conspexi, conspectum: observar,ver, mirar
+- conspexi: ver conspicio [4ESO]
 
-- conspicor, conspici, canspicatus sum, dep.: observar, ver
+- conspicio, conspicere, conspexi, conspectum: observar,ver, mirar [4ESO]
 
-- conspicuus, conspicua, conspicuum: visible, notable cónsul
+- conspicor, conspici, canspicatus sum, dep.: observar, ver [1BAC]
 
-- constat, constare, cosnstitit: ser cousa sabida, constar
+- conspicuus, conspicua, conspicuum: visible, notable cónsul [1BAC]
 
-- constiti: ver consto
+- constat, constare, cosnstitit: ser cousa sabida, constar [1BAC]
 
-- constituo, -tuere, -stitui, -itutum: decidir; colocar, levantar
+- constiti: ver consto [1BAC]
 
-- consto, constas, constare, constiti: deterse, pararse
+- constituo, -tuere, -stitui, -itutum: decidir; colocar, levantar [4ESO]
 
-- consuetudo, consuetudinis (f.): costume
+- consto, constas, constare, constiti: deterse, pararse [1BAC]
 
-- consul, consulis (m.): cónsul
+- consuetudo, consuetudinis (f.): costume [1BAC]
 
-- consularis, consulare: consular, ex
+- consul, consulis (m.): cónsul [1BAC]
 
-- consulatus, consulatus (m.): consulado
+- consularis, consulare: consular, ex [1BAC]
 
-- consulo, -lere, -sului, -sultum: consultar, pensar en, mirar por
+- consulatus, consulatus (m.): consulado [1BAC]
 
-- consultum, consulti (n.): consulta, deliberación
+- consulo, -lere, -sului, -sultum: consultar, pensar en, mirar por [1BAC]
 
-- consultus, consultus: perito, experto
+- consultum, consulti (n.): consulta, deliberación [1BAC]
 
-- consultus, -a, -um: ver consulo
+- consultus, consultus: perito, experto [1BAC]
 
-- consumo, -sumere, -sumpsi, -sumptum: gastar, empregar, consumir
+- consultus, -a, -um: ver consulo [1BAC]
 
-- consumpsi: ver consumo
+- consumo, -sumere, -sumpsi, -sumptum: gastar, empregar, consumir [1BAC]
 
-- consumptus, -a, -um: ver comsumo
+- consumpsi: ver consumo [1BAC]
 
-- consurgo, consurgere, consurrexi: levantarse
+- consumptus, -a, -um: ver comsumo [1BAC]
 
-- contemno, -nis, -nere, contempsi, contentum: desprezar
+- consuo, -is, consuere, consui, consutum (3): coser [4ESO]
 
-- contempsi: ver contemno
+- consurgo, consurgere, consurrexi: levantarse [1BAC]
 
-- contendo, contendere, contendi: ir, dirixirse (apresuradamente)
+- contemno, -nis, -nere, contempsi, contentum: desprezar [1BAC]
 
-- contentio, contentionis (f.): debate, discusión
+- contempsi: ver contemno [1BAC]
 
-- contentus, contenta, contentum: satisfeito, contento
+- contendo, contendere, contendi: ir, dirixirse (apresuradamente) [4ESO]
 
-- contigi: ver contingo
+- contentio, contentionis (f.): debate, discusión [4ESO]
 
-- contineo, contines, -nere, tinui, contentum: conter
+- contentus, contenta, contentum: satisfeito, contento [4ESO]
 
-- contingo, contingere, contigi, contactum: tocar
+- contigi: ver contingo [1BAC]
+
+- contineo, contines, -nere, tinui, contentum: conter [1BAC]
+
+- contingo, contingere, contigi, contactum: tocar [1BAC]
   1. contigit nobis ut: tivemos a sorte de, tocounos en sorte
 
-- continuo: ao instante, inmediatamente
+- continuo: ao instante, inmediatamente [1BAC]
 
-- continuus, -nua, -nuum: continuo, seguido
+- continuus, -nua, -nuum: continuo, seguido [1BAC]
 
-- contio, contionis (f.): asemblea
+- contio, contionis (f.): asemblea [1BAC]
 
-- contra: adv. polo contrario, a súa vez, en frente; prep. contra + (ac.)
+- contra: adv. polo contrario, a súa vez, en frente; prep. contra + (ac.) [1BAC]
 
-- contractus, -ta,: tum ver contraho
+- contractus, -ta,: tum ver contraho [1BAC]
 
-- contraho, -trahere, -traxi, -tractum: reunir, xuntar, concentrar
+- contradico, -ere, -dixi, -dictum: contradicir, opoñerse [2BAC]
 
-- contrarius, contraria, contrarium: contrario, oposto a
+- contraho, -trahere, -traxi, -tractum: reunir, xuntar, concentrar [1BAC]
 
-- controversia, controversiae: controversia, discusión
+- contrarius, contraria, contrarium: contrario, oposto a [1BAC]
 
-- contumelia, contumeliae: aldraxe, afronta, inxuria
+- controversia, controversiae: controversia, discusión [4ESO]
 
-- conturbo, -turbare, -bavi, -batum: embrollar, perder a conta de
+- contumelia, contumeliae: aldraxe, afronta, inxuria [1BAC]
 
-- contus, conti (m.): pértega, gancho
+- conturbo, -turbare, -bavi, -batum: embrollar, perder a conta de [1BAC]
 
-- convalesco, convalescere, convalui: restablecerse, recuperarse
+- contus, conti (m.): pértega, gancho [1BAC]
 
-- convalui: ver convalesco
+- convalesco, convalescere, convalui: restablecerse, recuperarse [1BAC]
 
-- convenio, convenire, conveni: reunirse, acudir
+- convalui: ver convalesco [1BAC]
 
-- conversus, -sa,: sum ver converto
+- convenio, convenire, conveni: reunirse, acudir [1BAC]
 
-- converto, convertere, converti, conversum: desviar, destinar,
+- conversus, -sa,: sum ver converto [1BAC]
+
+- converto, convertere, converti, conversum: desviar, destinar, [1BAC]
   1. se convertere: volverse
 
-- conviva, -ae: comensal, convidado
+- convicium, -ii (n.): insulto, reproche [2BAC]
 
-- convivalis, convivale: de banquete, convival
+- convinco, -ere, -vici, -victum: probar a culpa, declarar culpábel [2BAC]
 
-- convoco, convocare, -cavi, convocatum: chamar, convocar, reunir
+- conviva, -ae: comensal, convidado [1BAC]
 
-- convolutus: ver convolvo
+- convivalis, convivale: de banquete, convival [1BAC]
 
-- coorior, cooriri, coortus sum: orixinarse, producirse
+- convivium, -ii (n.): banquete [2BAC]
 
-- coortus, -ta, -tum: nacido, xurdido,
+- convoco, convocare, -cavi, convocatum: chamar, convocar, reunir [1BAC]
 
-- copiae, copiarum, f. pl.: tropas
+- convolutus: ver convolvo [1BAC]
 
-- coquo, coquere, coxi, coctum: cociñar, cocer
+- coorior, cooriri, coortus sum: orixinarse, producirse [1BAC]
 
-- coquus, coqui (m.): cociñeiro
+- coortus, -ta, -tum: nacido, xurdido, [1BAC]
 
-- Cornelius, Cornelii: Cornelio (nome propio)
+- copa, -ae f.: taberneira [4ESO]
 
-- corona, coronae (f.): coroa, grilanda
+- copia, -ae (f.): abundancia; (pl.) tropas; recursos [2BAC]
 
-- corpus, corporis (n.): corpo
+- copiae, copiarum, f. pl.: tropas [1BAC]
 
-- correptus, -a,: um ver corripio
+- copiosus, -a, -um: abundante [2BAC]
 
-- corripio, corripere, -ripui, correptum: coller, agarrar, atrapar
+- coquo, coquere, coxi, coctum: cociñar, cocer [1BAC]
 
-- corrumpo, -is, -ere, corruptum: destruír, corromper
+- coquus, coqui (m.): cociñeiro [4ESO]
 
-- corruptus, -a, -um: ver corrumpo
+- Corinthus, -i (f.): Corinto; Corinthii: corintios [2BAC]
 
-- Corus, Cori (m.): Coro (vento del NO)
+- Corioli, -orum (m. pl.): Coríolos [2BAC]
 
-- cotidie: diariamente
+- Cornelius, Cornelii: Cornelio (nome propio) [4ESO]
 
-- coxi: ver coquo
+- cornu, -us (n.): corno; á (do exército) [2BAC]
 
-- cras: mañá
+- corona, coronae (f.): coroa, grilanda [4ESO]
 
-- crastinus, -a, -um: do día de mañá
+- corpus, corporis (n.): corpo [1BAC]
 
-- creatus: ver credo
+- correptus, -a,: um ver corripio [1BAC]
 
-- credo, credere, credidi( + dat).: confiar, crer en, dar crédito
+- corrigo, -ere, -rexi, -rectum: corrixir, endereitar [2BAC]
 
-- cremo, -mare, -mavi, -matum: incinerar, queimar, destruír
+- corripio, corripere, -ripui, correptum: coller, agarrar, atrapar [1BAC]
 
-- creo, creare, creavi, creatum: nomear, facer
+- corrumpo, -is, -ere, corruptum: destruír, corromper [1BAC]
 
-- Crepereius, -ii: Crepereo (nome propio)
+- corruptus, -a, -um: ver corrumpo [1BAC]
 
-- crepidarius, -ii: zapateiro de sandalias, sandalias
+- Corsica, -ae f.: Córsega [4ESO]
 
-- crepidatus, -a, -um: calzado con sandalias
+- Corvinus, -i (m.): Corvino [2BAC]
 
-- cresco, crescere, crevi, cretum: medrar, crecer
+- Corus, Cori (m.): Coro (vento del NO) [1BAC]
 
-- crimen, criminis (n.): acusación, crime
+- corvus, -i (m.): corvo [2BAC]
 
-- crines, crinium, m. pl.: cabelos, cabeleira
+- cotidie: diariamente [4ESO]
 
-- Crispus, Crispi: Crispo (nome propio)
+- Cottius, -ii (m.): Cotio [2BAC]
 
-- cristianus, -na, -num: cristián
+- coxi: ver coquo [1BAC]
 
-- croceus, crocea, croceum: amarelo
+- cras: mañá [1BAC]
 
-- crocodrilus, -li: crocodilo
+- Crassus, -i m.: Craso [4ESO]
 
-- cruce affigere: crucificar, cravar na cruz
+- crastinus, -a, -um: do día de mañá [1BAC]
 
-- crudelis, crudele: cruel
+- creatus: ver credo [4ESO]
 
-- crudeliter: cruelmente
+- credo, credere, credidi( + dat).: confiar, crer en, dar crédito [4ESO]
 
-- cruentus, -a,-um: cruento, de sangue
+- cremo, -mare, -mavi, -matum: incinerar, queimar, destruír [4ESO]
 
-- crux, crucis (f.): cruz
+- creo, creare, creavi, creatum: nomear, facer [1BAC]
+
+- Crepereius, -ii: Crepereo (nome propio) [1BAC]
+
+- crepidarius, -ii: zapateiro de sandalias, sandalias [1BAC]
+
+- crepidatus, -a, -um: calzado con sandalias [1BAC]
+
+- cresco, crescere, crevi, cretum: medrar, crecer [1BAC]
+
+- Creta, -ae f.: Creta [4ESO]
+
+- crimen, criminis (n.): acusación, crime [1BAC]
+
+- crines, crinium, m. pl.: cabelos, cabeleira [1BAC]
+
+- Crinitus, -i (m.): Crinito [2BAC]
+
+- Crispus, Crispi: Crispo (nome propio) [1BAC]
+
+- cristianus, -na, -num: cristián [1BAC]
+
+- croceus, crocea, croceum: amarelo [4ESO]
+
+- crocodrilus, -li: crocodilo [1BAC]
+
+- cruce affigere: crucificar, cravar na cruz [1BAC]
+
+- crudelis, crudele: cruel [4ESO]
+
+- crudelitas, -atis (f.): crueldade [2BAC]
+
+- crudeliter: cruelmente [4ESO]
+
+- cruentus, -a,-um: cruento, de sangue [1BAC]
+
+- crumena, -ae f.: bolsa dos cartos [4ESO]
+
+- crus, cruris n.: perna [4ESO]
+
+- Crustumini, -orum (m. pl.): crustuminos [2BAC]
+
+- crux, crucis (f.): cruz [1BAC]
   1. cruce affgere: crucificar, cravar na cruz
 
-- cubiculum, cubiculi (n.): habitación
+- crystallinus, -a, -um: de cristal [2BAC]
 
-- cubito, cubitare, cubitavi: estar deitado, xacer, durmir
+- Ctesiphon, -ontis (f.): Ctesifonte [2BAC]
 
-- cucurri: ver curro
+- cubiculum, cubiculi (n.): habitación [4ESO]
 
-- cui: ver qui / quis
+- cubito, cubitare, cubitavi: estar deitado, xacer, durmir [1BAC]
 
-- cuius: ver qui / quis
+- cucurri: ver curro [4ESO]
 
-- culina, culinae (f.): cociña
+- cui: ver qui / quis [4ESO]
 
-- culpa, culpae (f.): culpa
+- cuius: ver qui / quis [4ESO]
+
+- culina, culinae (f.): cociña [4ESO]
+
+- culpa, culpae (f.): culpa [1BAC]
   1. illius culpa: pola súa culpa
 
-- culpo, culpare, culpavi: culpar, censurar, acusar
+- culpo, culpare, culpavi: culpar, censurar, acusar [1BAC]
 
-- cultellum, -i: coitelo
+- cultellum, -i: coitelo [1BAC]
 
-- cultrum, cultri (n.): coitelo, navalla
+- cultrum, cultri (n.): coitelo, navalla [1BAC]
 
-- cum: conx. cando, posto que, dado que; prepos. con (+ abl.)
+- cultus, -us (m.): modo de vida, ostentación; cultivo [2BAC]
 
-- cumulatus, -ta, tum: acumulado
+- cum: conx. cando, posto que, dado que; prepos. con (+ abl.) [4ESO]
 
-- cumulus, cumuli (m.): cúmulo, montón
+- cumulatus, -ta, tum: acumulado [1BAC]
 
-- cunctanter: con calma, lentitude, parsimonia, dubidando
+- cumulus, cumuli (m.): cúmulo, montón [4ESO]
 
-- cunctor, cunctari, cunctatus sum: atrasarse, vacilar
+- cunctanter: con calma, lentitude, parsimonia, dubidando [1BAC]
 
-- cunctus, cuncta, cunctum: todo
+- cunctor, cunctari, cunctatus sum: atrasarse, vacilar [1BAC]
 
-- cupiditas, cupiditatis (f.): desexo
+- cunctus, cuncta, cunctum: todo [1BAC]
 
-- cupido, cupidinis (f.): desexo
+- cupiditas, cupiditatis (f.): desexo [1BAC]
 
-- Cupido, Cupidinis (m.): Cupido (deus do amor)
+- cupido, cupidinis (f.): desexo [1BAC]
 
-- cupidus, cupida, cupidum: apaixonado, ardoroso
+- Cupido, Cupidinis (m.): Cupido (deus do amor) [1BAC]
 
-- cupio, cupere, cupivi, cupitum: desexar, querer
+- cupidus, cupida, cupidum: apaixonado, ardoroso [1BAC]
 
-- cur?: ¿por qué?
+- cupio, cupere, cupivi, cupitum: desexar, querer [4ESO]
 
-- cura, curae (f.): preocupación, coidado
+- cur?: ¿por qué? [4ESO]
+
+- cura, curae (f.): preocupación, coidado [4ESO]
   1. curae esse alicui: ser obxecto de atención para alguén
 
-- curator, curatoris (m.): comisario
+- curator, curatoris (m.): comisario [1BAC]
 
-- curia, curiae (f.): curia (sede do senado)
+- curia, curiae (f.): curia (sede do senado) [1BAC]
 
-- curo, curare, curavi: coidar, administrar
+- Curius, -ii (m.): Curio [2BAC]
+
+- curo, curare, curavi: coidar, administrar [4ESO]
   1. nihil curo: non me importa nada
 
-- curro, currere, cucurri: correr
+- curro, currere, cucurri: correr [4ESO]
 
-- currus, currus: carro, carreta
+- currus, currus: carro, carreta [1BAC]
 
-- cursus, cursus (m.): rumbo, carreira
+- Cursor, -oris (m.): Cursor [2BAC]
 
-- curvamen, curvaminis (n.): curvatura
+- cursus, cursus (m.): rumbo, carreira [1BAC]
 
-- cuspis, cuspidis (f.): punta
+- curvamen, curvaminis (n.): curvatura [1BAC]
 
-- custodio, custodire, custodivi, custoditum: gardar, custodiar
+- cuspis, cuspidis (f.): punta [1BAC]
 
-- custodius, ii: vixiante gardián
+- custodia, -ae (f.): custodia, garda; prisión [2BAC]
 
-- custos, custodis: vixiante
+- custodio, custodire, custodivi, custoditum: gardar, custodiar [4ESO]
 
-- cutis, cutis: pel, cute CH
+- custodius, ii: vixiante gardián [1BAC]
+
+- custos, custodis: vixiante [4ESO]
+
+- cutis, cutis: pel, cute CH [4ESO]
+
+- Cybele, -es (f.): Cibeles (deusa nai) [2BAC]
+
+- Cyzicus, -i (f.): Cícico [2BAC]
 
 ## D
 
-- da, dabo: ver do
+- da, dabo: ver do [4ESO]
 
-- damno, damnare, damnavi, damnatum: condenar
+- Daci, -orum (m. pl.): dacios; Dacia: Dacia [2BAC]
 
-- damnosus, damnosa, damnosum: pernicioso, nocivo, funesto
+- Dalmatia, -ae (f.): Dalmacia [2BAC]
 
-- dat.: persuadir
+- damno, damnare, damnavi, damnatum: condenar [1BAC]
 
-- datus: ver do
+- damnosus, damnosa, damnosum: pernicioso, nocivo, funesto [1BAC]
 
-- de + abl.: de, desde; sobre, acerca de
+- Danubius, -ii m.: Danubio [4ESO]
 
-- dea, deae (f.): deusa
+- dat.: persuadir [1BAC]
 
-- debeo, debere, debui, debitum: deber
+- datus: ver do [4ESO]
 
-- Deceangli, -orum: Deceanglos, pobo de Inglaterra
+- Davus, -i m.: Davo [4ESO]
 
-- decem: dez
+- de + abl.: de, desde; sobre, acerca de [4ESO]
 
-- decens /deciens: dez veces, moitas veces
+- dea, deae (f.): deusa [4ESO]
 
-- decepi: ver decipio
+- debeo, debere, debui, debitum: deber [4ESO]
 
-- deceptus: ver decipio
+- Deceangli, -orum: Deceanglos, pobo de Inglaterra [1BAC]
 
-- decerno, -nis, decernere, decrevi, decretum: decretar, ordenar
+- decedo, -ere, -cessi, -cessum: retirarse; morrer [2BAC]
 
-- decet, decere, decuit: estar ben, convir
+- decem: dez [4ESO]
 
-- decido, decidere, decidi: caer
+- decemvir, -i (m.): decénviro [2BAC]
 
-- deciens: ver decens
+- decens /deciens: dez veces, moitas veces [1BAC]
 
-- decimus, decima, decimum: décimo
+- decepi: ver decipio [1BAC]
 
-- decipio, decipere, decepi, deceptum: enganar, burlar
+- deceptus: ver decipio [1BAC]
 
-- declamo 1ª: declamar, recitar
+- decerno, -nis, decernere, decrevi, decretum: decretar, ordenar [1BAC]
 
-- declaro 1ª: declarar
+- decet, decere, decuit: estar ben, convir [1BAC]
 
-- decorus, decora, decorum: decoroso, conveniente
+- Decibalus, -i (m.): Decébalo [2BAC]
 
-- decrevi: ver decerno
+- decido, decidere, decidi: caer [4ESO]
 
-- decurro, decurrere, decurri: correr, baixar correndo; navegar
+- deciens: ver decens [1BAC]
 
-- decus, decoris (n.): gloria, honra
+- decies (adv.): dez veces [2BAC]
 
-- dedecus, dedecoris (n.): deshonra, ignominia
+- decimus, decima, decimum: décimo [1BAC]
 
-- dedere: ver dedo
+- decipio, decipere, decepi, deceptum: enganar, burlar [1BAC]
 
-- dedi: ver do
+- Decius, -ii (m.): Decio [2BAC]
 
-- dedicatus: ver dedico
+- declamo 1ª: declamar, recitar [1BAC]
 
-- dedico. 1ª: dedicar
+- declaro 1ª: declarar [1BAC]
 
-- dedo, dedis, dedere, dedidi: entregar
+- decorus, decora, decorum: decoroso, conveniente [4ESO]
 
-- deduco, -cis, -cere, deduxi, deduxtum: deducir deductus, deducta, deductum ver deduco
+- decrevi: ver decerno [1BAC]
 
-- defendo, defendere, defendi, defensum: defender
+- decurro, decurrere, decurri: correr, baixar correndo; navegar [1BAC]
 
-- defensio, -sionis: defensa, protección
+- decus, decoris (n.): gloria, honra [1BAC]
 
-- defessus, defessa, defessum: esgotado, fatigado
+- dedecus, dedecoris (n.): deshonra, ignominia [1BAC]
 
-- deficio, deficis, deficiere, defeci, defectum: faltar
+- dedere: ver dedo [1BAC]
 
-- deficit: falta
+- dedi: ver do [4ESO]
 
-- defigo, defigis, defigere, defixi, defisum: cravar, gravar
+- dedicatio, -onis (f.): inauguración, dedicación [2BAC]
 
-- defixio, -xionis: sortilexio, nigromancia, esconxuro, meigallo
+- dedicatus: ver dedico [1BAC]
 
-- defixus: ver defigo
+- dedico. 1ª: dedicar [1BAC]
 
-- deflecto, deflectere, deflexi: desviarse, apartarse (do camiño)
+- deditio, -onis (f.): rendición; in deditionem accipere: aceptar a rendición [2BAC]
 
-- deformis, -me: deforme, mal feito
+- dedo, dedis, dedere, dedidi: entregar [1BAC]
 
-- defunctus, defuncta, defunctum: morto, defunto
+- deduco, -cis, -cere, deduxi, deduxtum: deducir deductus, deducta, deductum ver deduco [1BAC]
 
-- dehisco, dehiscere: abrirse, fender
+- defendo, defendere, defendi, defensum: defender [1BAC]
 
-- dei: ver deus
+- defensio, -sionis: defensa, protección [1BAC]
 
-- deicio, deicere, deieci, deiectum: tirar, arroxar, derribar
+- defensor, -oris (m.): defensor [2BAC]
 
-- deiectus: ver deicio
+- defero, -ferre, -tuli, -latum: levar; ofrecer, conceder; inscribir (no censo) [2BAC]
 
-- dein: = deinde
+- defessus, defessa, defessum: esgotado, fatigado [1BAC]
 
-- deinde: logo, despois
+- deficio, deficis, deficiere, defeci, defectum: faltar [1BAC]
 
-- delecto, delectare, delectavi, delectatum: divertir, deleitar
+- deficit: falta [1BAC]
 
-- delectus, -ta, -tum: escollido, elixido
+- defigo, defigis, defigere, defixi, defisum: cravar, gravar [1BAC]
 
-- deleo, delere, delevi, deletum: destruír
+- defixio, -xionis: sortilexio, nigromancia, esconxuro, meigallo [1BAC]
 
-- deliciae, deliciarum, f. pl.: cariño, encanto
+- defixus: ver defigo [1BAC]
 
-- deligo, deligare, deligavi, deligatum: atar, amarrar
+- deflecto, deflectere, deflexi: desviarse, apartarse (do camiño) [1BAC]
 
-- deligo, deligere, delegi, delectum: elixir, escoller
+- deformis, -me: deforme, mal feito [1BAC]
 
-- demano, demanare, demanavi: fluír, manar, nacer
+- deformo, -are, -avi, -atum: deformar, desfigurar [2BAC]
 
-- demissus, demissa, demissum: abatido, tirado, baixo
+- defunctus, defuncta, defunctum: morto, defunto [1BAC]
 
-- demitto, demittere, demisi, demissum: facer baixar, deixar caer
+- defungor, -i, -functus sum: morrer [2BAC]
 
-- demonstro, -trare, -travi, -tratum: indicar, mostrar
+- dehisco, dehiscere: abrirse, fender [1BAC]
 
-- demoveo, demoves. -vere, -movi, -motum: apartar
+- dei: ver deus [4ESO]
 
-- demovi: ver demoveo
+- deicio, deicere, deieci, deiectum: tirar, arroxar, derribar [1BAC]
 
-- demum: por fin
+- deiectus: ver deicio [1BAC]
+
+- dein: = deinde [4ESO]
+
+- deinceps (adv.): despois, a continuación [2BAC]
+
+- deinde: logo, despois [4ESO]
+
+- delecto, delectare, delectavi, delectatum: divertir, deleitar [4ESO]
+
+- delectus, -ta, -tum: escollido, elixido [1BAC]
+
+- deleo, delere, delevi, deletum: destruír [4ESO]
+
+- Delia, -ae f.: Delia [4ESO]
+
+- deliciae, deliciarum, f. pl.: cariño, encanto [1BAC]
+
+- deligo, deligare, deligavi, deligatum: atar, amarrar [4ESO]
+
+- deligo, deligere, delegi, delectum: elixir, escoller [1BAC]
+
+- delinquo, -ere, -liqui, -lictum: cometer unha falta [2BAC]
+
+- deludo, -ere, -lusi, -lusum: burlar, enganar [2BAC]
+
+- demano, demanare, demanavi: fluír, manar, nacer [1BAC]
+
+- demergo, -ere, -mersi, -mersum: afundir [2BAC]
+
+- Demetrius, -ii (m.): Demetrio [2BAC]
+
+- demissus, demissa, demissum: abatido, tirado, baixo [1BAC]
+
+- demitto, demittere, demisi, demissum: facer baixar, deixar caer [1BAC]
+
+- demonstro, -trare, -travi, -tratum: indicar, mostrar [1BAC]
+
+- demoveo, demoves. -vere, -movi, -motum: apartar [1BAC]
+
+- demovi: ver demoveo [1BAC]
+
+- demum: por fin [1BAC]
   1. tum demum: entón, por fin
 
-- denarius, -narii: denario, moeda
+- denarius, -narii: denario, moeda [4ESO]
 
-- denique: finalmente
+- denique: finalmente [4ESO]
 
-- dens, dentis (m.): dente
+- dens, dentis (m.): dente [4ESO]
 
-- densus, densa, densum: espeso, denso
+- densus, densa, densum: espeso, denso [1BAC]
 
-- denuntio, 1ª: denunciar, aclarar, dar a coñecer
+- Dentatus, -i (m.): Dentato [2BAC]
 
-- depello, depellere, depuli: rexeitar
+- denuntio, 1ª: denunciar, aclarar, dar a coñecer [1BAC]
 
-- deploro 1ª: laiarse, queixarse
+- depello, depellere, depuli: rexeitar [1BAC]
 
-- depono, -ponere, -posui, -positum: pór, pór no chan, abandonar
+- deploro 1ª: laiarse, queixarse [1BAC]
 
-- deposui: ver depono
+- depono, -ponere, -posui, -positum: pór, pór no chan, abandonar [4ESO]
 
-- deprehendo, -dis, -dere. -hendi, deprehensum: coller, capturar
+- deposui: ver depono [4ESO]
 
-- depromo,-is, -ere, deprompsi, depromptum: sacar, extraer, coller
+- depravo, -are, -avi, -atum: depravar, corromper [2BAC]
 
-- depuli: ver depello
+- deprecatio, -onis (f.): súplica [2BAC]
 
-- dereptus, -ta,: tum ver deripio
+- deprehendo, -dis, -dere. -hendi, deprehensum: coller, capturar [1BAC]
 
-- derideo, deridere, derisi, derisum: burlarse de
+- depromo,-is, -ere, deprompsi, depromptum: sacar, extraer, coller [1BAC]
 
-- deripio, -is, -ere, -ripui, -eptum: arrancar, quitar, sacar
+- depuli: ver depello [1BAC]
 
-- deripui: ver deripio
+- dereptus, -ta,: tum ver deripio [1BAC]
 
-- derisi: ver derideo
+- derideo, deridere, derisi, derisum: burlarse de [1BAC]
 
-- descendo, descendere, descendi: baixar
+- deripio, -is, -ere, -ripui, -eptum: arrancar, quitar, sacar [1BAC]
 
-- describo, -bis, -bere, -cripsi, -ptum: copiar, describir
+- deripui: ver deripio [1BAC]
 
-- desero, deserere, deserui, desertum: abandonar, deixar atrás desertus, deserta, desertum ver desero; deserto
+- derisi: ver derideo [1BAC]
 
-- deserui: ver desero
+- descendo, descendere, descendi: baixar [4ESO]
 
-- desiderium, desiderii (n.): nostalxia, morriña
+- describo, -bis, -bere, -cripsi, -ptum: copiar, describir [1BAC]
 
-- desilio, desilire, desilui: saltar
+- desero, deserere, deserui, desertum: abandonar, deixar atrás desertus, deserta, desertum ver desero; deserto [1BAC]
 
-- desino, desinere: deixar de, cesar
+- desertum, -i n.: deserto [4ESO]
 
-- desisto, desistis, desistere, desisti: desistir, cesar, parar
+- deserui: ver desero [1BAC]
 
-- despero, desperare, desperavi: desesperar, perder a esperanza
+- desiderium, desiderii (n.): nostalxia, morriña [1BAC]
 
-- despexi: ver despicio
+- desilio, desilire, desilui: saltar [4ESO]
 
-- despicio, -is, -ere. -pexi, -pectum: mirar, desprezar
+- desino, desinere: deixar de, cesar [1BAC]
 
-- destinatus, destinata, destinatum: firme, resolto
+- desisto, desistis, desistere, desisti: desistir, cesar, parar [1BAC]
 
-- destino 1ª: fixar, suxeitar, destinar
+- despero, desperare, desperavi: desesperar, perder a esperanza [4ESO]
 
-- destituo, -uis, -uere, titui, -titutum: pór, colocar, deixar
+- despexi: ver despicio [1BAC]
 
-- destrictus, -ta, tum: rigoroso, severo
+- despicio, -is, -ere. -pexi, -pectum: mirar, desprezar [1BAC]
 
-- destringo, -gere, -inxi, destrictum: desenvaiñar, desenfundar
+- destinatus, destinata, destinatum: firme, resolto [1BAC]
 
-- destrinxi: ver destringo
+- destino 1ª: fixar, suxeitar, destinar [1BAC]
 
-- destructus, -a, um: ver destruo; destruído, desfeito
+- destituo, -uis, -uere, titui, -titutum: pór, colocar, deixar [1BAC]
 
-- destruo, destruere, destruxi, destructum: derribar, abater
+- destrictus, -ta, tum: rigoroso, severo [1BAC]
 
-- desum, deesse, defui: faltar
+- destringo, -gere, -inxi, destrictum: desenvaiñar, desenfundar [4ESO]
 
-- detestatus, -ta, -tum: detestado, odiado
+- destrinxi: ver destringo [4ESO]
 
-- detestor, 1ª: detestar, apartar, conxurar
+- destructus, -a, um: ver destruo; destruído, desfeito [1BAC]
 
-- detractus: ver detraho
+- destruo, destruere, destruxi, destructum: derribar, abater [1BAC]
 
-- detraho, -here, detraxi, detractum: derribar, arrancar, sacar
+- desum, deesse, defui: faltar [1BAC]
 
-- detraxi: ver detraho
+- detergeo, -ere, -tersi, -tersum: enxugar, limpar [2BAC]
 
-- deturbo, deturbare, deturbavi, deturbatum: arroxar, precipitar
+- deterreo, -ere, -ui, -itum: disuadir, desanimar [2BAC]
 
-- deus, dei (m.): deus
+- detestatus, -ta, -tum: detestado, odiado [1BAC]
+
+- detestor, 1ª: detestar, apartar, conxurar [1BAC]
+
+- detractus: ver detraho [1BAC]
+
+- detraho, -here, detraxi, detractum: derribar, arrancar, sacar [1BAC]
+
+- detraxi: ver detraho [1BAC]
+
+- deturbo, deturbare, deturbavi, deturbatum: arroxar, precipitar [1BAC]
+
+- devinco, -ere, -vici, -victum: vencer completamente, someter [2BAC]
+
+- deus, dei (m.): deus [4ESO]
   1. di manes: os deuses Manes, os espíritos dos mortos
   2. di immortales!: polos deuses inmortais!
 
-- Deva, Devae (f.): Chester
+- Deva, Devae (f.): Chester [1BAC]
 
-- devoro, devorare, devoravi, devoratum: devorar, engulir
+- devoro, devorare, devoravi, devoratum: devorar, engulir [1BAC]
 
-- devoveo, devovere, devovi devotum: maldicir
+- devoveo, devovere, devovi devotum: maldicir [1BAC]
 
-- dexter, dextera, dexterum: dereito, que está de pé ou a dereita
+- dexter, dextera, dexterum: dereito, que está de pé ou a dereita [1BAC]
 
-- dextra, dextrae (f.): a man dereita
+- dextra, dextrae (f.): a man dereita [1BAC]
 
-- di: ver deus
+- di: ver deus [4ESO]
 
-- diadema, -ae: diadema, cinta
+- diadema, -ae: diadema, cinta [1BAC]
 
-- Diaulus, Diauli: Diaulo dic imperativo de dico
+- Diaulus, Diauli: Diaulo dic imperativo de dico [1BAC]
 
-- dico, dicere, dixi, dictum: dicir
+- dico, dicere, dixi, dictum: dicir [4ESO]
   1. male dicere: insultar; inxuriar, ofender
   2. sacramentum dicere: prestar xuramento (militar)
 
-- dicto, dictare, dictavi, dictatum: dictar
+- dictator, -oris (m.): ditador [2BAC]
 
-- dictus, dicta, dictum: dito, falado
+- dictatura, -ae (f.): ditadura [2BAC]
 
-- didici: ver disco
+- dicto, dictare, dictavi, dictatum: dictar [1BAC]
 
-- Dido, Didonis: Dido, raíña de Cartago
+- dictum, -i (n.): dito, frase [2BAC]
 
-- dies, diei, m. f.: día, data
+- dictus, dicta, dictum: dito, falado [1BAC]
+
+- didici: ver disco [4ESO]
+
+- Dido, Didonis: Dido, raíña de Cartago [1BAC]
+
+- dies, diei, m. f.: día, data [4ESO]
   1. dies festus, diei festi (m.): festa, día festivo
 
-- dies natalis, diei natales (m.): aniversario
+- dies natalis, diei natales (m.): aniversario [1BAC]
 
-- differo, differre, distuli, dilatum: aprazar
+- differo, differre, distuli, dilatum: aprazar [1BAC]
 
-- difficilis, difficile: difícil, obstinado, indómito
+- difficilis, difficile: difícil, obstinado, indómito [4ESO]
 
-- difficultas, difficultatis: dificultade
+- difficultas, difficultatis: dificultade [1BAC]
 
-- diffido, diffidere + dat.: desconfiar de
+- diffido, diffidere + dat.: desconfiar de [1BAC]
 
-- diffisi: ver diffido
+- diffisi: ver diffido [1BAC]
 
-- diffisus, -a,: um ver diffido deter, reter
+- diffisus, -a,: um ver diffido deter, reter [1BAC]
 
-- digitus, -i: dedo
+- diffugio, -ere, -fugi: dispersarse fuxindo [2BAC]
 
-- dignitas, dignitatis (f.): dignidade, mérito, prestixio
+- diffundo, -ere, -fudi, -fusum: estender, ampliar [2BAC]
 
-- dignus, digna, dignum + abl.: merecedor, digno
+- digitus, -i: dedo [4ESO]
 
-- dii: ver deus
+- dignitas, dignitatis (f.): dignidade, mérito, prestixio [4ESO]
 
-- dilanio 1ª: desgarrar, esnaquizar
+- dignor, -ari, -atus sum: considerar digno, dignarse [2BAC]
 
-- dilexi: ver diligo
+- dignus, digna, dignum + abl.: merecedor, digno [1BAC]
 
-- diligenter: atentamente, coidadosamente, escrupulosamente
+- dii: ver deus [4ESO]
 
-- diligentia, diligentiae (f.): atención, dilixencia, celo, coidado
+- dilanio 1ª: desgarrar, esnaquizar [1BAC]
 
-- diligo, diligere, dilexi: apreciar, considerar
+- dilexi: ver diligo [1BAC]
 
-- diluvium, -ii: diluvio
+- diligens, -entis: dilixente, coidadoso [2BAC]
 
-- dimisi: ver dimitto
+- diligenter: atentamente, coidadosamente, escrupulosamente [4ESO]
 
-- Dimitila, -ae: Dimitila (nome propio)
+- diligentia, diligentiae (f.): atención, dilixencia, celo, coidado [1BAC]
 
-- dimitto, -tere, dimisi, dimissum: despedir, deixar marchar
+- diligo, diligere, dilexi: apreciar, considerar [1BAC]
 
-- Diodorus, -i: Diodoro (nome propio)
+- diluvium, -ii: diluvio [4ESO]
 
-- Diogenes: Dióxenes (nome propio)
+- dimico, -are, -avi, -atum: loitar, combater [2BAC]
 
-- direptus, direpta, direptum: ver diripio
+- dimidium, -ii (n.): metade [2BAC]
 
-- direxi: ver dirigo
+- diminuo, -ere, -ui, -utum: diminuír, reducir [2BAC]
 
-- dirigo, dirigere, direxi, directum: dirixir, gobernar
+- dimisi: ver dimitto [1BAC]
 
-- diripio, diripis, diripere, diripui, direptum: saquear
+- Dimitila, -ae: Dimitila (nome propio) [1BAC]
 
-- diripui: ver diripio
+- dimitto, -tere, dimisi, dimissum: despedir, deixar marchar [1BAC]
 
-- dirus, dira, dirum: terrible, espantoso
+- Diodorus, -i: Diodoro (nome propio) [4ESO]
 
-- discedo, discedere, discessi: marcharse
+- Diogenes: Dióxenes (nome propio) [1BAC]
 
-- discerno, discernere, discrevi, discretum: distinguir
+- direptus, direpta, direptum: ver diripio [1BAC]
 
-- discessi: ver discedo
+- direxi: ver dirigo [1BAC]
 
-- disciplina, disciplinae: ensino, formación, materia
+- dirigo, dirigere, direxi, directum: dirixir, gobernar [1BAC]
 
-- discipulus, discipuli (m.): discípulo, alumno
+- diripio, diripis, diripere, diripui, direptum: saquear [1BAC]
 
-- disco, discere, didici: aprender
+- diripui: ver diripio [1BAC]
 
-- discordia, discordiae (f.): disensión, discordia
+- diruo, -ere, -rui, -rutum: destruír, derrubar [2BAC]
 
-- discrimen, -is (n.): división, separación; situación crítica
+- dirus, dira, dirum: terrible, espantoso [4ESO]
 
-- discus,: i disco, lanzamento de disco
+- Dis Manibus (D. M.): aos deuses manes (os espíritos dos mortos) [4ESO]
 
-- disicio, -cere, disieci, -ectum: separar, dispersar, desbaratar
+- discedo, discedere, discessi: marcharse [4ESO]
 
-- disiectus, -a, -um: separado, disperso, afastado
+- discerno, discernere, discrevi, discretum: distinguir [1BAC]
 
-- dispar, xen. disparis: desigual
+- discessi: ver discedo [4ESO]
 
-- dispergo, dispergere, dispersi, dispersus: dispersar, espallar
+- disciplina, disciplinae: ensino, formación, materia [1BAC]
 
-- dispicio, dispicere, dispexi, dispectum: considerar, mirar
+- discipulus, discipuli (m.): discípulo, alumno [4ESO]
 
-- displicio, -is, -ere, -cui, -citum: desagradar, desgustar
+- disco, discere, didici: aprender [4ESO]
 
-- displicui: ver displicio
+- discordia, discordiae (f.): disensión, discordia [1BAC]
 
-- disseco, -care, -secui, dissectum: cortar, facer anacos dissectus, dissecta, dissectum ver disseco
+- discrimen, -is (n.): división, separación; situación crítica [4ESO]
 
-- dissentio, dissentire, dissensi: disentir, non estar de acordo
+- discus,: i disco, lanzamento de disco [4ESO]
 
-- dissimulo, 1ª: disimular
+- disicio, -cere, disieci, -ectum: separar, dispersar, desbaratar [1BAC]
 
-- dissolutio, dissolutionis (f.): desintegración, desmembramento
+- disiectus, -a, -um: separado, disperso, afastado [1BAC]
 
-- dissolutus, -a, -um: disolvido, separado
+- dispar, xen. disparis: desigual [1BAC]
 
-- dissolvo, dissolvere, dissolvi, dissolutum: disolver, disipar
+- dispergo, dispergere, dispersi, dispersus: dispersar, espallar [1BAC]
 
-- distraho, -is, -ere, traxi, -tractum: arrastrar, dividir, romper
+- dispertio, -ire, -ivi, -itum: repartir [2BAC]
 
-- distribuo, distribuere, distribui, distributum: distribuír
+- dispicio, dispicere, dispexi, dispectum: considerar, mirar [1BAC]
 
-- distringo, distringere, distrinxi, districtum: distraer, ocupar
+- displiceo, -ere, -ui, -itum: desagradar [2BAC]
 
-- distuli: ver differo
+- displicio, -is, -ere, -cui, -citum: desagradar, desgustar [1BAC]
 
-- ditis, dite: rico
+- displicui: ver displicio [1BAC]
 
-- diu: longo tempo
+- disputo, -as, -are, -avi, -atum (1): discutir [4ESO]
 
-- diutius: por máis tempo
+- disseco, -care, -secui, dissectum: cortar, facer anacos dissectus, dissecta, dissectum ver disseco [4ESO]
 
-- diversus, -a, -um: diferente, distinto, oposto, contrario
+- dissentio, dissentire, dissensi: disentir, non estar de acordo [1BAC]
 
-- dives, xen. divitis: rico
+- dissimulatio, -onis (f.): disimulo, indiferenza [2BAC]
 
-- divido, dividere, divisi, divisum: separar
+- dissimulo, 1ª: disimular [1BAC]
 
-- divisi: ver divido
+- dissolutio, dissolutionis (f.): desintegración, desmembramento [1BAC]
 
-- divisor, -oris: repartidor, distribuidor
+- dissolutus, -a, -um: disolvido, separado [1BAC]
 
-- divitiae, divitiarum, f. pl.: riqueza
+- dissolvo, dissolvere, dissolvi, dissolutum: disolver, disipar [1BAC]
 
-- divortium, divortii (n.): divorcio
+- distraho, -is, -ere, traxi, -tractum: arrastrar, dividir, romper [1BAC]
 
-- divus, divi (m.): deuses
+- distribuo, distribuere, distribui, distributum: distribuír [1BAC]
 
-- dixi: ver dico
+- distringo, distringere, distrinxi, districtum: distraer, ocupar [1BAC]
 
-- do, dare, dedi, datum: dar, propoñer, presentar
+- distuli: ver differo [1BAC]
+
+- ditis, dite: rico [1BAC]
+
+- dito, -are, -avi, -atum: enriquecer [2BAC]
+
+- diu: longo tempo [4ESO]
+
+- divinus, -a, -um: divino [2BAC]
+
+- diutius: por máis tempo [1BAC]
+
+- diversus, -a, -um: diferente, distinto, oposto, contrario [1BAC]
+
+- dives, xen. divitis: rico [4ESO]
+
+- divido, dividere, divisi, divisum: separar [1BAC]
+
+- divisi: ver divido [1BAC]
+
+- divisor, -oris: repartidor, distribuidor [1BAC]
+
+- divitiae, divitiarum, f. pl.: riqueza [1BAC]
+
+- divortium, divortii (n.): divorcio [1BAC]
+
+- diuturnitas, -atis (f.): longa duración [2BAC]
+
+- diuturnus, -a, -um: longo, duradeiro [2BAC]
+
+- divus, -a, -um: divino; Divus: divinizado (emperador) [2BAC]
+
+- divus, divi (m.): deuses [1BAC]
+
+- dixi: ver dico [4ESO]
+
+- do, dare, dedi, datum: dar, propoñer, presentar [4ESO]
   1. poenas dare: ser castigado
 
-- doceo, docere, docui, doctum: ensinar
+- doceo, docere, docui, doctum: ensinar [4ESO]
 
-- doctus, docta, doctum: instruído, douto
+- doctus, docta, doctum: instruído, douto [4ESO]
 
-- docui: ver doceo
+- docui: ver doceo [4ESO]
 
-- doleo, dolere, dolui: doer, lamentar, deplorar
+- documentum, -i (n.): proba, mostra [2BAC]
 
-- dolor, doloris (m.): dor, pena
+- Dolabella, -ae (m.): Dolabela [2BAC]
 
-- dolus, doli: dolo, engano, perfidia
+- doleo, dolere, dolui: doer, lamentar, deplorar [1BAC]
 
-- domi: na casa
+- dolor, doloris (m.): dor, pena [4ESO]
 
-- domi xenit-locat.: na casa
+- dolus, doli: dolo, engano, perfidia [1BAC]
 
-- domina, dominae (f.): señora, ama, dona
+- domi: na casa [1BAC]
 
-- dominus, domini (m.): señor, amo, dono
+- domi xenit-locat.: na casa [1BAC]
 
-- Domitia: Domitia
+- domina, dominae (f.): señora, ama, dona [4ESO]
 
-- Domitianus, -i: Domiciano
+- dominus, domini (m.): señor, amo, dono [4ESO]
 
-- Domitila, -ae: Domitila (nome propio)
+- Domitia: Domitia [1BAC]
 
-- domus, domus (f.): casa, familia
+- Domitianus, -i: Domiciano [1BAC]
+
+- Domitila, -ae: Domitila (nome propio) [1BAC]
+
+- domo, -are, -ui, -itum: domar, someter [2BAC]
+
+- domus, domus (f.): casa, familia [4ESO]
   1. domum revenire: volver á casa
 
-- donec: até que
+- donec: até que [1BAC]
 
-- dono, donare, donavi, donatum: dar; regalar
+- dono, donare, donavi, donatum: dar; regalar [1BAC]
 
-- donum, doni (n.): don, regalo
+- donum, doni (n.): don, regalo [4ESO]
 
-- dormio, dormire, dormivi: durmir
+- dormio, dormire, dormivi: durmir [4ESO]
 
-- dubito, dubitare, dubitavi: dubidar, vacilar
+- Drusus, -i (m.): Druso [2BAC]
 
-- dubium, dubii (n.): dúbida
+- dubito, dubitare, dubitavi: dubidar, vacilar [4ESO]
 
-- dubius, dubia, dubium: incerto, dubidoso duc imperativo de duco
+- dubium, dubii (n.): dúbida [4ESO]
 
-- ducem: ver dux
+- dubius, dubia, dubium: incerto, dubidoso duc imperativo de duco [1BAC]
 
-- ducenti, ducentae, ducenta: douscentos
+- ducem: ver dux [1BAC]
 
-- duco, ducere, duxi, ductum: conducir; considerar; casar
+- ducenti, ducentae, ducenta: douscentos [1BAC]
 
-- dulce: docemente
+- duco, ducere, duxi, ductum: conducir; considerar; casar [4ESO]
 
-- dulcis, dulce: doce
+- Duillius, -ii (m.): Duilio [2BAC]
 
-- dum: mentres, até que
+- dulce: docemente [1BAC]
 
-- Dummorix, Dummorigis: Dummórixe, rei de Britania
+- dulcis, dulce: doce [4ESO]
 
-- dumtaxat: a lo menos, con tal que
+- dum: mentres, até que [1BAC]
 
-- duo, duae, duo: dous
+- Dummorix, Dummorigis: Dummórixe, rei de Britania [1BAC]
+
+- dumtaxat: a lo menos, con tal que [1BAC]
+
+- duo, duae, duo: dous [4ESO]
   1. duo milia: dous mil, dous millares
 
-- duodecim: doce
+- duodecim: doce [1BAC]
 
-- duodeviginti: dezaoito
+- duodecimus, -a, -um: duodécimo [2BAC]
 
-- Durotriges, -um: Durótriges, pobo da
+- duodeviginti: dezaoito [1BAC]
 
-- durus, dura, durum: duro, cruel
+- duplex, -icis: dobre [2BAC]
 
-- dux, ducis (m.): xefe, guía, xeneral
+- duplico, -are, -avi, -atum: duplicar [2BAC]
 
-- duxi: ver duco
+- Durius, -ii m.: Douro [4ESO]
+
+- Durotriges, -um: Durótriges, pobo da [1BAC]
+
+- durus, dura, durum: duro, cruel [4ESO]
+
+- dux, ducis (m.): xefe, guía, xeneral [1BAC]
+
+- duxi: ver duco [4ESO]
 
 ## E
 
-- e, ex + abl.: de, desde, fóra de
+- e, ex + abl.: de, desde, fóra de [4ESO]
 
-- ea: ver is
+- ea: ver is [4ESO]
 
-- ebrius, ebria, ebrium: ebrio, borracho
+- Eboracum, -i (n.): Eboraco (York) [2BAC]
 
-- eburneus, eburnea, eburneum: de marfil
+- ebrius, ebria, ebrium: ebrio, borracho [1BAC]
 
-- ecce!: ¡velaí! ¡velaí que...!, ¡mira!
+- eburneus, eburnea, eburneum: de marfil [4ESO]
 
-- editus, adita, editum: elevado, alto
+- ecce!: ¡velaí! ¡velaí que...!, ¡mira! [4ESO]
 
-- edo, -is, -ere, edidi, editum: parir, facer saír
+- editio, -onis (f.): organización (de xogos) [2BAC]
 
-- effeci: ver efficio
+- editor, -oris m.: organizador dos xogos [4ESO]
 
-- effero, efferre, extuli, elatus: levar, levar fóra, sacar
+- editus, adita, editum: elevado, alto [1BAC]
 
-- efficio, -is, -re, effeci: lograr, conseguir, cumprir
+- edo, -is, -ere, edidi, editum: parir, facer saír [1BAC]
+
+- educo, -ere, -duxi, -ductum: sacar, conducir fóra [2BAC]
+
+- effeci: ver efficio [1BAC]
+
+- effero, efferre, extuli, elatus: levar, levar fóra, sacar [1BAC]
+
+- efficio, -is, -re, effeci: lograr, conseguir, cumprir [1BAC]
   1. efficere ut: lograr que
   2. rem efficere: efectuar o labor, levar a cabo
 
-- effigies, effigiei (f.): imaxe, estatua
+- effigies, effigiei (f.): imaxe, estatua [1BAC]
 
-- efflagito, efflagitare, efflagitavi: demandar xustiza, implorar
+- efflagito, efflagitare, efflagitavi: demandar xustiza, implorar [1BAC]
 
-- effluo, effluere, effluxi: fluír, saír
+- effluo, effluere, effluxi: fluír, saír [1BAC]
 
-- effodio, -is, ire, effodi, effossum: cavar, escavar, derruír
+- effodio, -is, ire, effodi, effossum: cavar, escavar, derruír [1BAC]
 
-- effractus, -a,: um ver effringo
+- effractus, -a,: um ver effringo [1BAC]
 
-- effregi: ver effrango
+- effregi: ver effrango [1BAC]
 
-- effringo, effringere, effregi, effractum: romper
+- effringo, effringere, effregi, effractum: romper [1BAC]
 
-- effudi: ver effundo
+- effudi: ver effundo [1BAC]
 
-- effugio, effugere, effugi: fuxir
+- effugio, effugere, effugi: fuxir [4ESO]
 
-- effundo, -dis, -dere, -fudi, effusum: verter, derramar
+- effundo, -dis, -dere, -fudi, effusum: verter, derramar [1BAC]
 
-- effusus: ver effundo
+- effusus: ver effundo [1BAC]
 
-- egi: ver ago
+- egi: ver ago [4ESO]
 
-- Egnatius, -ii: Egnatio (nome propio)
+- Egnatius, -ii: Egnatio (nome propio) [1BAC]
 
-- ego, mei: eu
+- ego, mei: eu [4ESO]
 
-- egredior, egredi, egressus sum: saír
+- egredior, egredi, egressus sum: saír [1BAC]
 
-- egregius, egregia, egregium: distinguido, ilustre, egrexio
+- egregius, egregia, egregium: distinguido, ilustre, egrexio [1BAC]
 
-- egressus, egressus (f.): saída Bretaña
+- egressus, egressus (f.): saída Bretaña [1BAC]
 
-- ehem: ¡vaia!, ¡eh!
+- ehem: ¡vaia!, ¡eh! [1BAC]
 
-- eheu!: ¡ai!
+- eheu!: ¡ai! [4ESO]
 
-- ei: ver is
+- ei: ver is [4ESO]
 
-- eicio, eicere, eieci, eiectum: expulsar
+- eicio, eicere, eieci, eiectum: expulsar [1BAC]
 
-- eiusmodi: deste xeito, deste, modo
+- eiusmodi: deste xeito, deste, modo [1BAC]
 
-- elabor, elabi, elapsus sum: escapar, fuxir
+- elabor, elabi, elapsus sum: escapar, fuxir [1BAC]
 
-- elapsus: ver elabor
+- elapsus: ver elabor [1BAC]
 
-- elatus: ver efero
+- elatus: ver efero [1BAC]
 
-- elatus, elata, elatum: sacado, arrebatado, emocionado
+- elatus, elata, elatum: sacado, arrebatado, emocionado [1BAC]
 
-- electus: ver eligo
+- electus: ver eligo [4ESO]
 
-- elegans, xen. elegantis: elegante; de bo gusto
+- elegans, xen. elegantis: elegante; de bo gusto [4ESO]
 
-- elegantia, -iae: elegancia
+- elegantia, -iae: elegancia [1BAC]
 
-- elegi: ver eligo
+- elegi: ver eligo [4ESO]
 
-- elicio, elicere, elicui, elicitum: atraer, seducir
+- elephantus, -i (m.): elefante [2BAC]
 
-- elicui: ver elicio
+- elevo, -are, -avi, -atum: rebaixar, quitar importancia [2BAC]
 
-- eligo, eligere, elegi, electum: elixir
+- elicio, elicere, elicui, elicitum: atraer, seducir [1BAC]
 
-- elitus, -a, -um: tirado, sacado
+- elicui: ver elicio [1BAC]
 
-- eludo, eludis, eludere: xogar, enganar, burlar
+- eligo, eligere, elegi, electum: elixir [4ESO]
 
-- elusus: ver eludo
+- elitus, -a, -um: tirado, sacado [1BAC]
 
-- emi: ver emo
+- eludo, eludis, eludere: xogar, enganar, burlar [4ESO]
 
-- emineo, eminere, eminui: sobresaír
+- elusus: ver eludo [4ESO]
 
-- emisi: ver emitto
+- emi: ver emo [4ESO]
 
-- emitto, emittere, emisi, emissum: lanzar, tirar, botar
+- emineo, eminere, eminui: sobresaír [1BAC]
 
-- emo, emere, emi, emptum: comprar
+- emisi: ver emitto [4ESO]
 
-- emoveo, emoves, emovere, emovi: afastar
+- emitto, emittere, emisi, emissum: lanzar, tirar, botar [4ESO]
 
-- emptus, empta, -um: ver emo
+- emo, emere, emi, emptum: comprar [4ESO]
 
-- en: velaí
+- emoveo, emoves, emovere, emovi: afastar [4ESO]
 
-- enarro 1º: contar, narrar
+- emptor, -oris (m.): comprador [2BAC]
 
-- enim: en efecto, pois
+- emptus, empta, -um: ver emo [4ESO]
 
-- ensis, ensis (m.): espada
+- en: velaí [1BAC]
 
-- enumero, enumerare, enumeravi, enumeratum: contar
+- enarro 1º: contar, narrar [1BAC]
 
-- eo: por isto, por esta razón
+- enim: en efecto, pois [1BAC]
 
-- eo, ire, ivi / ii, itum: ir
+- ensis, ensis (m.): espada [1BAC]
 
-- eodem: adv. ao mesmo tempo
+- enumero, enumerare, enumeravi, enumeratum: contar [1BAC]
 
-- Epaphroditus, -i: Epafrodito
+- eo: por isto, por esta razón [1BAC]
 
-- Ephesius, Ephesia, Ephesium: de Efeso
+- eo, ire, ivi / ii, itum: ir [4ESO]
 
-- Ephesus, -i: Éfeso, cidade de Asia Menor
+- eodem: adv. ao mesmo tempo [1BAC]
 
-- epigramma, -mae: epigrama
+- Epaphroditus, -i: Epafrodito [1BAC]
 
-- epistula, epistulae (f.): carta
+- Ephesius, Ephesia, Ephesium: de Efeso [1BAC]
 
-- epulae, epularum, f. pl.: banquete
+- Ephesus, -i: Éfeso, cidade de Asia Menor [1BAC]
 
-- eques, equitis (m.): xinete; cabaleiro
+- epigramma, -mae: epigrama [1BAC]
 
-- equidem: en efecto
+- Epirus, -i (f.): Epiro [2BAC]
 
-- equito, equitare, equitavi: ir a cabalo, cabalgar
+- epistula, epistulae (f.): carta [4ESO]
 
-- equus, equi (m.): cabalo
+- epulae, epularum, f. pl.: banquete [1BAC]
 
-- erado, eradis, eradere, erasi, erasum: raer, raspar
+- eques, equitis (m.): xinete; cabaleiro [1BAC]
 
-- eram: ver sum
+- equidem: en efecto [1BAC]
 
-- ergo: polo tanto, por conseguinte
+- equitatus, -us (m.): cabalería [2BAC]
 
-- eripio, eripere, eripui, ereptum: arrancar, sacar, arrebatar
+- equito, equitare, equitavi: ir a cabalo, cabalgar [4ESO]
 
-- erro, errare, erravi: equivocarse; vagar
+- equus, equi (m.): cabalo [4ESO]
+
+- erado, eradis, eradere, erasi, erasum: raer, raspar [1BAC]
+
+- eram: ver sum [4ESO]
+
+- ergo: polo tanto, por conseguinte [1BAC]
+
+- erigo, -ere, -rexi, -rectum: erguer, levantar [2BAC]
+
+- eripio, eripere, eripui, ereptum: arrancar, sacar, arrebatar [1BAC]
+
+- erro, errare, erravi: equivocarse; vagar [1BAC]
   1. longe errare: cometer un grave error
 
-- erubesco, erubescis, erubescere, erubui: ruborizarse
+- erubesco, erubescis, erubescere, erubui: ruborizarse [1BAC]
 
-- erudio, erudire, erudii, eruditum: ensinar, instruír
+- erudio, erudire, erudii, eruditum: ensinar, instruír [1BAC]
 
-- est: ver sum
+- eruditio, -onis (f.): erudición, instrución [2BAC]
 
-- esurio,-is, -rire, -ivi: ter fame, estar famento
+- erumpo, -is, erumpere, erupi, eruptum (3): saír de golpe, lanzarse [4ESO]
 
-- et: e, tamén
+- Esquilinus, -i (m.): Esquilino (monte) [2BAC]
+
+- est: ver sum [4ESO]
+
+- esurio,-is, -rire, -ivi: ter fame, estar famento [1BAC]
+
+- et: e, tamén [4ESO]
   1. et.. et: por un lado... por outro; no só... senón tamén; tanto unha cousa coma outra
 
-- etiam: aínda, todas, incluso, tamén
+- etiam: aínda, todas, incluso, tamén [4ESO]
   1. non modo... sed etiam: non só...... senón tamén
 
-- Etruscus, Etrusci (m.): etrusco
+- Etruscus, Etrusci (m.): etrusco [1BAC]
 
-- etsi: aínda que
+- etsi: aínda que [1BAC]
 
-- eu interx.: moi ben, bravo!
+- eu interx.: moi ben, bravo! [1BAC]
 
-- euge!: ¡ben!, ¡bravo!, ¡olé!, ¡viva!, ¡hurra!
+- eveho, -ere, -vexi, -vectum: elevar [2BAC]
 
-- euntem: ver eo
+- eventus, -us (m.): resultado, desenlace [2BAC]
 
-- Euphrosyne: Eufrosine (nome propio)
+- euge!: ¡ben!, ¡bravo!, ¡olé!, ¡viva!, ¡hurra! [4ESO]
 
-- Eupor: Eupor (nome propio)
+- euntem: ver eo [4ESO]
 
-- Euthicus, -i: Eutico (nome propio)
+- evoco, -are, -avi, -atum: chamar, convocar [2BAC]
 
-- evado, evadere, evasi: escapar, librarse
+- Euphrates, -is (m.): Éufrates [2BAC]
 
-- evanesco, evanescere, evanui: esvaecerse, desaparecer
+- Euphrosyne: Eufrosine (nome propio) [1BAC]
 
-- evanui: ver evanesco
+- Eupor: Eupor (nome propio) [1BAC]
 
-- evasi: ver evado
+- Europa, -ae f.: Europa [4ESO]
 
-- evellens, xen. evellentis: arrincado
+- Euthicus, -i: Eutico (nome propio) [1BAC]
 
-- evenio, evenire, eveni: suceder, ocorrer
+- evado, evadere, evasi: escapar, librarse [1BAC]
 
-- everto, evertere, everti, eversum: trastornar, derribar
+- evanesco, evanescere, evanui: esvaecerse, desaparecer [1BAC]
 
-- evito 1ª: evitar
+- evanui: ver evanesco [1BAC]
 
-- evolo, evolare, evolavi: saír voando
+- evasi: ver evado [1BAC]
 
-- evolvo, -vis, -ere, evolvi, evolutum: voltear, dar voltas
+- evellens, xen. evellentis: arrincado [1BAC]
 
-- evulsus, evulsa, evulsum: arrancado, arrincado
+- evenio, evenire, eveni: suceder, ocorrer [1BAC]
 
-- ex composito: conforme o acordado
+- everto, evertere, everti, eversum: trastornar, derribar [1BAC]
 
-- exanimatus, exanimata, exanimatum: inconsciente, medio morto
+- evito 1ª: evitar [4ESO]
 
-- exanimis, exanime: consternado, morto de medo
+- evolo, evolare, evolavi: saír voando [4ESO]
 
-- exardeo, exardere, exarsi: inflamarse
+- evolvo, -vis, -ere, evolvi, evolutum: voltear, dar voltas [1BAC]
 
-- excepi: ver excipio
+- evulsus, evulsa, evulsum: arrancado, arrincado [1BAC]
 
-- exceptus, -a,: um ver excipio
+- ex composito: conforme o acordado [1BAC]
 
-- excipio, -pere, -cepi, exceptum: recibir, acoller, encargarse
+- exanimatus, exanimata, exanimatum: inconsciente, medio morto [4ESO]
 
-- excito, excitare, excitavi, excitatum: espertar, incitar
+- exanimis, exanime: consternado, morto de medo [1BAC]
 
-- exclamo, exclamare, exclamavi: gritar, berrar
+- exardeo, exardere, exarsi: inflamarse [1BAC]
 
-- excogito, -gitare, excogitavi, excogitatum: inventar, imaxinar
+- excepi: ver excipio [1BAC]
 
-- excrucio, -ciare, excruciavi, excruciatum: torturar, atormentar
+- exceptus, -a,: um ver excipio [1BAC]
 
-- excudo, -is, -ere, excudi, excusum: facer saír, sacar a golpes
+- excidium, -ii (n.): destrución, ruína [2BAC]
 
-- excutio, -cutere, -cussi, -ssum: examinar, investigar; sacudir
+- excido, -ere, -cidi, -cisum: arrasar, destruír [2BAC]
 
-- exegi: ver exago
+- excipio, -pere, -cepi, exceptum: recibir, acoller, encargarse [1BAC]
 
-- exemplum, exempli (n.): exemplo
+- excito, excitare, excitavi, excitatum: espertar, incitar [4ESO]
+
+- exclamo, exclamare, exclamavi: gritar, berrar [4ESO]
+
+- excludo, -ere, -clusi, -clusum: excluír, deixar fóra [2BAC]
+
+- excogito, -gitare, excogitavi, excogitatum: inventar, imaxinar [1BAC]
+
+- excrucio, -ciare, excruciavi, excruciatum: torturar, atormentar [1BAC]
+
+- excudo, -is, -ere, excudi, excusum: facer saír, sacar a golpes [1BAC]
+
+- excutio, -cutere, -cussi, -ssum: examinar, investigar; sacudir [1BAC]
+
+- exegi: ver exago [1BAC]
+
+- exemplum, exempli (n.): exemplo [1BAC]
   1. pertinere ad exemplum: servir de exemplo
 
-- exeo, exire, exii: saír
+- exeo, exire, exii: saír [4ESO]
 
-- exequiae, exequiarum, f. pl.: exequias, funeral
+- exequiae, exequiarum, f. pl.: exequias, funeral [1BAC]
 
-- exerceo, exercere, exercui, exercitum: exercitar, practicar
+- exerceo, exercere, exercui, exercitum: exercitar, practicar [4ESO]
 
-- exercitus, exercitus (m.): exército
+- exercitus, exercitus (m.): exército [1BAC]
 
-- exercui: ver exerceo
+- exercui: ver exerceo [4ESO]
 
-- exhortatio, -ionis: charla, exhortación, estímulo
+- exhaurio, -ire, -hausi, -haustum: esgotar [2BAC]
 
-- exigo, exigere, exegi, exactum: esixir, pasar
+- exhibeo, -ere, -ui, -itum: mostrar, presentar; ofrecer; transportar [2BAC]
 
-- exii: ver exeo
+- exhortatio, -ionis: charla, exhortación, estímulo [1BAC]
 
-- exilium, exilii (n.): exilio, desterro
+- exigo, exigere, exegi, exactum: esixir, pasar [1BAC]
 
-- existimo, -mare, -mavi, existimatum: considerar, crer, xulgar
+- exiguus, -a, -um: pequeno, reducido [2BAC]
 
-- exitium, exitii (n.): ruína, destrucción, desastre
+- exii: ver exeo [4ESO]
 
-- expedio, expedire, expedivi, expeditum: sacar, botar man
+- exilium, exilii (n.): exilio, desterro [1BAC]
+
+- existimo, -mare, -mavi, existimatum: considerar, crer, xulgar [1BAC]
+
+- exitiabilis, -e: funesto, pernicioso [2BAC]
+
+- exitium, exitii (n.): ruína, destrucción, desastre [1BAC]
+
+- exordium, -ii (n.): comezo, orixe [2BAC]
+
+- exosus, -a, -um: odiado, odioso [2BAC]
+
+- expavesco, -ere, -pavi: asustarse moito [2BAC]
+
+- expecto (exspecto), -are, -avi, -atum: esperar, agardar [2BAC]
+
+- expedio, expedire, expedivi, expeditum: sacar, botar man [1BAC]
   1. sese expedire: prepararse, disporse a
 
-- expello, expellere, expuli: expulsar, botar
+- expeditio, -onis (f.): expedición, campaña [2BAC]
 
-- expingo, expingere, expinxi, expictum: maquillar, afeitar
+- expello, expellere, expuli: expulsar, botar [4ESO]
 
-- expleo, explere, explevi, expletum: completar, colmar
+- expingo, expingere, expinxi, expictum: maquillar, afeitar [1BAC]
 
-- explico, explicare, explicavi, explicatum: explicar, expor
+- expleo, explere, explevi, expletum: completar, colmar [1BAC]
 
-- explorator, exploratoris (m.): explorador
+- explico, explicare, explicavi, explicatum: explicar, expor [4ESO]
 
-- expono, -nis, -re, -posui, -situm: descargar, desembarcar; expor
+- explorator, exploratoris (m.): explorador [1BAC]
 
-- expositus, -a, -um: exposto
+- expono, -nis, -re, -posui, -situm: descargar, desembarcar; expor [1BAC]
 
-- exposui: ver expono
+- exporto, -are, -avi, -atum: levar fóra [2BAC]
 
-- expugno 1º: atacar, asediar
+- expositus, -a, -um: exposto [1BAC]
 
-- expuli: ver expello
+- exposui: ver expono [1BAC]
 
-- exquisitus, exquisita, exquisitum: rebuscado, especial
+- expugno 1º: atacar, asediar [1BAC]
 
-- exsequor, exsequi, exsecutus sum: executar, levar a cabo
+- expuli: ver expello [4ESO]
 
-- exsilium, exsilii: desterro
+- exquisitus, exquisita, exquisitum: rebuscado, especial [1BAC]
 
-- exspecto, exspectare, exspectavi, exspectatum: esperar, agardar
+- exsecrabilis (execrabilis), -e: execrábel, abominábel [2BAC]
 
-- exspiro 1ª: expirar, morrer
+- exsecratio (execratio), -onis (f.): odio, maldición [2BAC]
 
-- exstinctus, -a, -um: morto, extinguido
+- exsecror, -ari, -atus sum: maldicir; exsecrandus: execrábel [2BAC]
 
-- exstinguo, -guere, -tinxi, -tinctum: apagar, extinguir, destruír
+- exsequiae (exequiae), -arum (f. pl.): funerais, restos [2BAC]
 
-- exstruo, exstruere, exstruxi, exstructum: construír
+- exsequor, exsequi, exsecutus sum: executar, levar a cabo [1BAC]
 
-- exsultans, -ntis: altivo, soberbio
+- exsilium, exsilii: desterro [1BAC]
 
-- exsulto, exsultare, exsultavi: saltar de ledicia
+- exspecto, exspectare, exspectavi, exspectatum: esperar, agardar [4ESO]
 
-- exta, extorum, n. pl.: entrañas, vísceras extendo, extendere, extendi, extentum
+- exspiro 1ª: expirar, morrer [1BAC]
 
-- extentus, extenta, extentum: extenso, alongado
+- exstinctus, -a, -um: morto, extinguido [1BAC]
 
-- exterreo, exterrere, exterrui, exterritum: espantar, aterrar
+- exstinguo, -guere, -tinxi, -tinctum: apagar, extinguir, destruír [1BAC]
 
-- exterritus, -ta, -tum: moi asustado
+- exsto (exto), -are, extiti: sobresaír, mostrarse [2BAC]
 
-- extorqueo, extorquere, extorsi: lograr, obter pola forza
+- exstruo, exstruere, exstruxi, exstructum: construír [1BAC]
 
-- extra Prep.+ ac.: fóra de
+- exsulo (exulo), -are: estar desterrado [2BAC]
 
-- extraho, -his, -here, extraxi, extractum: sacar, extraer
+- exsultans, -ntis: altivo, soberbio [1BAC]
 
-- extratus, -a,: um ver extraho
+- exsulto, exsultare, exsultavi: saltar de ledicia [1BAC]
 
-- extremus, extrema, extremum: extremo, o último, o de máis lonxe
+- exta, extorum, n. pl.: entrañas, vísceras extendo, extendere, extendi, extentum [1BAC]
+
+- extentus, extenta, extentum: extenso, alongado [1BAC]
+
+- exterreo, exterrere, exterrui, exterritum: espantar, aterrar [1BAC]
+
+- exterritus, -ta, -tum: moi asustado [1BAC]
+
+- extorqueo, extorquere, extorsi: lograr, obter pola forza [1BAC]
+
+- extra Prep.+ ac.: fóra de [1BAC]
+
+- extraho, -his, -here, extraxi, extractum: sacar, extraer [4ESO]
+
+- extratus, -a,: um ver extraho [1BAC]
+
+- extremus, extrema, extremum: extremo, o último, o de máis lonxe [1BAC]
   1. extrema scaena: no borde do escenario
 
-- extuli: ver exfero exuo, -is, -ere, exui, exutum -espir, quitar, arrincar
+- extuli: ver exfero exuo, -is, -ere, exui, exutum -espir, quitar, arrincar [1BAC]
 
 ## F
 
-- faber, fabri (m.): artesán, obreiro
+- fabella, -ae (f.): fábula breve, conto [2BAC]
 
-- Fabius, -ii: Fabio (nome propio)
+- faber, fabri (m.): artesán, obreiro [1BAC]
 
-- Fabricius, Fabricii: Fabricio
+- Fabius, -ii: Fabio (nome propio) [1BAC]
 
-- fabula, fabulae (f.): obra de teatro, historia
+- Fabricius, Fabricii: Fabricio [1BAC]
+
+- fabula, fabulae (f.): obra de teatro, historia [4ESO]
   1. fabulam agere: representar una obra
 
-- facies, faciei (f.): cara, face, rostro
+- facies, faciei (f.): cara, face, rostro [1BAC]
 
-- facile: facilmente
+- facile: facilmente [4ESO]
 
-- facilis, facile: fácil
+- facilis, facile: fácil [1BAC]
 
-- facinus, facinoris (n.): crime
+- facilitas, -atis (f.): afabilidade [2BAC]
 
-- facio, facere, feci, factum: facer
+- facinus, facinoris (n.): crime [1BAC]
+
+- facio, facere, feci, factum: facer [4ESO]
   1. impetum facere: atacar
   2. o factum male!: ¡que desgracia!, que desfeita!
 
-- facis: ver fax
+- facis: ver fax [1BAC]
 
-- factio, factionis (f.): facción, bando, grupo organizado, partido
+- factio, factionis (f.): facción, bando, grupo organizado, partido [1BAC]
 
-- factum, facti (n.): feito, acción, empresa
+- factum, facti (n.): feito, acción, empresa [1BAC]
 
-- factus: ver facio, fio
+- factus: ver facio, fio [4ESO]
 
-- facultas, facultatis (f.): posibilidade
+- facultas, facultatis (f.): posibilidade [1BAC]
 
-- facunde: elocuentemente, con facundia
+- facunde: elocuentemente, con facundia [1BAC]
 
-- facundus, -a, -um: elocuente, falador
+- facundus, -a, -um: elocuente, falador [1BAC]
 
-- Falernus, -a, -um: Falerno, campo Falerno
+- Falernum, -i n.: viño de Falerno (o mellor de Italia) [4ESO]
 
-- fallo, -ere, fefelli, falsum: enganar, pasar inadvertido, fuxir
+- Falernus, -a, -um: Falerno, campo Falerno [1BAC]
 
-- falsus, falsa, falsum: falso, falsificado, enganoso
+- Falisci, -orum (m. pl.): faliscos [2BAC]
 
-- fama, famae (f.): rumor, fama
+- fallo, -ere, fefelli, falsum: enganar, pasar inadvertido, fuxir [1BAC]
 
-- fames, famis (f.): fame, gana de comer
+- falsus, falsa, falsum: falso, falsificado, enganoso [1BAC]
 
-- familia, familiae (f.): familia
+- fama, famae (f.): rumor, fama [1BAC]
 
-- familiaris, familiaris (m.): amigo íntimo
+- Famea, -ae (m.): Famea [2BAC]
 
-- familiaritas, familiaritatis (f.): cordialidade, familiaridade
+- fames, famis (f.): fame, gana de comer [1BAC]
 
-- familiariter: intimamente
+- familia, familiae (f.): familia [4ESO]
 
-- farreus, -a, -um: de trigo,
+- familiaris, familiaris (m.): amigo íntimo [4ESO]
 
-- fas (n.): lícito, xusto fascia, fasciae, f. venda, faixa de tea
+- familiaritas, familiaritatis (f.): cordialidade, familiaridade [1BAC]
 
-- fascinatio,: onis f. fascinación
+- familiariter: intimamente [1BAC]
 
-- Fasti, -orum: os fastos, calendario romano de festas
+- farreus, -a, -um: de trigo, [1BAC]
 
-- fatum, -i: oráculo, vaticinio, fado, futuro
+- fas (n.): lícito, xusto fascia, fasciae, f. venda, faixa de tea [1BAC]
 
-- fauces, faucium, f. pl.: fauces, boca, garganta
+- fascia, -ae f.: venda [4ESO]
 
-- fautor, -oris: defensor, partidario, protector
+- fascinatio,: onis f. fascinación [1BAC]
 
-- faveo, favere, favi, fautum + dat.: apoiar, ser favorable a
+- Fasti, -orum: os fastos, calendario romano de festas [1BAC]
 
-- favor, favoris (m.): favor, simpatía
+- fastigium, -ii (n.): cume; rango supremo [2BAC]
 
-- fax, facis (f.): facho, tea
+- fataliter (adv.): por morte natural, por destino [2BAC]
 
-- febricula, -lae (f.): febrícula, quentura, un pouco de febre
+- fatigo, -are, -avi, -atum: cansar, fatigar [2BAC]
 
-- feci: ver facio
+- fatum, -i: oráculo, vaticinio, fado, futuro [1BAC]
 
-- fecunditas, fecunditatis (f.): fecundidade, fertilidade
+- fauces, faucium, f. pl.: fauces, boca, garganta [1BAC]
 
-- fecundus, fecunda, fecundum: fecundo, fértil, rico
+- Faustina, -ae (f.): Faustina [2BAC]
 
-- fefelli: ver fallo
+- fautor, -oris: defensor, partidario, protector [1BAC]
 
-- feles, felis (f.): gata
+- faveo, favere, favi, fautum + dat.: apoiar, ser favorable a [4ESO]
 
-- feliciter: felizmente
+- favor, favoris (m.): favor, simpatía [1BAC]
 
-- felix, xen. felicis: feliz
+- fax, facis (f.): facho, tea [1BAC]
 
-- femina, feminae (f.): muller
+- febricula, -lae (f.): febrícula, quentura, un pouco de febre [1BAC]
 
-- fenestra, fenestrae: fiestra, xanela
+- feci: ver facio [4ESO]
 
-- fer: ver fero (imperativo)
+- fecunditas, fecunditatis (f.): fecundidade, fertilidade [1BAC]
 
-- ferax, xen. feracis: feraz, productivo
+- fecundus, fecunda, fecundum: fecundo, fértil, rico [1BAC]
 
-- ferio, ferire: golpear, fender
+- fefelli: ver fallo [1BAC]
 
-- fero, ferre, tuli, latum: levar, soportar, tolerar, sufrir
+- feles, felis (f.): gata [1BAC]
 
-- ferociter: impetuosamente
+- felicitas, -atis (f.): felicidade, boa sorte [2BAC]
 
-- ferox, xen. ferocis: feroz, salvaxe, impetuoso
+- feliciter: felizmente [1BAC]
 
-- ferratus, ferrata, ferratum: provisto de ferros
+- Felicula, -ae f.: Felícula [4ESO]
 
-- ferreus, ferrea, ferreum: de ferro
+- felix, xen. felicis: feliz [1BAC]
 
-- ferrum, ferri (n.): ferro
+- femina, feminae (f.): muller [4ESO]
 
-- ferus, fera, ferum: fero, salvaxe, bruto
+- fenestra, fenestrae: fiestra, xanela [4ESO]
 
-- fervens, xen. ferventis: fervendo, que ferve
+- fer: ver fero (imperativo) [4ESO]
 
-- fessus, fessa, fessum: cansado, fatigado
+- fera, -ae (f.): fera [2BAC]
 
-- festino, festinare, festinavi: darse présa
+- ferax, xen. feracis: feraz, productivo [1BAC]
 
-- festus, festa, festum: festivo, de festa
+- fere, ferme (adv.): case, aproximadamente [2BAC]
+
+- ferio, ferire: golpear, fender [1BAC]
+
+- fero, ferre, tuli, latum: levar, soportar, tolerar, sufrir [4ESO]
+
+- ferociter: impetuosamente [4ESO]
+
+- ferox, xen. ferocis: feroz, salvaxe, impetuoso [4ESO]
+
+- ferratus, ferrata, ferratum: provisto de ferros [1BAC]
+
+- ferreus, ferrea, ferreum: de ferro [1BAC]
+
+- ferrum, ferri (n.): ferro [1BAC]
+
+- ferus, fera, ferum: fero, salvaxe, bruto [1BAC]
+
+- fervens, xen. ferventis: fervendo, que ferve [1BAC]
+
+- fessus, fessa, fessum: cansado, fatigado [4ESO]
+
+- festino, festinare, festinavi: darse présa [4ESO]
+
+- festus, festa, festum: festivo, de festa [1BAC]
   1. dies festus, diei festi (m.): festa, día festivo
 
-- fiam: ver fio
+- fiam: ver fio [1BAC]
 
-- fibula, -ae: fibela, broche
+- fibula, -ae: fibela, broche [1BAC]
 
-- fictus: ver fingo
+- fictus: ver fingo [1BAC]
 
-- fidelis, fidele: fiel, leal, fiable
+- fidelis, fidele: fiel, leal, fiable [4ESO]
 
-- fideliter: fielmente, de maneira fiable
+- fideliter: fielmente, de maneira fiable [1BAC]
 
-- fidem fallere: faltar á palabra dada
+- fidem fallere: faltar á palabra dada [1BAC]
 
-- Fidentinus, Fidentini: Fidentino
+- Fidenae, -arum (f. pl.): Fidenas; Fidenates: fidenates [2BAC]
 
-- fides, fidei (f.): lealdade, fidelidade
+- Fidentinus, Fidentini: Fidentino [1BAC]
 
-- fidus, fida, fidum: fiel, leal
+- fides, fidei (f.): lealdade, fidelidade [1BAC]
 
-- figura, figurae (f.): figura, imaxe
+- fidus, fida, fidum: fiel, leal [1BAC]
 
-- filia, filiae (f.): filla
+- figura, figurae (f.): figura, imaxe [1BAC]
 
-- filius, filii (m.): fixo
+- filia, filiae (f.): filla [4ESO]
 
-- Filoxenus, -i: Filoxeno (nome propio)
+- filius, filii (m.): fillo [4ESO]
 
-- fingo, fingere, finxi, fictum: finxir
+- Filoxenus, -i: Filoxeno (nome propio) [1BAC]
 
-- finis, finis (m.): fin, límite
+- fingo, fingere, finxi, fictum: finxir [1BAC]
 
-- finxi: ver fingo
+- finis, finis (m.): fin, límite [1BAC]
 
-- fio, fieri, factus sum: ser feito, chegar a ser, converterse
+- finitimus, -a, -um: veciño, limítrofe [2BAC]
 
-- firme: firmemente
+- finxi: ver fingo [1BAC]
 
-- firmus, firm-a, firm-um: firme, seguro
+- fio, fieri, factus sum: ser feito, chegar a ser, converterse [1BAC]
 
-- fiscus, -i: cesto
+- firme: firmemente [4ESO]
 
-- fistula, fistulae (f.): tubo, frauta
+- firmus, firm-a, firm-um: firme, seguro [1BAC]
 
-- fixus, fixa, fixum: fixo, cravado, suxeito
+- fiscus, -i: cesto [4ESO]
 
-- flagito, 1ª: pedir, rogar, suplicar
+- fistula, fistulae (f.): tubo, frauta [1BAC]
 
-- flamma, flammae (f.): lapa, chama, lume
+- fixus, fixa, fixum: fixo, cravado, suxeito [1BAC]
 
-- flammeus, -a, -um: de lume
+- flagitiosus, -a, -um: vergoñento, deshonroso [2BAC]
 
-- Flavia, -ae: Flavia (nome propio)
+- flagito, 1ª: pedir, rogar, suplicar [1BAC]
 
-- Flavius, Flavii: Flavio
+- Flamininus, -i (m.): Flaminino [2BAC]
 
-- flavus, flava, flavum: marelo
+- Flaminius, -ii (m.): Flaminio [2BAC]
 
-- flecto, flectere, flexi, flexum: dobrar
+- flamma, flammae (f.): lapa, chama, lume [4ESO]
 
-- fleo, flere, flevi, fletum: chorar
+- flammeus, -a, -um: de lume [1BAC]
 
-- fletus, fletus (m.): choro, chanto, lágrimas
+- Flavia, -ae: Flavia (nome propio) [1BAC]
 
-- floccus, flocci (m.): fío, floco
+- Flavius, Flavii: Flavio [1BAC]
+
+- flavus, flava, flavum: marelo [1BAC]
+
+- flecto, flectere, flexi, flexum: dobrar [1BAC]
+
+- fleo, flere, flevi, fletum: chorar [1BAC]
+
+- fletus, fletus (m.): choro, chanto, lágrimas [1BAC]
+
+- floccus, flocci (m.): fío, floco [1BAC]
   1. flocci non facio: non estimo en nada, non valoro en nada
 
-- floreo, florere, florui: florecer, prosperar
+- floreo, florere, florui: florecer, prosperar [1BAC]
 
-- flos, floris. m.: flor
+- Florus, -i (m.): Floro [2BAC]
 
-- fluctus, fluctus (m.): onda
+- flos, floris. m.: flor [4ESO]
 
-- fluens, xen. fluentis: chorreando, goteando
+- fluctus, fluctus (m.): onda [1BAC]
 
-- flumen, fluminis (n.): río
+- fluens, xen. fluentis: chorreando, goteando [1BAC]
 
-- fluo, fluere, fluxi: fluír, correr
+- flumen, fluminis (n.): río [1BAC]
 
-- foedus, foeda, foedum: feo, vergonzoso, repugnante
+- fluo, fluere, fluxi: fluír, correr [4ESO]
 
-- fons, fontis (m.): fonte
+- fluvius, -ii m.: río [4ESO]
 
-- foras: fóra
+- foedus, -eris (n.): tratado, pacto [2BAC]
 
-- forceps, forcipis (m.): tenaces, pinzas
+- foedus, foeda, foedum: feo, vergonzoso, repugnante [1BAC]
 
-- fore: = futurum esse (infinitivo futuro de SUM)
+- fons, fontis (m.): fonte [1BAC]
 
-- fores, forium, f. pl.: porta, entrada
+- foras: fóra [1BAC]
 
-- forma, formae (f.): beleza, aspecto, imaxe
+- forceps, forcipis (m.): tenaces, pinzas [4ESO]
 
-- formido, formidinis (f.): temor, medo, espanto
+- fore: = futurum esse (infinitivo futuro de SUM) [1BAC]
 
-- formidolosus, -sa, -sum: inquietante, alarmante, espantoso
+- fores, forium, f. pl.: porta, entrada [1BAC]
 
-- fors: quizá
+- forma, formae (f.): beleza, aspecto, imaxe [1BAC]
 
-- fortasse: tal vez, quizás
+- formido, formidinis (f.): temor, medo, espanto [1BAC]
 
-- forte: por casualidade
+- formidolosus, -sa, -sum: inquietante, alarmante, espantoso [1BAC]
 
-- fortis, forte: valente
+- fornax, -acis f.: forno [4ESO]
 
-- fortiter: valentemente
+- fors: quizá [1BAC]
 
-- fortitudo, xen. fortitudinis: forza
+- fortasse: tal vez, quizás [1BAC]
 
-- fortuita, fortuitorum, n. pl.: acontecementos fortuítos
+- forte: por casualidade [4ESO]
 
-- fortuna, fortunae (f.): sorte
+- fortis, forte: valente [4ESO]
 
-- fortunatus, fortunata, fortunatum: afortunado
+- fortiter: valentemente [4ESO]
 
-- forum, fori (n.): foro
+- fortitudo, xen. fortitudinis: forza [1BAC]
 
-- fossa, fossae (f.): gabia, cuneta, foxo
+- fortuita, fortuitorum, n. pl.: acontecementos fortuítos [1BAC]
 
-- fractus, fracta, fractum: ver frango
+- fortuna, fortunae (f.): sorte [4ESO]
 
-- fragor, fragoris (m.): estrondo, grito
+- Fortunata, -ae f.: Fortunata [4ESO]
 
-- fragrans, fragrantis: que ole, que ten aroma
+- fortunatus, fortunata, fortunatum: afortunado [1BAC]
 
-- frango, frangere, fregi, fractum: romper
+- forum, fori (n.): foro [4ESO]
 
-- frater, fratris (m.): irmán
+- fossa, fossae (f.): gabia, cuneta, foxo [1BAC]
 
-- fraternus, fraterna, fraternum: fraterno
+- foveo, -ere, fovi, fotum: quentar, abrigar [2BAC]
 
-- fraus, fraudis (f.): engano, trampa
+- fractus, fracta, fractum: ver frango [1BAC]
 
-- fregi: ver frango
+- fragor, fragoris (m.): estrondo, grito [1BAC]
 
-- fremitus, fremitus (m.): estrondo, estrépito
+- fragrans, fragrantis: que ole, que ten aroma [1BAC]
 
-- fremo, -is, -ere, -ui, -itum: refungar, ruxir, queixarse
+- frango, frangere, fregi, fractum: romper [1BAC]
 
-- fremui: ver fremo
+- frater, fratris (m.): irmán [4ESO]
 
-- frena, frenorum, n. pl.: freo de cabalo, rendas
+- fraternus, fraterna, fraternum: fraterno [1BAC]
 
-- frequento, fequentare, frequentavi: reunirse, xuntarse
+- fraus, fraudis (f.): engano, trampa [1BAC]
 
-- fretum, freti (n.): agua, mar
+- fregi: ver frango [1BAC]
 
-- frigidus, frigida, frigidum: fresco, frío
+- fremitus, fremitus (m.): estrondo, estrépito [1BAC]
 
-- frondens, xen. frondentis: frondoso, cuberto de follas
+- fremo, -is, -ere, -ui, -itum: refungar, ruxir, queixarse [1BAC]
 
-- frons, frontis (f.): frente, proa
+- fremui: ver fremo [1BAC]
 
-- frumentum, frumenti (n.): trigo, cereal
+- frena, frenorum, n. pl.: freo de cabalo, rendas [1BAC]
 
-- fruor, frui, fructus sum + abl.: disfrutar, gozar
+- frequens, -entis: frecuente, numeroso; frequenter: a miúdo [2BAC]
 
-- frustra: inutilmente
+- frequento, fequentare, frequentavi: reunirse, xuntarse [1BAC]
 
-- fudi: ver fundo
+- fretum, freti (n.): agua, mar [1BAC]
 
-- fuga, fugae (f.): fuxida
+- frigidus, frigida, frigidum: fresco, frío [1BAC]
 
-- fugio, fugere, fugi: fuxir
+- frondens, xen. frondentis: frondoso, cuberto de follas [1BAC]
 
-- fugitivus, fugitivi: fuxitivo, fuxido
+- frons, frontis (f.): frente, proa [1BAC]
 
-- fui: ver sum
+- Fronto, -onis (m.): Frontón [2BAC]
 
-- fulcio, fulcire, fulsi, fultum: apuntalar, calzar, apoiar
+- fructus, -us (m.): froito [2BAC]
 
-- fulgeo, fulgere, fulsi: brillar, lucir
+- frumentum, frumenti (n.): trigo, cereal [4ESO]
 
-- fulgus, fulguris (n.): lóstrego, raio
+- fruor, frui, fructus sum + abl.: disfrutar, gozar [1BAC]
 
-- fulmen, -inis: raio, trono, desgracia, revés, infortunio
+- frustra: inutilmente [1BAC]
 
-- fultus, fulta, fultum: ver fulcio
+- fudi: ver fundo [1BAC]
 
-- fulvus, -a, -um: amarelo
+- fuga, fugae (f.): fuxida [1BAC]
 
-- fumus, fumi (m.): fume
+- fugio, fugere, fugi: fuxir [4ESO]
 
-- fundo, fundere, fudi, fusum: derramar, servir, proferir
+- fugitivus, fugitivi: fuxitivo, fuxido [1BAC]
 
-- fundus, fundi (m.): fondo; finca
+- fugo, -are, -avi, -atum: pór en fuga [2BAC]
 
-- funebris, funebre: fúnebre, luctuoso
+- fui: ver sum [4ESO]
 
-- funes, funis: corda, atadura
+- fulcio, fulcire, fulsi, fultum: apuntalar, calzar, apoiar [1BAC]
 
-- funus, funeris (n.): funeral, cortexo fúnebre
+- fulgens, -entis: brillante [4ESO]
 
-- fur, furis (m.): ladrón
+- fulgeo, fulgere, fulsi: brillar, lucir [4ESO]
 
-- furcifer: pícaro, ladrón
+- fulgus, fulguris (n.): lóstrego, raio [1BAC]
 
-- furens animi: fóra de si
+- fulmen, -inis: raio, trono, desgracia, revés, infortunio [1BAC]
 
-- furens, furentis: furioso, arrebatado, fóra de si
+- fultus, fulta, fultum: ver fulcio [1BAC]
+
+- Fulvius, -ii (m.): Fulvio [2BAC]
+
+- fulvus, -a, -um: amarelo [1BAC]
+
+- fumus, fumi (m.): fume [1BAC]
+
+- fundo, fundere, fudi, fusum: derramar, servir, proferir [1BAC]
+
+- fundus, fundi (m.): fondo; finca [4ESO]
+
+- funebris, funebre: fúnebre, luctuoso [1BAC]
+
+- funes, funis: corda, atadura [1BAC]
+
+- funestus, -a, -um: funesto [2BAC]
+
+- funis, -is (m.): corda [2BAC]
+
+- funus, funeris (n.): funeral, cortexo fúnebre [1BAC]
+
+- fur, furis (m.): ladrón [4ESO]
+
+- furca, -ae (f.): forca [2BAC]
+
+- furcifer: pícaro, ladrón [1BAC]
+
+- furens animi: fóra de si [1BAC]
+
+- furens, furentis: furioso, arrebatado, fóra de si [1BAC]
   1. furens animi: fóra de si
 
-- furtum, furti (n.): furto, roubo
+- Furius, -ii (m.): Furio [2BAC]
 
-- fuscus, fusca, fuscum: escuro, negro, moreno
+- furtum, furti (n.): furto, roubo [1BAC]
 
-- fustis, fustis,: pao, bastón
+- fuscus, fusca, fuscum: escuro, negro, moreno [1BAC]
 
-- futurus, futura, futurum: futuro
+- Fuscus, -i (m.): Fusco [2BAC]
+
+- fustis, fustis,: pao, bastón [1BAC]
+
+- futurus, futura, futurum: futuro [1BAC]
 
 ## G
 
-- Gaia, -ae: Gaia (nome propio)
+- Gabii, -orum (m. pl.): Gabios [2BAC]
 
-- Gaius, Gai: Gaio
+- Gaia, -ae: Gaia (nome propio) [1BAC]
 
-- Galactea, -ae: Galactea (nome propio)
+- Gaius, Gai: Gaio [4ESO]
 
-- Galba, Galbae: Galba
+- Galactea, -ae: Galactea (nome propio) [4ESO]
 
-- Gallus, Galli: Galo
+- Galatia, -ae (f.): Galacia [2BAC]
 
-- garrio, garrire, garrivi: falar, charlar, barullar
+- Galba, Galbae: Galba [1BAC]
 
-- garum, gari (n.): salsa, mollo
+- Galeria, -ae (f.): Galeria [2BAC]
 
-- gaudeo, gaudere, gavisus sum: alegrarse, estar ledo
+- Gallaecia, -ae f.: Gallaecia (o noroeste da Península) [4ESO]
 
-- gaudium, gaudii (n.): gozo, satisfacción
+- Gallia, -ae (f.): Galia; Galli: galos; Gallus: galo; Galli Senones: galos senóns [2BAC]
+
+- Gallus, Galli: Galo [1BAC]
+
+- garrio, garrire, garrivi: falar, charlar, barullar [4ESO]
+
+- garum, gari (n.): salsa, mollo [1BAC]
+
+- gaudeo, gaudere, gavisus sum: alegrarse, estar ledo [1BAC]
+
+- gaudium, gaudii (n.): gozo, satisfacción [1BAC]
   1. per gaudium: con xúbilo
 
-- gaza, ae: tesouro, riquezas
+- gaza, ae: tesouro, riquezas [1BAC]
 
-- gemini, geminorum, m. pl.: xemelgos
+- gelu, -us (n.): xeada, frío [2BAC]
 
-- geminus, gemina, geminum: xemelgo, dobre, ambos, os dous
+- gemini, geminorum, m. pl.: xemelgos [1BAC]
 
-- gemitus, gemitus (m.): xemido, queixa
+- geminus, gemina, geminum: xemelgo, dobre, ambos, os dous [1BAC]
 
-- gemma, gemmae (f.): pedra preciosa, xema
+- gemitus, gemitus (m.): xemido, queixa [4ESO]
 
-- gena, genae (f.): meixela, beizo
+- gemma, gemmae (f.): pedra preciosa, xema [4ESO]
 
-- gener, generi (m.): xenro
+- gena, genae (f.): meixela, beizo [1BAC]
 
-- gens, gentis (f.): pobo, tribo, raza
+- gener, generi (m.): xenro [1BAC]
 
-- genu, genus (n.): xeonllo
+- genitor, -oris (m.): pai, proxenitor [2BAC]
 
-- genus, generis (n.): pobo, tribo, raza
+- genitura, -ae (f.): horóscopo (do nacemento) [2BAC]
 
-- Germanicus, Germanici: Xermánico, un emperador
+- gens, gentis (f.): pobo, tribo, raza [1BAC]
 
-- Germanus, Germana, Germanum: xermano
+- genu, genus (n.): xeonllo [1BAC]
 
-- gero, gerere, gessi, gestum: levar, levar a cabo
+- Genua, -ae f.: Xénova [4ESO]
+
+- Genucius, -ii (m.): Xenucio [2BAC]
+
+- genus, generis (n.): pobo, tribo, raza [1BAC]
+
+- Germania, -ae (f.): Xermania; Germani: xermanos; Germaniciani exercitus: exércitos de Xermania [2BAC]
+
+- Germanicus, Germanici: Xermánico, un emperador [1BAC]
+
+- Germanus, Germana, Germanum: xermano [1BAC]
+
+- gero, gerere, gessi, gestum: levar, levar a cabo [1BAC]
   1. se gerere: portarse, comportarse, conducirse
   2. bellum gerere: facer a guerra
 
-- Gerusia, Gerusiae (f.): o Consello de anciáns
+- Gerusia, Gerusiae (f.): o Consello de anciáns [1BAC]
 
-- gessi: ver gero
+- gessi: ver gero [1BAC]
 
-- gestio, gestire, gestivi: desexar ardentemente, excitarse
+- gestio, gestire, gestivi: desexar ardentemente, excitarse [1BAC]
 
-- gestus, gesta, gestum: ver gero
+- gestus, gesta, gestum: ver gero [1BAC]
 
-- Glabrio, Glabrionis: Glabrión
+- Geta, -ae (m.): Xeta [2BAC]
 
-- gladiator, gladiatoris (m.): gladiador
+- gigno, -ere, genui, genitum: xerar, enxendrar [2BAC]
 
-- gladius, gladii (m.): espada
+- Glabrio, Glabrionis: Glabrión [1BAC]
 
-- Glitus, Gliti: Glito (nome propio)
+- gladiator, gladiatoris (m.): gladiador [4ESO]
 
-- gloria, gloriae (f.): gloria
+- gladiatorius, -a, -um: de gladiador [2BAC]
 
-- glorior: vangloriarse
+- gladiatrix, -icis f.: gladiadora [4ESO]
 
-- gloriosus, -a, -um: glorioso, presumido
+- gladius, gladii (m.): espada [4ESO]
 
-- Gnaeus, Gnaei: Neo
+- Glitus, Gliti: Glito (nome propio) [1BAC]
 
-- gnatus: = natus
+- gloria, gloriae (f.): gloria [1BAC]
 
-- gnavus, -a, -um: activo, dilixente, traballador
+- glorior: vangloriarse [1BAC]
 
-- gracilis, -e: delgado, fino, sutil, delicado
+- gloriosus, -a, -um: glorioso, presumido [1BAC]
 
-- gradus, gradus (m.): paso, marcha
+- Gnaeus, Gnaei: Neo [1BAC]
 
-- Graecia, Graeciae (f.): Grecia
+- gnatus: = natus [1BAC]
 
-- Graeculus, -a, -um: (despectivo) grego
+- gnavus, -a, -um: activo, dilixente, traballador [1BAC]
 
-- Graecus, Greca, Graecum: grego
+- Gracchus, -i (m.): Graco [2BAC]
 
-- granum, -i: gran
+- gracilis, -e: delgado, fino, sutil, delicado [1BAC]
 
-- gratia, graciae: gracia, favor
+- gradus, gradus (m.): paso, marcha [1BAC]
 
-- gratiae, gratiarum, f. pl.: gracias, acción de gracias
+- Graecia, Graeciae (f.): Grecia [4ESO]
+
+- Graeculus, -a, -um: (despectivo) grego [1BAC]
+
+- Graecus, Greca, Graecum: grego [4ESO]
+
+- grandis, -e: grande [2BAC]
+
+- granum, -i: gran [1BAC]
+
+- gratia, graciae: gracia, favor [4ESO]
+
+- gratiae, gratiarum, f. pl.: gracias, acción de gracias [1BAC]
   1. gratias agere: dar as gracias
 
-- gratificor, -ficari, -ficatus sum: favorecer; facer favores
+- gratificor, -ficari, -ficatus sum: favorecer; facer favores [1BAC]
 
-- gratis: adv. de balde, gratis
+- gratis: adv. de balde, gratis [1BAC]
 
-- gratulatio, -ionis: felicitación, agradecemento
+- gratulatio, -ionis: felicitación, agradecemento [1BAC]
 
-- gratulor, gratulari, gratulatus sum: felicitar
+- gratulor, gratulari, gratulatus sum: felicitar [1BAC]
 
-- gratus, grata, gratum: agradable, grato, aceptable
+- gratus, grata, gratum: agradable, grato, aceptable [1BAC]
 
-- Graupius, -ii: Graupio (nome propio)
+- Graupius, -ii: Graupio (nome propio) [1BAC]
 
-- gravis, grave: grave, pesado, forte, rigoroso
+- gravis, grave: grave, pesado, forte, rigoroso [4ESO]
 
-- graviter: seriamente, gravemente
+- graviter: seriamente, gravemente [4ESO]
 
-- gravo, gravare, gravavi: cargar, sobrecargar
+- gravo, gravare, gravavi: cargar, sobrecargar [1BAC]
 
-- gremium, gremii (n.): regazo
+- gremium, gremii (n.): regazo [1BAC]
 
-- gubernaculum, gubernaculi (n.): temón
+- Grumio, -onis m.: Grumión [4ESO]
 
-- gubernator, gubernatoris: piloto
+- gubernaculum, gubernaculi (n.): temón [1BAC]
 
-- gurges, gurgitis (m.): remuíño, turbillón
+- gubernator, gubernatoris: piloto [1BAC]
 
-- gusto, gustare, gustavi: probar, gustar
+- gurges, gurgitis (m.): remuíño, turbillón [1BAC]
 
-- Gutta, -ae: Guta (nome propio)
+- gusto, gustare, gustavi: probar, gustar [1BAC]
 
-- gutur, guturis: garganta, pescozo, colo propio)
+- Gutta, -ae: Guta (nome propio) [1BAC]
+
+- gutur, guturis: garganta, pescozo, colo propio) [1BAC]
 
 ## H
 
-- habeo, habere, habui, habitum: ter
+- habeo, habere, habui, habitum: ter [4ESO]
   1. pro certo habere: ter por seguro, dar por probado
 
-- habito, habitare, habitavi, habitatum: vivir, habitar
+- habito, habitare, habitavi, habitatum: vivir, habitar [4ESO]
 
-- haedus, haedi (m.): cabrito
+- habitus, -us (m.): vestimenta, aspecto [2BAC]
 
-- haereo, haerere, haesi: adherirse, pegarse, agarrarse
+- Hadrianus, -i (m.): Adriano [2BAC]
 
-- haesi: ver haereo
+- haedus, haedi (m.): cabrito [1BAC]
 
-- haesito, haesitare, haesitavi: dubidar, vacilar, estar nun apuro
+- haereo, haerere, haesi: adherirse, pegarse, agarrarse [4ESO]
 
-- Halterius, Halterii: Halterio (nome propio)
+- haesi: ver haereo [4ESO]
 
-- hama, hamae (f.): cubo
+- haesito, haesitare, haesitavi: dubidar, vacilar, estar nun apuro [4ESO]
 
-- harundo, harundinis (f.): cana
+- Halicarnassus, -i f.: Halicarnaso (cidade grega de Asia Menor) [4ESO]
 
-- haruspex, haruspicis (m.): arúspice
+- Halterius, Halterii: Halterio (nome propio) [1BAC]
 
-- hasta, hastae (f.): lanza
+- hama, hamae (f.): cubo [1BAC]
 
-- Haterius, Haterii: Haterio
+- Hamilcar, -aris (m.): Amílcar [2BAC]
 
-- haud: non
+- Hannibal, -alis (m.): Aníbal [2BAC]
 
-- haudquaquam: de ningún xeito, modo
+- Hanno, -onis (m.): Hannón [2BAC]
 
-- haurio, -rire, hausi, haustum: sacar, extraer, apartar, consumir
+- harundo, harundinis (f.): cana [1BAC]
 
-- hausi: ver haurio
+- haruspex, haruspicis (m.): arúspice [1BAC]
 
-- haustus, haustus (m.): trago
+- Hasdrubal, -alis (m.): Asdrúbal [2BAC]
 
-- Helena, -ae: Helena
+- hasta, hastae (f.): lanza [4ESO]
 
-- Helice, Helices (f.): a Osa Maior
+- Haterius, Haterii: Haterio [1BAC]
 
-- Helvidius, Helvidii: Helvidio (nome
+- haud: non [1BAC]
 
-- hem: como..?, ah!
+- haudquaquam: de ningún xeito, modo [1BAC]
 
-- Hercle!: ¡por Hércules!
+- haurio, -rire, hausi, haustum: sacar, extraer, apartar, consumir [1BAC]
 
-- heres, heredis, m. f.: herdeiro
+- hausi: ver haurio [1BAC]
 
-- heri: onte
+- haustus, haustus (m.): trago [1BAC]
 
-- hetaeria, hetaeriae f.: asociación política
+- Hedone, -es f.: Hedone [4ESO]
 
-- heu!: = eheu!
+- heia (interx.): ¡ei!, ¡ollo! [2BAC]
 
-- heus!: ¡oe!, ¡ei!
+- Helena, -ae: Helena [4ESO]
 
-- hi... hi: uns... outros, estes... aqueles / os outros
+- Helice, Helices (f.): a Osa Maior [1BAC]
+
+- Helvetii, -orum (m. pl.): helvecios [2BAC]
+
+- Helvidius, Helvidii: Helvidio (nome [1BAC]
+
+- hem: como..?, ah! [1BAC]
+
+- Hercle!: ¡por Hércules! [4ESO]
+
+- Hercules, -is (m.): Hércules [2BAC]
+
+- heres, heredis, m. f.: herdeiro [1BAC]
+
+- heri: onte [4ESO]
+
+- Hermogenes, -is m.: Hermóxenes [4ESO]
+
+- hetaeria, hetaeriae f.: asociación política [1BAC]
+
+- heu!: = eheu! [4ESO]
+
+- heus!: ¡oe!, ¡ei! [1BAC]
+
+- hi... hi: uns... outros, estes... aqueles / os outros [1BAC]
   1. hi... alii: uns... outros
 
-- Hibernia, Hibernium: Hibernia, Irlanda
+- Hiberi, -orum (m. pl.): iberos (do Cáucaso) [2BAC]
 
-- hibernus, hiberna, hibernum: invernal, de inverno
+- Hibernia, Hibernium: Hibernia, Irlanda [1BAC]
 
-- hic: aquí
+- hibernus, hiberna, hibernum: invernal, de inverno [1BAC]
 
-- hic, haec, hoc: este
+- hic: aquí [4ESO]
 
-- hiems, hiemis (f.): inverno, tempestade
+- hic, haec, hoc: este [4ESO]
 
-- hilaris, hilare: ledo, alegre
+- Hiempsal, -alis (m.): Hiempsal [2BAC]
 
-- hinc: de aquí; entón, inmediatamente
+- hiems, hiemis (f.): inverno, tempestade [4ESO]
 
-- hippopotamus, -i: hipopótamo
+- Hiero, -onis (m.): Hierón [2BAC]
 
-- Hispania, Hispaniae: Hispania
+- Hierosolyma, -orum (n. pl.): Xerusalén [2BAC]
 
-- Hispanus, Hispana, Hispanum: hispano
+- hilaris, hilare: ledo, alegre [1BAC]
 
-- hodie: hoxe
+- hinc: de aquí; entón, inmediatamente [1BAC]
 
-- homo, hominis (m.): home
+- hippopotamus, -i: hipopótamo [1BAC]
 
-- homunculus, homunculi (m.): pobre home, homiño
+- Hirtius, -ii (m.): Hircio [2BAC]
 
-- honor: ver ou honos
+- Hispalis, -is f.: Sevilla [4ESO]
 
-- honoro, honorare, honoravi, honoratum: honrar
+- Hispania, Hispaniae: Hispania [4ESO]
 
-- honos, honoris (m.): honor, cargo
+- Hispanus, Hispana, Hispanum: hispano [1BAC]
 
-- hora, horae (f.): hora
+- Histri, -orum (m. pl.): histrios (de Istria) [2BAC]
 
-- horrendus, horrenda, horrendum: horrendo, espantoso
+- hodie: hoxe [4ESO]
 
-- horresco: tremer de medo
+- Holconius, -ii m.: Holconio [4ESO]
 
-- horreum, horrei (n.): piorno, cabaceiro, hórreo
+- homo, hominis (m.): home [4ESO]
 
-- hortor, hortari, hortatus sum: animar, exhortar
+- homunculus, homunculi (m.): pobre home, homiño [1BAC]
 
-- hortus, horti (m.): xardín, horta
+- honestas, -atis (f.): honradez, honestidade [2BAC]
 
-- hospes, hospitis (m.): hóspede, invitado
+- honestus, -a, -um: honrado, honorábel [2BAC]
 
-- hostis, hostis, m. f.: inimigo
+- honor: ver ou honos [1BAC]
 
-- huc: cara aquí, acó
+- honoratus: honrado, respectado [2BAC]
+
+- honorifice (adv.): con honra [2BAC]
+
+- honoro, honorare, honoravi, honoratum: honrar [1BAC]
+
+- honos, honoris (m.): honor, cargo [1BAC]
+
+- hora, horae (f.): hora [4ESO]
+
+- Horatius, -ii (m.): Horacio [2BAC]
+
+- hordeum, -i (n.): cebada, orxo [2BAC]
+
+- horrendus, horrenda, horrendum: horrendo, espantoso [1BAC]
+
+- horresco: tremer de medo [1BAC]
+
+- horreum, horrei (n.): piorno, cabaceiro, hórreo [4ESO]
+
+- hortor, hortari, hortatus sum: animar, exhortar [1BAC]
+
+- hortus, horti (m.): xardín, horta [4ESO]
+
+- hospes, hospitis (m.): hóspede, invitado [4ESO]
+
+- hostilis, -e: hostil; hostilia (n. pl.): actos hostís [2BAC]
+
+- Hostilius, -ii (m.): Hostilio [2BAC]
+
+- hostis, hostis, m. f.: inimigo [1BAC]
+
+- huc: cara aquí, acó [4ESO]
   1. huc... illuc: para acá... para alá; para un lado.. para o outro
 
-- humanitas, -tatis: humanidade
+- huiusmodi: deste tipo [2BAC]
 
-- humi xentiv: locativo en terra
+- humanitas, -tatis: humanidade [1BAC]
 
-- humilis, humile: humilde, baixo
+- humanus, -a, -um: humano [2BAC]
 
-- humus, humi (f.): terra, chan, solo
+- humi xentiv: locativo en terra [1BAC]
+
+- humilis, humile: humilde, baixo [1BAC]
+
+- humiliter (adv.): humildemente, sen honras [2BAC]
+
+- humus, humi (f.): terra, chan, solo [1BAC]
   1. humi (locat.): na terra, non chan 
   
-- Hymen: himeneo, nupcial, de voda
+- Hymen: himeneo, nupcial, de voda [1BAC]
 
-- Hymenaeus, -ii: himeneo, canto do himno nupcial
+- Hymenaeus, -ii: himeneo, canto do himno nupcial [1BAC]
 
 ## I
 
-- iacio, iacere, ieci, iactus: tirar, lanzar
+- iaceo, -es, iacere, iacui (2): xacer, estar deitado [4ESO]
 
-- iacto, iactare, iactavi, iactatum: arroxar, tirar
+- iacio, iacere, ieci, iactus: tirar, lanzar [1BAC]
 
-- iam: xa
+- iacto, iactare, iactavi, iactatum: arroxar, tirar [4ESO]
+
+- iam: xa [4ESO]
   1. iam pridem: dende xa fai tempo
   2. iam iamque: dun momento a outro
 
-- iamdudum: desde hai moito tempo
+- iamdudum: desde hai moito tempo [1BAC]
 
-- iampridem: desde hai tempo
+- iampridem: desde hai tempo [1BAC]
 
-- ianua, ianuae: porta
+- Ianiculum, -i (n.): Xanículo [2BAC]
 
-- ibam: ver eo
+- ianua, ianuae: porta [4ESO]
 
-- ibi: alí
+- ibam: ver eo [4ESO]
 
-- ibo: ver eo
+- ibi: alí [4ESO]
 
-- ictus, ictus: golpe
+- ibidem (adv.): no mesmo lugar [2BAC]
 
-- id: ver is mesma
+- ibo: ver eo [4ESO]
 
-- idem, eadem, idem: o mesmo, a
+- ictus, ictus: golpe [1BAC]
+
+- id: ver is mesma [4ESO]
+
+- idcirco (adv.): por iso; idcirco… ut: para que [2BAC]
+
+- idem, eadem, idem: o mesmo, a [1BAC]
   1. in idem: para un mesmo fin
 
-- identidem: repetidamente
+- identidem: repetidamente [1BAC]
 
-- ideo: por esto
+- ideo: por esto [1BAC]
   1. ideo.... quod: precisamente por esto.. porque
 
-- ieci: ver iacio
+- Idus, -uum (f. pl.): idos (día 13 ou 15 do mes) [2BAC]
 
-- iecur, iecuris: fígado, entrañas
+- ieci: ver iacio [1BAC]
 
-- igitur: polo tanto
+- iecur, iecuris: fígado, entrañas [1BAC]
 
-- ignarus, ignara, ignarum: descoñecedor, ignorante
+- igitur: polo tanto [4ESO]
 
-- ignavia, -iae: preguiza, covardía
+- ignarus, ignara, ignarum: descoñecedor, ignorante [1BAC]
 
-- ignavus, ignava, ignavum: covarde, preguiceiro
+- ignavia, -iae: preguiza, covardía [1BAC]
 
-- ignis, ignis: lume, chama, raio, calor
+- ignavus, ignava, ignavum: covarde, preguiceiro [4ESO]
 
-- ignoro, ignorare, ignoravi: ignorar, non saber
+- ignis, ignis: lume, chama, raio, calor [4ESO]
 
-- ignosco, ignoscere, ignoravi (+ dat.): perdoar
+- ignobilis, -e: innobre, deshonroso; ignobiliter: sen honra [2BAC]
 
-- ignotus, ignota, ignotum: descoñecido, ignorado
+- ignominia, -ae (f.): deshonra, ignominia [2BAC]
 
-- ii: ver eo
+- ignominiose (adv.): vergoñentamente [2BAC]
 
-- ilex, ilicis (f.): aciñeira, carballo
+- ignoro, ignorare, ignoravi: ignorar, non saber [1BAC]
 
-- ilia, ilium: pl. n. - costelas
+- ignosco, ignoscere, ignoravi (+ dat.): perdoar [1BAC]
 
-- illac: por alá
+- ignotus, ignota, ignotum: descoñecido, ignorado [1BAC]
 
-- ille, illa, illud: aquel
+- ii: ver eo [4ESO]
 
-- illinc: desde alí
+- ilex, ilicis (f.): aciñeira, carballo [1BAC]
 
-- illuc: cara alá 
+- ilia, ilium: pl. n. - costelas [1BAC]
 
-- illuceo, -es, -ere: lucir, brillar
+- illac: por alá [1BAC]
 
-- illusco, illuscis, illuscere: brillar
+- ille, illa, illud: aquel [4ESO]
 
-- illustris, illustre: luminoso, claro, con brillo
+- illic (adv.): alí [2BAC]
 
-- imago, imaginis (f.): imaxe
+- illinc: desde alí [1BAC]
 
-- imber, imbris (m.): choiva, nube de tormenta
+- illuc: cara alá  [1BAC]
 
-- imitator, -is: imitador
+- illuceo, -es, -ere: lucir, brillar [1BAC]
 
-- imitor, imitari, imitatus sum: imitar, copiar, representar
+- illusco, illuscis, illuscere: brillar [1BAC]
 
-- immemor, xen. immemoris: que non lembra
+- illustris, illustre: luminoso, claro, con brillo [1BAC]
 
-- immensus, immensa, immensum: inmenso, vasto
+- Illyricum, -i (n.): Ilírico; Illyrii: ilirios [2BAC]
 
-- immineo, imminere, imminui + dat.: ser inminente
+- imago, imaginis (f.): imaxe [4ESO]
 
-- immitis, immite: cruel
+- imber, imbris (m.): choiva, nube de tormenta [1BAC]
 
-- immo: si, de verdade
+- imitatio, -onis (f.): imitación [2BAC]
 
-- immortalis, immortale: inmortal
+- imitator, -is: imitador [4ESO]
+
+- imitor, imitari, imitatus sum: imitar, copiar, representar [1BAC]
+
+- immanis (inmanis), -e: enorme; cruel [2BAC]
+
+- immemor, xen. immemoris: que non lembra [1BAC]
+
+- immensus, immensa, immensum: inmenso, vasto [1BAC]
+
+- immerito (inmerito) (adv.): inxustamente, sen razón [2BAC]
+
+- immineo, imminere, imminui + dat.: ser inminente [1BAC]
+
+- immitis, immite: cruel [1BAC]
+
+- immo: si, de verdade [1BAC]
+
+- immortalis, immortale: inmortal [1BAC]
   1. di immortales!: ¡polos deuses inmortais!
 
-- immortalitas, -tatis: inmortalidade
+- immortalitas, -tatis: inmortalidade [1BAC]
 
-- immotus, immota, immotum: inmóbil
+- immotus, immota, immotum: inmóbil [1BAC]
 
-- impatiens, xen. impatientis: impaciente
+- immunitas (inmunitas), -atis (f.): exención de impostos [2BAC]
 
-- impavidus, -da, -dum: impasible, sen inmutarse
+- impatiens, xen. impatientis: impaciente [1BAC]
 
-- impedio, impedire, impedii, impeditum: impedir, obstaculizar
+- impatientia (inpatientia), -ae (f.): impaciencia [2BAC]
 
-- impello, impellere, impuli, impulsum: empurrar, impeler
+- impavidus, -da, -dum: impasible, sen inmutarse [1BAC]
 
-- impendi: ver impendo
+- impedio, impedire, impedii, impeditum: impedir, obstaculizar [1BAC]
 
-- impendium, impendii (n.): gasto
+- impello, impellere, impuli, impulsum: empurrar, impeler [4ESO]
 
-- impendo, impendere, impendi, impensum: gastar
+- impendi: ver impendo [1BAC]
 
-- impensa, -ae: gasto, desembolso, custo
+- impendium, impendii (n.): gasto [1BAC]
 
-- impense: fortemente, violentamente
+- impendo, impendere, impendi, impensum: gastar [1BAC]
 
-- imperator, imperatoris (m.): emperador
+- impensa, -ae: gasto, desembolso, custo [1BAC]
 
-- imperfectus, -a, -um: imperfecto, inacabado
+- impense: fortemente, violentamente [1BAC]
 
-- imperium, imperii (n.): poder, mando, reinado, imperio
+- imperator, imperatoris (m.): emperador [1BAC]
 
-- impero, imperare, imperavi + dat.: mandar, ordenar; ser emperador
+- imperfectus, -a, -um: imperfecto, inacabado [1BAC]
 
-- impetro 1ª: pedir suplicar, rogar
+- imperium, imperii (n.): poder, mando, reinado, imperio [4ESO]
 
-- impetus, impetus (m.): ataque, ímpeto
+- impero, imperare, imperavi + dat.: mandar, ordenar; ser emperador [1BAC]
+
+- impetro 1ª: pedir suplicar, rogar [1BAC]
+
+- impetus, impetus (m.): ataque, ímpeto [4ESO]
   1. impetum facere: atacar
 
-- impiger, -a, -um: activo, dilixente, traballador
+- impiger, -a, -um: activo, dilixente, traballador [4ESO]
 
-- impleo, -es, -ere, implevi, impletum: encher, colmar
+- impleo, -es, -ere, implevi, impletum: encher, colmar [4ESO]
 
-- implico, 1ª: implicar, lear
+- implico, 1ª: implicar, lear [1BAC]
 
-- impono, imponere, imposui, impositum: impor, pór, colocar
+- impluvium, -ii n.: estanque da chuvia (no atrio) [4ESO]
 
-- importo, 1ª: importar, traer
+- impono, imponere, imposui, impositum: impor, pór, colocar [1BAC]
 
-- imposui: ver impono
+- importo, 1ª: importar, traer [1BAC]
 
-- impotens, xen. impotentis: débil, incapaz
+- imposui: ver impono [1BAC]
 
-- imprecatio, -ionis: rogo, súplica, imprecación
+- impotens, xen. impotentis: débil, incapaz [1BAC]
 
-- improbus, improba, improbum: malvado, inmoderado, implacable
+- imprecatio, -ionis: rogo, súplica, imprecación [1BAC]
 
-- improvisus, -a, -um: imprevisto, repentino
+- imprimo, -is, imprimere, impressi, impressum (3): imprimir, marcar [4ESO]
 
-- imprudenter: imprudentemente
+- improbitas, -atis (f.): maldade, desvergonza [2BAC]
 
-- impudens, -entis: desvergonzado, impúdico
+- improbo, -are, -avi, -atum: desaprobar, rexeitar [2BAC]
 
-- impudentia, impudentiae (f.): impudicia
+- improbus, improba, improbum: malvado, inmoderado, implacable [1BAC]
 
-- impuli: ver impello
+- improvisus, -a, -um: imprevisto, repentino [1BAC]
 
-- impulsus: ver impello
+- imprudenter: imprudentemente [1BAC]
 
-- impurus, impura, impurum: manchado, sucio
+- impudens, -entis: desvergonzado, impúdico [1BAC]
 
-- imus, ima, imum: moi baixo, no fondo, inferior
+- impudentia, impudentiae (f.): impudicia [1BAC]
 
-- in animo volvere: meditar, pensar, reflexionar
+- impuli: ver impello [4ESO]
 
-- in desertis: no deserto
+- impulsus: ver impello [4ESO]
 
-- in mentem venire: ocorrerse
+- impurus, impura, impurum: manchado, sucio [1BAC]
 
-- in: pre. en (+abl.)
+- imus, ima, imum: moi baixo, no fondo, inferior [1BAC]
+
+- in animo volvere: meditar, pensar, reflexionar [1BAC]
+
+- in desertis: no deserto [1BAC]
+
+- in mentem venire: ocorrerse [1BAC]
+
+- in: pre. en (+abl.) [4ESO]
   1. in proximo: nas proximidades
   2. in primis: ante todo, principalmente
   5. in animo volvere: meditar, pensar, reflexionar
 
-- in: pre. cara dentro de, para (+ac.)
+- in: pre. cara dentro de, para (+ac.) [4ESO]
   1. in aliud: para outra cousa, para outro fin
   3. in idem: para un mesmo fin, para un fin común
   4. in perpetuum: para sempre
   6. in rem subitam: para unha situación de emerxencia
   7. in mentem senire: ocorrerse
 
-- inanis, inane: baleiro, van.
+- inanis, inane: baleiro, van. [1BAC]
 
-- incedo, incedere, incessi: avanzar, marchar
+- incedo, incedere, incessi: avanzar, marchar [1BAC]
 
-- incendium, incendii (n.): incendio, lume
+- incendium, incendii (n.): incendio, lume [1BAC]
 
-- incendo, -ere, -ndi, incensum: prender lume, queimar, acender
+- incendo, -ere, -ndi, incensum: prender lume, queimar, acender [1BAC]
 
-- incensus, incensa, incensum: inflamado, irritado, aceso
+- incensus, incensa, incensum: inflamado, irritado, aceso [1BAC]
 
-- incepi: ver incipio
+- incepi: ver incipio [1BAC]
 
-- incertus, incerta, incertum: incerto, pouco seguro
+- incertus, incerta, incertum: incerto, pouco seguro [1BAC]
 
-- incestus, -a, -um: impuro, deshonesto, vergoñento
+- incestus, -a, -um: impuro, deshonesto, vergoñento [1BAC]
 
-- incho: ver incoho
+- incho: ver incoho [1BAC]
 
-- incido, incidere, incidi: caer
+- inchoo (incoho), -are, -avi, -atum: comezar [2BAC]
 
-- incipio, incipere incepi, inceptus: comezar
+- incido, incidere, incidi: caer [1BAC]
 
-- incito, incitare, -vi, incitatus: incitar, animar, estimular
+- incipio, incipere incepi, inceptus: comezar [1BAC]
 
-- inclino, inclinare, inclinavi, inclinatum: inclinarse
+- incito, incitare, -vi, incitatus: incitar, animar, estimular [4ESO]
 
-- includo, -is, -ere, inclusi, inclusum: encerrar, incluír
+- inclino, inclinare, inclinavi, inclinatum: inclinarse [1BAC]
 
-- inclusus, -sa, -sum: encerrado, cercado
+- inclitus (inclutus), -a, -um: célebre, ilustre [2BAC]
 
-- incoho, incohare, incohavi, incohatum: comezar
+- includo, -is, -ere, inclusi, inclusum: encerrar, incluír [1BAC]
 
-- incolumis, incolume: incólume, san e salvo
+- inclusus, -sa, -sum: encerrado, cercado [1BAC]
 
-- incurro, incurrere, incurri: tropezar con, chocar con
+- incognitus, -a, -um: descoñecido [2BAC]
 
-- inde: entón, de alí, logo
+- incoho, incohare, incohavi, incohatum: comezar [1BAC]
 
-- indemnatus, -a, -um: non condenado, non xulgado
+- incolumis, incolume: incólume, san e salvo [1BAC]
 
-- indicium, indicii (n.): indicio, signo, proba
+- incrementum, -i (n.): crecemento, desenvolvemento [2BAC]
 
-- indigne: inxustamente, inmerecidamente
+- incurro, incurrere, incurri: tropezar con, chocar con [1BAC]
 
-- indignor, indignari, indignatus sum: considerar indigno
+- inde: entón, de alí, logo [1BAC]
 
-- indignus, indigna, indignum: indigno, indecente
+- indemnatus, -a, -um: non condenado, non xulgado [1BAC]
 
-- indulgeo, -es, -ere, indulsi, indultum: perdoar
+- India, -ae (f.): India; Indi: indios [2BAC]
 
-- induo, induere indui, indutus: poñerse roupa, vestirse
+- indicium, indicii (n.): indicio, signo, proba [1BAC]
 
-- indutus: ver induo
+- indico, -are, -avi, -atum: indicar; declarar [2BAC]
 
-- inedia, inediae (f.): fame, inanición, falta de alimentación
+- indico, -ere, -dixi, -dictum: declarar (a guerra); impor (un tributo) [2BAC]
 
-- inelegans, -ntis: falto de elegancia
+- indigeo, -ere, -ui: necesitar; indigens: necesitado [2BAC]
 
-- ineptio, ineptire: facer parvadas
+- indigne: inxustamente, inmerecidamente [1BAC]
 
-- ineptus, inepta, ineptum: necio, estúpido, ridículo
+- indignor, indignari, indignatus sum: considerar indigno [1BAC]
 
-- ineram: ver insum
+- indignus, indigna, indignum: indigno, indecente [1BAC]
 
-- inertia, inertiae (f.): indolencia, preguiza
+- indiscretus, -a, -um: sen distinción, igual [2BAC]
 
-- infacundus, -a, -um: pouco falador, pouco elocuente
+- induco, -ere, -duxi, -ductum: introducir; levar (auga) [2BAC]
 
-- infans, infantis (m.): neno pequeno, bebé
+- indulgeo, -es, -ere, indulsi, indultum: perdoar [1BAC]
 
-- infelix, xen. infelicis: infeliz, malpocado
+- induo, induere indui, indutus: poñerse roupa, vestirse [1BAC]
 
-- inferi, inferorum: os infernos
+- industria, -ae (f.): enerxía, actividade [2BAC]
 
-- inferiae, inferiarum, f. pl.: ofrendas aos mortos
+- indutiae, -arum (f. pl.): tregua [2BAC]
 
-- inferior, inferius: inferior, máis baixo
+- indutus: ver induo [1BAC]
 
-- infero, inferre, intuli, inlatum: levar, presentarse
+- inedia, inediae (f.): fame, inanición, falta de alimentación [1BAC]
+
+- inelegans, -ntis: falto de elegancia [1BAC]
+
+- ineptio, ineptire: facer parvadas [1BAC]
+
+- ineptus, inepta, ineptum: necio, estúpido, ridículo [1BAC]
+
+- ineram: ver insum [1BAC]
+
+- inertia, inertiae (f.): indolencia, preguiza [1BAC]
+
+- infacundus, -a, -um: pouco falador, pouco elocuente [1BAC]
+
+- infamis, -e: infame, deshonrado [2BAC]
+
+- infans, infantis (m.): neno pequeno, bebé [4ESO]
+
+- infantia, -ae (f.): infancia [2BAC]
+
+- infelix, xen. infelicis: infeliz, malpocado [4ESO]
+
+- inferi, inferorum: os infernos [1BAC]
+
+- inferiae, inferiarum, f. pl.: ofrendas aos mortos [1BAC]
+
+- inferior, inferius: inferior, máis baixo [1BAC]
+
+- infero, inferre, intuli, inlatum: levar, presentarse [4ESO]
   1. causam inferre: alegar una escusa, inventar un pretexto
 
-- infestus, infesta, infestum: hostil, disposto a atacar, nocivo
+- infesto, -are, -avi, -atum: infestar, atacar [2BAC]
 
-- infigo, -is, -ere, infixi, infixum: fixar, cravar
+- infestus, infesta, infestum: hostil, disposto a atacar, nocivo [1BAC]
 
-- infirmus, -a, -um: débil, pouco poderoso
+- infigo, -is, -ere, infixi, infixum: fixar, cravar [1BAC]
 
-- infixi: ver infigo
+- infinitus, -a, -um: infinito, inmenso [2BAC]
 
-- inflans, inflantis: inflando
+- infirmus, -a, -um: débil, pouco poderoso [1BAC]
 
-- inflictus, -a, -um: ferido, golpeado
+- infixi: ver infigo [1BAC]
 
-- inflo 1ª: inflar, inchar
+- inflans, inflantis: inflando [1BAC]
 
-- infundo, -fudi, -fusum: verter, derramar
+- inflictus, -a, -um: ferido, golpeado [1BAC]
 
-- ingemino, -nare, -geminavi: redobrar, sucederse, multiplicarse
+- inflo 1ª: inflar, inchar [4ESO]
 
-- ingenium, ingenii (n.): carácter
+- infringo, -ere, -fregi, -fractum: romper, anular; abater [2BAC]
 
-- ingens, xen. ingentis: grande, enorme
+- infundo, -fudi, -fusum: verter, derramar [1BAC]
 
-- ingravesco, -scis, ingravescere: pórse grave, máis enfermo
+- ingemino, -nare, -geminavi: redobrar, sucederse, multiplicarse [1BAC]
 
-- ingredior, ingredi, ingressus sum: entrar
+- ingenium, ingenii (n.): carácter [4ESO]
 
-- ingressus,: ver ingredior
+- ingens, xen. ingentis: grande, enorme [4ESO]
 
-- inhorresco, inhorrescere, inhorrui: estremecerse, horrorizarse
+- ingluvies, -ei (f.): glotonería [2BAC]
 
-- inicio, inicere, inieci, iniectum: tirar, botar, lanzar
+- ingravesco, -scis, ingravescere: pórse grave, máis enfermo [4ESO]
 
-- inieci: ver inicio
+- ingredior, ingredi, ingressus sum: entrar [1BAC]
 
-- inimicitia, -ae: inimizade
+- ingressus,: ver ingredior [1BAC]
 
-- inimicus, inimici (m.): inimigo
+- inhorresco, inhorrescere, inhorrui: estremecerse, horrorizarse [1BAC]
 
-- iniquus, -a, iniquum: desigual, inxusto, perigoso
+- inicio, inicere, inieci, iniectum: tirar, botar, lanzar [1BAC]
 
-- initium, initii (n.): comezo, principio
+- inieci: ver inicio [1BAC]
 
-- iniuria, iniuriae (f.): inxustiza, dano
+- inimicitia, -ae: inimizade [1BAC]
 
-- iniuste: inxustamente
+- inimicus, inimici (m.): inimigo [4ESO]
 
-- iniustus, iniusta, iniustum: inxusto
+- iniquus, -a, iniquum: desigual, inxusto, perigoso [1BAC]
 
-- inlatus: ver infero
+- initium, initii (n.): comezo, principio [1BAC]
 
-- inlectus, inlecta, inlectum: sen ler
+- iniuria, iniuriae (f.): inxustiza, dano [4ESO]
 
-- innitor, inniti, innixus (-sus) sum: apoiarse, sustentarse
+- iniuste: inxustamente [1BAC]
 
-- innixus, -a, -um: apoiado, sustentado
+- iniustus, iniusta, iniustum: inxusto [1BAC]
 
-- innocens, xen. innocentis: inocente
+- inlatus: ver infero [4ESO]
 
-- innocentia, -ae: inocencia
+- inlectus, inlecta, inlectum: sen ler [1BAC]
 
-- inopia, inopiae (f.): escaseza, falta de algo, pobreza
+- innitor, inniti, innixus (-sus) sum: apoiarse, sustentarse [1BAC]
 
-- inopinatum: sen pensalo, imprevisto
+- innixus, -a, -um: apoiado, sustentado [1BAC]
 
-- inprimis: ante todo, principalmente
+- innocens, xen. innocentis: inocente [4ESO]
 
-- inquam: digo / dixen
+- innocentia, -ae: inocencia [1BAC]
 
-- inquam: digo, dixen
+- innotesco, -ere, -notui: facerse coñecido, darse a coñecer [2BAC]
 
-- inquietus, inquieta, inquietum: axitado, inquedo
+- innumerus, -a, -um: innumerábel [2BAC]
 
-- inquis: dis
+- inopia, inopiae (f.): escaseza, falta de algo, pobreza [1BAC]
 
-- inquit: dise, dixo
+- inopinatum: sen pensalo, imprevisto [1BAC]
 
-- insania, insaniae: loucura, tolería
+- inprimis: ante todo, principalmente [1BAC]
 
-- insanio, 4ª: estar tolo
+- inquam: digo / dixen [4ESO]
 
-- insanus, insana, insanum: louco, tolo; enfermo, insán
+- inquam: digo, dixen [4ESO]
 
-- inscribo, inscribis, inscribere, inscripsi: inscribir, atribuír
+- inquietus, inquieta, inquietum: axitado, inquedo [1BAC]
 
-- inscriptio, -tionis: inscrición
+- inquis: dis [1BAC]
 
-- inscriptus, -a, -um: inscrito
+- inquit: dise, dixo [1BAC]
 
-- insecutio, -ionis: persecución
+- insania, insaniae: loucura, tolería [1BAC]
 
-- insidiae, insidiarum, f. pl.: emboscada, trampa
+- insanio, 4ª: estar tolo [1BAC]
 
-- insilio, -is, -iri, -ui, insultum: saltar, asaltar, acometer
+- insanus, insana, insanum: louco, tolo; enfermo, insán [1BAC]
 
-- insilui: ver insilio
+- inscribo, inscribis, inscribere, inscripsi: inscribir, atribuír [1BAC]
 
-- insolens, xen. insolentis: insolente,
+- inscriptio, -tionis: inscrición [1BAC]
 
-- inspexi: ver inspicio
+- inscriptus, -a, -um: inscrito [1BAC]
 
-- inspicio, -ere, inspexi, inspectum: examinar, mirar, rexistrar
+- insecutio, -ionis: persecución [1BAC]
 
-- instigo, instigare, instigavi, instigatum: incitar
+- insequor, -i, -secutus sum: seguir; insequens: seguinte [2BAC]
 
-- institor, -toris: mercador, traficante
+- insero, -ere, -serui, -sertum: meter, introducir [2BAC]
 
-- instituo, instituere, institui, institutum: establecer, crear insto, 1ª instar, urxir
+- insidiae, insidiarum, f. pl.: emboscada, trampa [1BAC]
 
-- instructus, instructa, instructum: formado, construído
+- insignis, -e: notábel, insigne [2BAC]
 
-- instrumentum, instrumenti (n.): instrumento, material
+- insilio, -is, -iri, -ui, insultum: saltar, asaltar, acometer [1BAC]
 
-- instruo, -truere, instruxi, -tructum: colocar, formar, aliñar
+- insilui: ver insilio [1BAC]
 
-- instruxi: ver instruo
+- insolens, xen. insolentis: insolente, [4ESO]
 
-- insula, insulae (f.): illa; bloque de vivendas
+- insolentia, -ae (f.): insolencia, soberbia [2BAC]
 
-- insum, inesse, infui: estar en, encontrarse en
+- inspexi: ver inspicio [4ESO]
 
-- intellego, -gere, intellexi, intellectum: comprender
+- inspicio, -ere, inspexi, inspectum: examinar, mirar, rexistrar [4ESO]
 
-- intente: atentamente
+- instigo, instigare, instigavi, instigatum: incitar [1BAC]
 
-- intentus, intenta, intentum: atento
+- institor, -toris: mercador, traficante [1BAC]
 
-- inter: entre, durante (+ ac.)
+- instituo, instituere, institui, institutum: establecer, crear insto, 1ª instar, urxir [1BAC]
+
+- instructus, instructa, instructum: formado, construído [1BAC]
+
+- instrumentum, instrumenti (n.): instrumento, material [1BAC]
+
+- instruo, -truere, instruxi, -tructum: colocar, formar, aliñar [1BAC]
+
+- instruxi: ver instruo [1BAC]
+
+- insula, insulae (f.): illa; bloque de vivendas [4ESO]
+
+- insulse (adv.): neciamente [2BAC]
+
+- insum, inesse, infui: estar en, encontrarse en [1BAC]
+
+- integer, -gra, -grum: intacto, enteiro [2BAC]
+
+- intellego, -gere, intellexi, intellectum: comprender [4ESO]
+
+- intente: atentamente [4ESO]
+
+- intentus, intenta, intentum: atento [1BAC]
+
+- inter: entre, durante (+ ac.) [4ESO]
   1. inter se: entre si, entre eles
 
-- interea: entre tanto, mentres tanto
+- intercido, -ere, -cidi: perderse, desaparecer [2BAC]
 
-- intereo, interire, interii, interitus: desgastarse
+- interea: entre tanto, mentres tanto [1BAC]
 
-- interfectus, -ta,: tum ver interficio
+- intereo, interire, interii, interitus: desgastarse [1BAC]
 
-- interficio, interficere, interfeci, interfectus: matar
+- interfector, -oris (m.): asasino [2BAC]
 
-- interim: entre tanto
+- interfectus, -ta,: tum ver interficio [1BAC]
 
-- interior, interius: interior, máis dentro, pola parte interior
+- interficio, interficere, interfeci, interfectus: matar [4ESO]
 
-- interpellatio, -ionis: obxección, pregunta
+- intericio, -ere, -ieci, -iectum: interpoñer; interiecto anno: pasado un ano [2BAC]
 
-- interpello 1ª: interpelar
+- interim: entre tanto [1BAC]
 
-- interrogo, 1ª: interrogar, preguntar
+- interimo, -ere, -emi, -emptum: matar; se interimere: suicidarse [2BAC]
 
-- interruptus, -a, -um: interrompido, parado
+- interior, interius: interior, máis dentro, pola parte interior [1BAC]
 
-- intra + ac.: dentro de
+- internicio, -onis (f.): matanza, exterminio [2BAC]
 
-- intro, intrare, intravi: entrar
+- interpellatio, -ionis: obxección, pregunta [1BAC]
 
-- intro: (adv.) dentro
+- interpello 1ª: interpelar [1BAC]
 
-- intuli: ver infero
+- interrogo, 1ª: interrogar, preguntar [4ESO]
 
-- intus: dentro ousado
+- interruptus, -a, -um: interrompido, parado [1BAC]
 
-- inultus, inulta, inultum: non vingado, sen vingar
+- intervenio, -ire, -veni, -ventum: sobrevir, interpoñerse [2BAC]
 
-- inutilis, -a: inútil,
+- intra + ac.: dentro de [1BAC]
 
-- invalesco, invalescere, invalui: facerse forte, ir sandando
+- intro, intrare, intravi: entrar [4ESO]
 
-- invalui: ver invalesco
+- intro: (adv.) dentro [1BAC]
 
-- invasi: ver invado
+- intueor, -eri, -tuitus sum: ollar, contemplar [2BAC]
 
-- invenio, invenire, inveni, inventum: encontrar
+- intuli: ver infero [4ESO]
 
-- investigo, investigare, -avi, investigatum: investigar, indagar
+- intus: dentro ousado [4ESO]
 
-- invicem: mutuamente
+- invado, -ere, -vasi, -vasum: invadir, apoderarse de [2BAC]
 
-- invideo, -ere, invidi + dat.: envexar, botar o mal de ollos
+- invictus, -a, -um: invicto [2BAC]
 
-- invidia, invidiae (f.): envexa, antipatía
+- invidus, -a, -um: envexoso, adverso [2BAC]
 
-- invito, invitare, invitavi, invitatum: invitar
+- invius, -a, -um: intransitábel, inaccesíbel [2BAC]
 
-- invitus, invita, invitum: de mala gana, sen querer
+- inultus, inulta, inultum: non vingado, sen vingar [1BAC]
 
-- involvo, involvere, involvi, involutum: envolver, ocultar io interx. viva, bravo
+- inusitatus, -a, -um: inusitado, extraordinario [2BAC]
 
-- iocosum, iocosi (n.): momento divertido, momento de lecer
+- inutilis, -a: inútil, [4ESO]
 
-- iocus, ioci (m.): broma, chiste
+- invalesco, invalescere, invalui: facerse forte, ir sandando [1BAC]
 
-- Iovis: ver Iuppiter
+- invalui: ver invalesco [1BAC]
 
-- ipse, ipsa, ipsum: el mesmo, ela mesma
+- invasi: ver invado [1BAC]
 
-- ira, irae (f.): cólera, ira, enfado
+- invenio, invenire, inveni, inventum: encontrar [1BAC]
 
-- irascor, irasceris, irasci, iratus sum: enfadarse
+- investigo, investigare, -avi, investigatum: investigar, indagar [1BAC]
+
+- invicem: mutuamente [1BAC]
+
+- invideo, -ere, invidi + dat.: envexar, botar o mal de ollos [1BAC]
+
+- invidia, invidiae (f.): envexa, antipatía [1BAC]
+
+- invito, invitare, invitavi, invitatum: invitar [4ESO]
+
+- invitus, invita, invitum: de mala gana, sen querer [4ESO]
+
+- involvo, involvere, involvi, involutum: envolver, ocultar io interx. viva, bravo [1BAC]
+
+- iocosum, iocosi (n.): momento divertido, momento de lecer [1BAC]
+
+- iocus, ioci (m.): broma, chiste [1BAC]
+
+- Iovis: ver Iuppiter [4ESO]
+
+- ipse, ipsa, ipsum: el mesmo, ela mesma [4ESO]
+
+- ira, irae (f.): cólera, ira, enfado [1BAC]
+
+- iracundia, -ae (f.): ira, cólera [2BAC]
+
+- irascor, irasceris, irasci, iratus sum: enfadarse [1BAC]
  
-- iratus, irata, iratum: enfadado, anoxado
+- iratus, irata, iratum: enfadado, anoxado [4ESO]
 
-- ire: ver eo
+- ire: ver eo [4ESO]
 
-- irrigo, irrigare, irrigavi, irrigatum: regar
+- irrigo, irrigare, irrigavi, irrigatum: regar [1BAC]
 
-- irrumpo, irrumpere, irrupi: irromper, precipitarse en
+- irrumpo, irrumpere, irrupi: irromper, precipitarse en [4ESO]
 
-- irrupi: ver irrumpo
+- irrupi: ver irrumpo [4ESO]
 
-- is, ea, id: el, ela, iso
+- is, ea, id: el, ela, iso [4ESO]
   1. id quod: o que, aquilo que
 
-- Isiacus, -a, -um: de Isis, isíaco
+- Isauria, -ae (f.): Isauria [2BAC]
 
-- Isis, Isidis: Isis, deusa de Exipto
+- Isiacus, -a, -um: de Isis, isíaco [1BAC]
 
-- iste, ista, istud: ese
+- Isis, Isidis: Isis, deusa de Exipto [4ESO]
 
-- it: ver eo
+- Isium, -ii (n.): templo de Isis [2BAC]
 
-- ita: así, desta maneira
+- iste, ista, istud: ese [4ESO]
 
-- Italia, Italiae: Italia
+- it: ver eo [4ESO]
 
-- Italicus, Italica, Italicum: ítalo, itálico
+- ita: así, desta maneira [4ESO]
 
-- itaque: polo tanto, así pois ite imperativo de eo
+- Italia, Italiae: Italia [4ESO]
 
-- item: igualmente
+- Italica, -ae (f.): Itálica [2BAC]
 
-- iter, itineris (n.): marcha, viaxe, camiño, itinerario
+- Italicus, Italica, Italicum: ítalo, itálico [1BAC]
+
+- itaque: polo tanto, así pois ite imperativo de eo [4ESO]
+
+- item: igualmente [1BAC]
+
+- iter, itineris (n.): marcha, viaxe, camiño, itinerario [4ESO]
   1. iter agere: marchar
 
-- iterum: outra vez
+- iterum: outra vez [4ESO]
   1. non iterum: nunca máis
 
-- iterum: nunca máis
+- iterum: nunca máis [1BAC]
 
-- iubeo, iubere, iussi, iussum: mandar, ordenar
+- Iuba, -ae (m.): Xuba [2BAC]
 
-- iucundus, iucunda, iucundum: agradable
+- iubeo, iubere, iussi, iussum: mandar, ordenar [1BAC]
 
-- Iudaeus, Iudaea, Iudaeum: xudeu, hebreo
+- Iucundus, -i m.: Xocundo (cognome de Cecilio) [4ESO]
 
-- iudex, iudicis (m.): xuíz
+- iucundus, iucunda, iucundum: agradable [1BAC]
 
-- iudicium, iudicii (n.): xuízo
+- Iudaea, -ae (f.): Xudea [2BAC]
 
-- iudico, iudicare, iudicavi, iudicatum: xulgar
+- Iudaei, -orum m.: os xudeus [4ESO]
 
-- iugulum, -i: garganta, pescozo
+- Iudaeus, Iudaea, Iudaeum: xudeu, hebreo [1BAC]
 
-- Iulius, Iulii: Xulio
+- iudex, iudicis (m.): xuíz [4ESO]
 
-- iunctus: unido, un ao lado do outro
+- iudicium, iudicii (n.): xuízo [1BAC]
 
-- iungo, iungere, iunxi, iunctum: unir, xuntar
+- iudico, iudicare, iudicavi, iudicatum: xulgar [1BAC]
 
-- Iunonius, Iunonia, Iunonium: consagrado a Xuno
+- iugerum, -i (n.): xugada (medida agraria) [2BAC]
 
-- Iuppiter, Iovis (m.): Xúpiter (deus do ceo, o deus supremo)
+- iugis, -e: continuo [2BAC]
 
-- iurgium, iurgii (n.): pelexa, disputa
+- iugulo, -are, -avi, -atum: degolar [2BAC]
 
-- iuro 1ª: xurar
+- iugulum, -i: garganta, pescozo [1BAC]
 
-- ius, iuris (n.): dereito, privilexio
+- iugum, -i (n.): xugo; sub iugum mittere: facer pasar baixo o xugo [2BAC]
 
-- iussi: ver iubeo
+- Iugurtha, -ae (m.): Xugurta [2BAC]
 
-- iussum, iussi (n.): orde, mandato
+- Iulianus, -i (m.): Xuliano [2BAC]
 
-- iussus, iussa, iussum: ver iubeo
+- Iulius, Iulii: Xulio [4ESO]
 
-- iustitia, iustitiae (f.): xustiza
+- iunctus: unido, un ao lado do outro [1BAC]
 
-- iustius erat: era máis xusto, sería máis xusto
+- iungo, iungere, iunxi, iunctum: unir, xuntar [1BAC]
 
-- iustus, iusta, iustum: apropiado, razoable
+- iunior, -ius: máis novo [2BAC]
 
-- iuvencus, iuvenci (m.): xovenco, xato
+- Iunius, -ii (m.): Xunio [2BAC]
 
-- iuvenilis, iuvenile: xuvenil
+- Iunonius, Iunonia, Iunonium: consagrado a Xuno [1BAC]
 
-- iuvenis, iuvenis (m.): mozo, rapaz
+- Iuppiter, Iovis (m.): Xúpiter (deus do ceo, o deus supremo) [4ESO]
 
-- iuvo, iuvare, ius-l, iutum: axudar, asistir, compracer
+- iurgium, iurgii (n.): pelexa, disputa [1BAC]
 
-- iuxta: un xunto a outro, xuntos
+- iuro 1ª: xurar [1BAC]
+
+- ius, iuris (n.): dereito, privilexio [1BAC]
+
+- iussi: ver iubeo [1BAC]
+
+- iussum, iussi (n.): orde, mandato [1BAC]
+
+- iussus, iussa, iussum: ver iubeo [1BAC]
+
+- iustitia, iustitiae (f.): xustiza [1BAC]
+
+- iustius erat: era máis xusto, sería máis xusto [1BAC]
+
+- iustus, iusta, iustum: apropiado, razoable [1BAC]
+
+- iuvencus, iuvenci (m.): xovenco, xato [1BAC]
+
+- iuvenilis, iuvenile: xuvenil [1BAC]
+
+- iuvenis, iuvenis (m.): mozo, rapaz [4ESO]
+
+- Iuventius, -ii (m.): Xuvencio [2BAC]
+
+- iuvo, iuvare, ius-l, iutum: axudar, asistir, compracer [1BAC]
+
+- iuxta: un xunto a outro, xuntos [1BAC]
   1. iuxta + ac.: xunto a
 
 ## K
 
-- Kal.: = Kalendas
+- Kal.: = Kalendas [1BAC]
 
-- Kalendae, Kalendarum, f. pl.: calendas (primeiro día do mes)
+- Kalendae, Kalendarum, f. pl.: calendas (primeiro día do mes) [1BAC]
 
 ## L
 
-- labefacio, labefeci, labefactum: axitar, sacudir, mover
+- labefacio, labefeci, labefactum: axitar, sacudir, mover [1BAC]
 
-- labellum, labelli (n.): labio
+- labellum, labelli (n.): labio [1BAC]
 
-- labor, labi, lapsus sum: caer, escorrer
+- labor, labi, lapsus sum: caer, escorrer [1BAC]
 
-- labor, laboris (m.): traballo
+- labor, laboris (m.): traballo [1BAC]
 
-- laboro, laborare, laboravi: traballar
+- laboro, laborare, laboravi: traballar [4ESO]
 
-- labrum, labri (n.): labio, beizo
+- labrum, labri (n.): labio, beizo [1BAC]
 
-- lacero, lacerare, laceravi, laceratum: lacerar, magoar, esnaquizar
+- Lacedaemonii, -orum (m. pl.): lacedemonios, espartanos [2BAC]
 
-- lacertus, lacerti (m.): brazo, músculo
+- lacero, lacerare, laceravi, laceratum: lacerar, magoar, esnaquizar [1BAC]
 
-- lacrima, lacrimae (f.): lágrima
+- lacertus, lacerti (m.): brazo, músculo [1BAC]
 
-- lacrimo, lacrimare, lacrimavi: chorar
+- lacrima, lacrimae (f.): lágrima [4ESO]
 
-- lacus, lacus (m.): lago
+- lacrimabilis, -e: deplorábel, digno de pranto [2BAC]
 
-- Laecania, Laecaniae: Lecania (rexión)
+- lacrimo, lacrimare, lacrimavi: chorar [4ESO]
 
-- laedo, laedere, laesi, laesum: danar, ferir
+- lacus, lacus (m.): lago [1BAC]
 
-- laetus, laeta, laetum: contento, ledo
+- Laecania, Laecaniae: Lecania (rexión) [1BAC]
 
-- laevus, laeva, laevum: esquerdo
+- laedo, laedere, laesi, laesum: danar, ferir [1BAC]
+
+- Laelius, -ii (m.): Lelio [2BAC]
+
+- laete: con alegría [4ESO]
+
+- laetitia, -ae (f.): alegría [2BAC]
+
+- laetus, laeta, laetum: contento, ledo [4ESO]
+
+- Laevinus, -i (m.): Levino [2BAC]
+
+- laevus, laeva, laevum: esquerdo [1BAC]
   1. laeva parte: á esquerda, a man esquerda
 
-- lagona, lagonae (f.): botella, cántara
+- lagona, lagonae (f.): botella, cántara [1BAC]
 
-- lambo, -is, -ere, lambi: lamber, chupar, beber
+- lambo, -is, -ere, lambi: lamber, chupar, beber [1BAC]
 
-- lancem: ver lanx
+- lana, -ae f.: la; lanam facere: fiar la [4ESO]
 
-- languidus, -a, -um: lánguido, débil, enfermo
+- lancem: ver lanx [1BAC]
 
-- laniger, lanigeri, m. f.: cordeiro, año
+- languidus, -a, -um: lánguido, débil, enfermo [1BAC]
 
-- lanx, lancis: prato
+- languor, -oris (m.): debilidade, enfermidade [2BAC]
 
-- lapis, lapidis (m.): pedra
+- laniger, lanigeri, m. f.: cordeiro, año [1BAC]
 
-- lapsus, lapsus (m.): erro, despiste lar, laris ou
+- lanx, lancis: prato [1BAC]
 
-- lararium, -ii: altar dos lares
+- lapillus, -i m.: pedriña [4ESO]
 
-- lares: deuses do fogar, os Lares
+- lapis, lapidis (m.): pedra [4ESO]
 
-- late: extensamente, amplamente
+- lapsus, lapsus (m.): erro, despiste lar, laris ou [1BAC]
 
-- latebrae, latebrarum, f. pl.: agocho
+- lararium, -ii: altar dos lares [1BAC]
 
-- lateo, latere, latui, latum: estar oculto, esconderse
+- Larcius, -ii (m.): Larcio [2BAC]
 
-- Latinus, Latina, Latinum: latino, do Lacio
+- lares: deuses do fogar, os Lares [1BAC]
 
-- latro, latrare, latravi: ladrar
+- largior, -iri, -itus sum: dar xenerosamente [2BAC]
 
-- latro, latronis (m.): salteador, bandido
+- largitio, -onis (f.): liberalidade; (pl.) fondos [2BAC]
 
-- Latronianus, Latroniani: Latroniano (nome propio)
+- late: extensamente, amplamente [1BAC]
 
-- latui: ver lateo
+- latebrae, latebrarum, f. pl.: agocho [1BAC]
 
-- latus, lata, latum: ancho
+- lateo, latere, latui, latum: estar oculto, esconderse [4ESO]
+
+- Latini, -orum (m. pl.): latinos; Latinus: latino; Latine: en latín [2BAC]
+
+- Latinus, Latina, Latinum: latino, do Lacio [4ESO]
+
+- latro, latrare, latravi: ladrar [4ESO]
+
+- latro, latronis (m.): salteador, bandido [4ESO]
+
+- latrocinor, -ari, -atus sum: facer de bandido, roubar; piratear [2BAC]
+
+- Latronianus, Latroniani: Latroniano (nome propio) [1BAC]
+
+- latui: ver lateo [4ESO]
+
+- latus, lata, latum: ancho [4ESO]
  
-- latus, lateris (n.): costado, lado, flanco
+- latus, lateris (n.): costado, lado, flanco [1BAC]
 
-- laudo, laudare, laudavi, laudatum: louvar, eloxiar
+- laudo, laudare, laudavi, laudatum: louvar, eloxiar [4ESO]
 
-- laurus, lauri (f.): loureiro
+- laurea, -ae (f.): loureiro [2BAC]
 
-- laus, laudis (f.): louvanza, eloxio, consideración, gloria
+- laurus, lauri (f.): loureiro [1BAC]
 
-- lavo, lavare (a veces lavere), lavi, lautum: lavar
+- laus, laudis (f.): louvanza, eloxio, consideración, gloria [1BAC]
 
-- lectica, lecticae (f.): liteira
+- lavo, lavare (a veces lavere), lavi, lautum: lavar [4ESO]
 
-- lecticarius, -ii: mozo de liteira
+- Leander, -dri m.: Leandro [4ESO]
 
-- lectura, -ae: lectura
+- lectica, lecticae (f.): liteira [1BAC]
 
-- lectus, -a, -um: ver lego
+- lecticarius, -ii: mozo de liteira [1BAC]
 
-- lectus, lecti (m.): leito, cama
+- lectura, -ae: lectura [1BAC]
 
-- legatus, legati (m.): legado, xefe da lexión
+- lectus, -a, -um: ver lego [4ESO]
 
-- legem: ver lex
+- lectus, lecti (m.): leito, cama [4ESO]
 
-- legio, legionis (f.): lexión
+- legatus, legati (m.): legado, xefe da lexión [1BAC]
 
-- legis: ver lex
+- legem: ver lex [1BAC]
 
-- lego, legare, legavi, legatum: legar
+- legio, legionis (f.): lexión [1BAC]
 
-- lego, legere, legi, lectum: ler; elixir
+- legis: ver lex [1BAC]
 
-- lenio, lenire, lenivi, lenitum: abrandar, suavizar
+- lego, legare, legavi, legatum: legar [1BAC]
 
-- leniter: suavemente
+- lego, legere, legi, lectum: ler; elixir [4ESO]
 
-- lente: lentamente
+- lenio, lenire, lenivi, lenitum: abrandar, suavizar [1BAC]
 
-- lentus, lenta, lentum: flexible
+- lenitas, -atis (f.): suavidade, mansedume [2BAC]
 
-- lenunculus, lenunculi (m.): barca
+- leniter: suavemente [4ESO]
 
-- leo, leonis (m.): león
+- lente: lentamente [4ESO]
 
-- levantar, quitar, suprimir, tondo, -is, -ere, totondi, tonsum: rapar, afeitar
+- Lentulus, -i (m.): Léntulo [2BAC]
 
-- levis, leve: inconstante, lixeiro, leve, sen valor
+- lentus, lenta, lentum: flexible [1BAC]
 
-- leviter: levemente, con suavidade
+- lenunculus, lenunculi (m.): barca [1BAC]
 
-- levo, levare, levavi, levatum: alzar, levantar
+- leo, leonis (m.): león [4ESO]
 
-- lex, legis (f.): lei
+- Lepidus, -i (m.): Lépido [2BAC]
 
-- libellus, libelli (m.): libriño, libreto
+- Leptis, -is (f.): Leptis (Magna) [2BAC]
 
-- libenter: de boa gana, con gusto
+- levantar, quitar, suprimir, tondo, -is, -ere, totondi, tonsum: rapar, afeitar [1BAC]
 
-- liber, libri (m.): libro
+- levis, leve: inconstante, lixeiro, leve, sen valor [4ESO]
 
-- liberalis, liberale: xeneroso
+- leviter: levemente, con suavidade [1BAC]
 
-- liberi, liberorum, m. pl.: os fillos
+- levo, levare, levavi, levatum: alzar, levantar [1BAC]
 
-- libero, liberare, -avi, liberatum: liberar, deixar en liberdade
+- lex, legis (f.): lei [1BAC]
 
-- libertas, libertatis (f.): liberdade
+- libellus, libelli (m.): libriño, libreto [1BAC]
 
-- libertus, liberti (m.): liberto
+- libenter: de boa gana, con gusto [4ESO]
 
-- libo 1ª: ofrecer libacións aos deuses
+- liber, libera, liberum: libre [4ESO]
 
-- libro, librare, libravi, libratum: balancear, equilibrar
+- liber, libri (m.): libro [4ESO]
 
-- librum: ver liber
+- liberalis, liberale: xeneroso [1BAC]
 
-- libum, -i: torta, ofrenda
+- liberalitas, -atis (f.): xenerosidade; doazón [2BAC]
 
-- licet, licere: estar permitido, poder
+- liberi, liberorum, m. pl.: os fillos [1BAC]
+
+- libero, liberare, -avi, liberatum: liberar, deixar en liberdade [4ESO]
+
+- liberta, -ae f.: liberta (antiga escrava) [4ESO]
+
+- libertas, libertatis (f.): liberdade [4ESO]
+
+- libertus, liberti (m.): liberto [4ESO]
+
+- libido, -inis (f.): desexo, luxuria [2BAC]
+
+- libo 1ª: ofrecer libacións aos deuses [1BAC]
+
+- libra, -ae (f.): libra (peso) [2BAC]
+
+- libro, librare, libravi, libratum: balancear, equilibrar [1BAC]
+
+- librum: ver liber [4ESO]
+
+- libum, -i: torta, ofrenda [1BAC]
+
+- liburna, -ae (f.): liburna (nave lixeira de guerra) [2BAC]
+
+- Libyssa, -ae (f.): Libisa [2BAC]
+
+- licet, licere: estar permitido, poder [1BAC]
   1. licet: anque
   2. mihi licet: estame permitido
 
-- Licinius, -ii: Licinio (nome propio)
+- Licinius, -ii: Licinio (nome propio) [1BAC]
 
-- limen, liminis (n.): limiar, soleira
+- lignum, -i n.: madeira; pl. ligna: leña [4ESO]
 
-- limes, limitis (m.): límite, fronteira, curso
+- Ligures, -um (m. pl.): lígures [2BAC]
 
-- limosus, -a, -um: limoso, enlamado
+- lilium, -ii n.: lirio [4ESO]
 
-- lingua, linguae (f.): ledicia
+- Lilybaeum, -i (n.): Lilibeo [2BAC]
 
-- linum, lini (n.): fío, liño
+- limen, liminis (n.): limiar, soleira [1BAC]
 
-- liqueo, liquere, liqui: estar líquido, manar
+- limes, limitis (m.): límite, fronteira, curso [1BAC]
 
-- liquo, 1ª: licuar, facer líquido
+- limosus, -a, -um: limoso, enlamado [1BAC]
 
-- liquor, liquoris (m.): auga, líquido
+- linea, -ae f.: fío; colar [4ESO]
 
-- littera, litterae (f.): letra
+- lingua, linguae (f.): ledicia [1BAC]
+
+- linteum, -i n.: pano de liño [4ESO]
+
+- linum, lini (n.): fío, liño [1BAC]
+
+- liqueo, liquere, liqui: estar líquido, manar [1BAC]
+
+- liquo, 1ª: licuar, facer líquido [1BAC]
+
+- liquor, liquoris (m.): auga, líquido [1BAC]
+
+- lis, litis (f.): preito, disputa [2BAC]
+
+- littera, litterae (f.): letra [4ESO]
  
-- litterae, litterarum, f. pl.: carta, literatura
+- litterae, litterarum, f. pl.: carta, literatura [1BAC]
 
-- litus, litoris (n.): costa, litoral
+- litus, litoris (n.): costa, litoral [4ESO]
 
-- lividus, -a, -um: lívido, pálido, enfermizo
+- lividus, -a, -um: lívido, pálido, enfermizo [1BAC]
 
-- locus, loci (m.): lugar, sitio
+- Livius, -ii (m.): Livio [2BAC]
+
+- locus, loci (m.): lugar, sitio [4ESO]
   1. locus natalis (m.): lugar do nacemento, país natal
 
-- locutus, locuta, locutum: ver loquor
+- locutus, locuta, locutum: ver loquor [1BAC]
 
-- Londinium, Londinii: Londres
+- Lollius, -ii (m.): Lolio [2BAC]
 
-- longe: lonxe
+- Londinium, Londinii: Londres [4ESO]
+
+- longe: lonxe [4ESO]
   1. longe errare: cometer un grande erro
 
-- Longinus, -i: Lonxino (nome propio)
+- Longinus, -i: Lonxino (nome propio) [1BAC]
 
-- longurius, -ii: pértega, vara
+- longurius, -ii: pértega, vara [1BAC]
 
-- longus, longa, longum: longo
+- longus, longa, longum: longo [4ESO]
 
-- loquax, -acis: locuaz, falador
+- loquax, -acis: locuaz, falador [4ESO]
 
-- loquor, loqui, locutus sum, dep.: falar
+- loquor, loqui, locutus sum, dep.: falar [1BAC]
 
-- lubricus, -ca, -cum: aceitoso; escorregadizo
+- lorica, -ae (f.): coiraza, loriga [2BAC]
 
-- Lucania, -ae: Lucania, rexión de Italia
+- Lorium, -ii (n.): Lorio [2BAC]
 
-- luceo, luces, lucere, luxi: brillar, resplandecer
+- lubricus, -ca, -cum: aceitoso; escorregadizo [1BAC]
 
-- lucerna, lucernae (f.): lámpada, candil
+- Lucani, -orum (m. pl.): lucanos [2BAC]
 
-- Lucilius, -ii: Lucilio (nome propio)
+- Lucania, -ae: Lucania, rexión de Italia [1BAC]
 
-- lucis: ver lux
+- luceo, luces, lucere, luxi: brillar, resplandecer [1BAC]
 
-- Lucius, Lucii: Lucio
+- lucerna, lucernae (f.): lámpada, candil [1BAC]
 
-- Lucrinus lacus, Lucrini lacus (m.): o lago Lucrino
+- Lucia, -ae f.: Lucía [4ESO]
 
-- lucrum, -i: lucro, ganancia, proveito, botín
+- Lucilius, -ii: Lucilio (nome propio) [1BAC]
 
-- luctor, luctari, luctatus sum: loitar
+- lucis: ver lux [4ESO]
 
-- ludo, ludere, lusi, lusum: xogar
+- Lucius, Lucii: Lucio [4ESO]
 
-- ludus, ludi (m.): xogo
+- Lucretia, -ae (f.): Lucrecia; Lucretius: Lucrecio [2BAC]
 
-- lugeo, lugere, luxi, luctum: estar de loito, chorar, deplorar
+- Lucrinus lacus, Lucrini lacus (m.): o lago Lucrino [1BAC]
 
-- lumen, luminis (n.): luz
+- lucrum, -i: lucro, ganancia, proveito, botín [1BAC]
 
-- lumina, luminum, n. pl.: ollos
+- luctor, luctari, luctatus sum: loitar [1BAC]
 
-- luna, lunae (f.): lúa
+- luctus, -us (m.): loito, dor [2BAC]
 
-- lupus, lupi (m.): lobo
+- Lucus, -i m.: Lugo [4ESO]
 
-- luscus, lusca, luscum: chosco, torto
+- ludo, ludere, lusi, lusum: xogar [1BAC]
 
-- lusus, lusus (m.): xogo
+- ludus, ludi (m.): xogo [4ESO]
 
-- lutum, -i: lodo, lama
+- Lugdunum, -i (n.): Lugduno (Lión) [2BAC]
 
-- lux, lucis (f.): luz
+- lugeo, lugere, luxi, luctum: estar de loito, chorar, deplorar [1BAC]
+
+- lumen, luminis (n.): luz [1BAC]
+
+- lumina, luminum, n. pl.: ollos [1BAC]
+
+- luna, lunae (f.): lúa [4ESO]
+
+- lupus, lupi (m.): lobo [4ESO]
+
+- luscus, lusca, luscum: chosco, torto [1BAC]
+
+- Lusitania, -ae (f.): Lusitania [2BAC]
+
+- lusus, lusus (m.): xogo [1BAC]
+
+- Lutatius, -ii (m.): Lutacio [2BAC]
+
+- lutum, -i: lodo, lama [1BAC]
+
+- lux, lucis (f.): luz [4ESO]
+
+- luxuria, -ae (f.): luxo, desenfreo [2BAC]
+
+- Lycia, -ae (f.): Licia [2BAC]
+
+- lympha, -ae (f.): auga [2BAC]
+
+- lyra, -ae (f.): lira [2BAC]
 
 ## M
 
-- Macedonia, -ae: Macedonia, rexión de Grecia
+- Macedo, -onis (m.): macedonio; Macedonia: Macedonia; Macedonicus: macedónico [2BAC]
 
-- machinamentum, machinamenti (n.): artefacto
+- Macedonia, -ae: Macedonia, rexión de Grecia [1BAC]
 
-- Macte: bravo, moi ben!
+- machinamentum, machinamenti (n.): artefacto [1BAC]
 
-- madesco, madescere, madui: humedecerse
+- Macte: bravo, moi ben! [1BAC]
 
-- madidus, madida, madidum: mollado, empapado
+- Madena, -ae (f.): Madena [2BAC]
 
-- magicus, -a, -um: máxico, propio de magos
+- madesco, madescere, madui: humedecerse [1BAC]
 
-- magis, adv.: máis
+- madidus, madida, madidum: mollado, empapado [1BAC]
 
-- magister, magistri (m.): capataz, xefe dos artesáns, mestre
+- maeror, -oris (m.): tristeza, aflición [2BAC]
 
-- magistratus, magistratus (m.): maxistrado
+- magicus, -a, -um: máxico, propio de magos [4ESO]
 
-- magnificus, magnifica, magnificum: grandioso, fastoso
+- magis, adv.: máis [1BAC]
 
-- magnopere: grandemente, moito
+- magister, magistri (m.): capataz, xefe dos artesáns, mestre [4ESO]
 
-- magnus, magna, magnum: grande
+- magistratus, magistratus (m.): maxistrado [1BAC]
 
-- maiestas, maiestatis (f.): maxestade, grandeza
+- Magnesia, -ae (f.): Magnesia [2BAC]
 
-- maior, maius: maior, máis grande
+- magnificus, magnifica, magnificum: grandioso, fastoso [4ESO]
 
-- male: mal, desfavorablemente
+- magnopere: grandemente, moito [1BAC]
+
+- Magnus, -i (m.): Magno (sobrenome) [2BAC]
+
+- magnus, magna, magnum: grande [4ESO]
+
+- Mago, -onis (m.): Magón [2BAC]
+
+- maiestas, maiestatis (f.): maxestade, grandeza [1BAC]
+
+- maior, maius: maior, máis grande [1BAC]
+
+- Maius, -a, -um: de maio [2BAC]
+
+- male: mal, desfavorablemente [1BAC]
   1. o factum male!: ¡que desgracia!
   2. male dicere: insultar, inxuriar, ofender
   3. vobis male sit: malditas sexades
 
-- malignus, -a, -um: maligno, malo
+- malignus, -a, -um: maligno, malo [1BAC]
 
-- malim: ver malo
+- malim: ver malo [1BAC]
 
-- malo, mavis, malle, malui,: preferir, quere máis
+- malo, mavis, malle, malui,: preferir, quere máis [1BAC]
 
-- malus, -i: mastro
+- malum, -i n.: mazá [4ESO]
 
-- malus, mala, malum: malo
+- malus, -i: mastro [4ESO]
 
-- mandatum, mandati (n.): instrucción, mandato, orde
+- malus, mala, malum: malo [4ESO]
 
-- mando, mandare, mandavi, mandatum: encargar, confiar
+- Mancinus, -i (m.): Mancino [2BAC]
 
-- mane: pola mañá
+- mandatum, mandati (n.): instrucción, mandato, orde [1BAC]
 
-- maneo, manere, mansi: quedarse, permanecer
+- mando, mandare, mandavi, mandatum: encargar, confiar [4ESO]
 
-- manes: os deuses manes, os espíritos dos mortos
+- mane: pola mañá [4ESO]
 
-- manifestus, manifesta, manifestum: manifesto, evidente, claro
+- maneo, manere, mansi: quedarse, permanecer [4ESO]
 
-- Manius, Manii: Manio (nome)
+- manes: os deuses manes, os espíritos dos mortos [1BAC]
 
-- mano, manare, manavi: manar, chorrear
+- manifestus, manifesta, manifestum: manifesto, evidente, claro [1BAC]
 
-- mansi: ver maneo
+- Manilius, -ii (m.): Manilio [2BAC]
 
-- mansuetus, mansueta, mansuatum: manso, amansado
+- Manius, Manii: Manio (nome) [1BAC]
 
-- manus, manus (f.): man; grupo, banda
+- Manlius, -ii (m.): Manlio [2BAC]
+
+- mano, manare, manavi: manar, chorrear [1BAC]
+
+- mansi: ver maneo [4ESO]
+
+- mansuetudo, -inis (f.): mansedume, bondade [2BAC]
+
+- mansuetus, mansueta, mansuatum: manso, amansado [1BAC]
+
+- manumitto, -ere, -misi, -missum: manumitir, liberar (un escravo) [2BAC]
+
+- manus, manus (f.): man; grupo, banda [1BAC]
   1. manus ultima: última man, toque final
 
-- manus ultima: última man, toque final
+- manus ultima: última man, toque final [1BAC]
 
-- Marcellus, -i: Marcelo (nome propio)
+- Marcellus, -i: Marcelo (nome propio) [4ESO]
 
-- Marcia, -ae: Marcia (nome propio)
+- Marcia, -ae: Marcia (nome propio) [1BAC]
 
-- Marcialis, -is: Marcial (poeta latino)
+- Marcialis, -is: Marcial (poeta latino) [1BAC]
 
-- Marcius, -ii: Marcio (nome propio)
+- Marcius, -ii: Marcio (nome propio) [1BAC]
 
-- Marcus, Marci: Marco
+- Marcomannicus, -a, -um: marcomano (dos marcomanos) [2BAC]
 
-- mare, maris (n.): mar
+- Marcomedi, -orum (m. pl.): marcomedos [2BAC]
 
-- margaritum, margariti (n.): perla, xoia, xema
+- Marcus, Marci: Marco [4ESO]
 
-- margine: ver margo
+- mare, maris (n.): mar [4ESO]
 
-- margo, -ginis: borde, marxe, linde
+- margarita, -ae f.: perla [4ESO]
 
-- maritimus, maritima, maritimum: marítimo, do mar, costeiro
+- margaritum, margariti (n.): perla, xoia, xema [1BAC]
 
-- maritus, mariti (m.): marido
+- margine: ver margo [1BAC]
 
-- marmor, -ris: mármore, pedra
+- margo, -ginis: borde, marxe, linde [1BAC]
 
-- marmoreus, -a, -um: marmóreo, de mármore
+- maritimus, maritima, maritimum: marítimo, do mar, costeiro [1BAC]
 
-- Mars, Martis: Marte (deus da guerra)
+- maritus, mariti (m.): marido [4ESO]
 
-- Martialis: Marcial (poeta)
+- Marius, -ii (m.): Mario [2BAC]
 
-- martius, -a, -um: de Marte, marcial
+- marmor, -ris: mármore, pedra [1BAC]
 
-- Masada, -ae: Masada, roca e monte de Israel
+- marmoreus, -a, -um: marmóreo, de mármore [1BAC]
 
-- massa, -ae: masa, pasta, montón
+- Mars, Martis: Marte (deus da guerra) [1BAC]
 
-- Massicus, Massica, Massicum: do Másico (monte famoso polo viño)
+- Martialis: Marcial (poeta) [1BAC]
 
-- mater, matris (f.): nai
+- martius, -a, -um: de Marte, marcial [1BAC]
 
-- matrimonium, matrimonii (n.): matrimonio
+- Masada, -ae: Masada, roca e monte de Israel [1BAC]
 
-- matrona, matronae (f.): señora, muller casada
+- Masinissa, -ae (m.): Masinisa [2BAC]
 
-- maxime: sobre todo, moi, moitísimo
+- massa, -ae: masa, pasta, montón [1BAC]
 
-- maximus: ver magnus
+- Massicus, Massica, Massicum: do Másico (monte famoso polo viño) [1BAC]
 
-- maximus, maxima, maximum: moi grande, o máis grande
+- mater, matris (f.): nai [4ESO]
 
-- me: ver ego mecum de ego
+- maternus, -a, -um: materno [2BAC]
 
-- mecum: comigo
+- matrimonium, matrimonii (n.): matrimonio [1BAC]
 
-- medicamentum, medicamenti (n.): medicamento
+- matrona, matronae (f.): señora, muller casada [4ESO]
 
-- medicina, -nae: medicina
+- maturus, -a, -um: maduro [2BAC]
 
-- medicus, medici (m.): médico
+- Mauritania, -ae (f.): Mauritania [2BAC]
 
-- meditor, -tari, -tus sum: meditar, estudiar, pensar, reflexionar
+- maxime: sobre todo, moi, moitísimo [4ESO]
 
-- medius, media, medium: medio, do medio
+- maximus: ver magnus [4ESO]
+
+- maximus, maxima, maximum: moi grande, o máis grande [4ESO]
+
+- Mazaca, -ae (f.): Mázaca [2BAC]
+
+- me: ver ego mecum de ego [4ESO]
+
+- mecum: comigo [1BAC]
+
+- medicamentum, medicamenti (n.): medicamento [4ESO]
+
+- medicina, -nae: medicina [4ESO]
+
+- medicus, medici (m.): médico [4ESO]
+
+- mediocris, -e: mediano, moderado [2BAC]
+
+- meditor, -tari, -tus sum: meditar, estudiar, pensar, reflexionar [1BAC]
+
+- medius, media, medium: medio, do medio [4ESO]
   1. medius fidius!: a boa fe que
 
-- mei: ver ego
+- Medus, -i m.: Medo [4ESO]
 
-- mei loco: no meu lugar
+- mehercules (interx.): ¡por Hércules! [2BAC]
 
-- mel, mellis (n.): mel
+- mei: ver ego [4ESO]
 
-- melior: ver bonus
+- mei loco: no meu lugar [1BAC]
 
-- melior, melius: mellor
+- mel, mellis (n.): mel [1BAC]
+
+- melior: ver bonus [4ESO]
+
+- melior, melius: mellor [4ESO]
   1. melius est: é mellor
 
-- Melissa, -ae: Melisa (nome propio)
+- Melissa, -ae: Melisa (nome propio) [4ESO]
 
-- mellitus, mellita, mellitum: doce coma mel
+- mellitus, mellita, mellitum: doce coma mel [1BAC]
 
-- memini, meminisse: recordar Memmius, -ii, Memmio (nome propio)
+- memini, meminisse: recordar Memmius, -ii, Memmio (nome propio) [1BAC]
 
-- Memor, Memoris: Memor (nome propio)
+- Memor, Memoris: Memor (nome propio) [1BAC]
 
-- memoria, memoriae (f.): recordo, lembranza
+- memoria, memoriae (f.): recordo, lembranza [1BAC]
 
-- Memus, -i: Memo (nome propio)
+- Memus, -i: Memo (nome propio) [1BAC]
 
-- mendax, mendacis (m.): mentireiro
+- mendax, mendacis (m.): mentireiro [4ESO]
 
-- mendicus, -i: mendigo
+- mendicus, -i: mendigo [1BAC]
 
-- mens, mentis (f.): mente, pensamento
+- mens, mentis (f.): mente, pensamento [1BAC]
 
-- mensa, mensae (f.): mesa mensis, mensis, m.-mes
+- mensa, mensae (f.): mesa mensis, mensis, m.-mes [4ESO]
 
-- mensor, mensoris (m.): agrimensor
+- mensis, -is (m.): mes [2BAC]
 
-- mensura, mensurae (f.): medida, medición
+- mensor, mensoris (m.): agrimensor [1BAC]
 
-- mentior, mentiri, mentitus sum: mentir
+- mensura, mensurae (f.): medida, medición [1BAC]
 
-- mercator, mercatoris (m.): mercador, comerciante
+- mentio, -onis (f.): mención [2BAC]
 
-- mereo, merere, merui: merecer
+- mentior, mentiri, mentitus sum: mentir [1BAC]
 
-- meretrix, -tricis: meretriz, prostituta
+- mentum, -i (n.): queixo [2BAC]
 
-- meritus, merita, meritum: merecido
+- mercator, mercatoris (m.): mercador, comerciante [4ESO]
 
-- mersus, -a, -um: somerxido, afondado
+- mereo, merere, merui: merecer [1BAC]
 
-- merui: ver mereo
+- meretrix, -tricis: meretriz, prostituta [4ESO]
 
-- merx, mercis,: mercadoría
+- mergo, -is, mergere, mersi, mersum (3): mergullar, afundir [4ESO]
 
-- Messalinus, -i: Mesalino (nome propio)
+- merito (adv.): con razón, merecidamente [2BAC]
 
-- meta, metae (f.): punto do xiro
+- meritum, -i (n.): mérito, servizo [2BAC]
 
-- metallum, metalli: mina de metal
+- meritus, merita, meritum: merecido [1BAC]
 
-- Metella, -ae: Metela (nome propio)
+- mersus, -a, -um: somerxido, afondado [1BAC]
 
-- Metellus, Metelli: Metelo (nome propio)
+- merui: ver mereo [1BAC]
 
-- metuo, metuere, metui: temer, ter medo
+- merx, mercis,: mercadoría [4ESO]
 
-- metus, metus (m.): medo, temor
+- Mesopotamia, -ae (f.): Mesopotamia [2BAC]
 
-- meus, mea, meum: meu
+- Messalinus, -i: Mesalino (nome propio) [1BAC]
 
-- mi: = mihi
+- Messenii, -orum (m. pl.): mesenios [2BAC]
 
-- mi X: meu querido X
+- meta, metae (f.): punto do xiro [1BAC]
 
-- mihi: ver ego
+- metallum, metalli: mina de metal [1BAC]
 
-- miles, militis (m.): soldado
+- Metella, -ae: Metela (nome propio) [1BAC]
 
-- milia: miles, milleiros
+- Metellus, Metelli: Metelo (nome propio) [1BAC]
 
-- milito, 1ª: facer o servicio militar
+- metuo, metuere, metui: temer, ter medo [1BAC]
 
-- mille: mil
+- metus, metus (m.): medo, temor [1BAC]
 
-- millia: millares
+- meus, mea, meum: meu [4ESO]
 
-- Milo, Milon-is: Milón ( nome propio)
+- mi: = mihi [1BAC]
 
-- mina, -ae: ameaza
+- mi X: meu querido X [1BAC]
 
-- Minerva, Minervae: deusa romana da sabedoría
+- Micipsa, -ae (m.): Micipsa [2BAC]
 
-- minime: de ningún xeito, en absoluto
+- migro, -are, -avi, -atum: emigrar, marchar [2BAC]
 
-- minimus, minima, minimum: moi pequeno
+- mihi: ver ego [4ESO]
 
-- minimus (superl.): moi pequeno
+- miles, militis (m.): soldado [4ESO]
 
-- minister, ministri (m.): servidor, criado
+- milia: miles, milleiros [1BAC]
 
-- minor, minari, minatus sum + dat.: ameazar
+- miliarium, -ii (n.): marco miliario, milla [2BAC]
 
-- minor, minus: ver parvus
+- militaris, -e: militar [2BAC]
 
-- minor, minus (comp.): máis pequeno
+- milito, 1ª: facer o servicio militar [1BAC]
 
-- minus: menos
+- mille: mil [1BAC]
 
-- minus adv. menos: ver paulum
+- millia: millares [1BAC]
 
-- mirabilis, mirabile: sorprendente, asombroso, marabilloso
+- Milo, Milon-is: Milón ( nome propio) [4ESO]
 
-- miraculum, -i: milagre
+- mima, -ae f.: actriz de mimo [4ESO]
 
-- miror, mirari, miratus sum: admirar, asombrarse, sorprenderse
+- mimus, -i m.: mimo (obra de teatro con música e danza); actor de mimo [4ESO]
 
-- Miroupnus, -ni: Miropno (nome propio)
+- mina, -ae: ameaza [1BAC]
 
-- mirus, mira, mirum: sorprendente
+- Minerva, Minervae: deusa romana da sabedoría [1BAC]
 
-- misellus, misella, misellum: malpocado, pobriño
+- minime: de ningún xeito, en absoluto [4ESO]
 
-- Misenus, -a, um: Miseno (cabo)
+- minimus, minima, minimum: moi pequeno [1BAC]
 
-- miser, misera, miserum: desgraciado, infeliz
+- minimus (superl.): moi pequeno [1BAC]
 
-- misericors, xen. misericordis: compasivo miserrimus, superl. de miser
+- minister, ministri (m.): servidor, criado [1BAC]
 
-- misi: ver mitto
+- Minius, -ii m.: Miño [4ESO]
 
-- misio, -ionis: envío, lanzamento; perdón ao gladiador no circo
+- minor, minari, minatus sum + dat.: ameazar [1BAC]
 
-- missus: ver mitto
+- minor, minus: ver parvus [4ESO]
 
-- mitto, mittere, misi, missum: enviar
+- minor, minus (comp.): máis pequeno [1BAC]
 
-- mixtus, -a, -um: mesturado, mesto
+- Minucius, -ii (m.): Minucio [2BAC]
 
-- moderatio, -tionis: moderación, mesura
+- minuo, -ere, -ui, -utum: diminuír, reducir [2BAC]
 
-- moderatus, -a, -um: moderado, mesurado, prudente
+- minus: menos [1BAC]
 
-- Modestus, -i: Modesto (nome propio)
+- minus adv. menos: ver paulum [1BAC]
 
-- modicus, modica, modicum: moderado, mediano, pequeno
+- mirabilis, mirabile: sorprendente, asombroso, marabilloso [4ESO]
 
-- modo: adv. recentemente, soamente
+- miraculum, -i: milagre [4ESO]
+
+- miror, mirari, miratus sum: admirar, asombrarse, sorprenderse [1BAC]
+
+- Miroupnus, -ni: Miropno (nome propio) [1BAC]
+
+- mirus, mira, mirum: sorprendente [1BAC]
+
+- misellus, misella, misellum: malpocado, pobriño [1BAC]
+
+- Misenus, -a, um: Miseno (cabo) [1BAC]
+
+- miser, misera, miserum: desgraciado, infeliz [4ESO]
+
+- misericordia, -ae (f.): compaixón, misericordia [2BAC]
+
+- misericors, xen. misericordis: compasivo miserrimus, superl. de miser [1BAC]
+
+- misi: ver mitto [4ESO]
+
+- misio, -ionis: envío, lanzamento; perdón ao gladiador no circo [1BAC]
+
+- missus: ver mitto [4ESO]
+
+- Mithridates, -is (m.): Mitrídates [2BAC]
+
+- mitto, mittere, misi, missum: enviar [4ESO]
+
+- mixtus, -a, -um: mesturado, mesto [1BAC]
+
+- moderatio, -tionis: moderación, mesura [1BAC]
+
+- moderatus, -a, -um: moderado, mesurado, prudente [1BAC]
+
+- Modestus, -i: Modesto (nome propio) [1BAC]
+
+- modicus, modica, modicum: moderado, mediano, pequeno [1BAC]
+
+- modius, -ii (m.): modio (medida de capacidade) [2BAC]
+
+- modo: adv. recentemente, soamente [1BAC]
   1. non modo... sed etiam: non só... senón tamén
   2. modo... modo: xa... xa, ora...
 
-- modus, modi (m.): modo, maneira, especie
+- modus, modi (m.): modo, maneira, especie [1BAC]
 
-- moechus, moechi (m.): amante, adúltero
+- moechus, moechi (m.): amante, adúltero [1BAC]
 
-- moles, molis (f.): mole, masa; terraplén, dique
+- Mogontiacum, -i (n.): Moguncia [2BAC]
 
-- molestus, molesta, molestum: molesto, inoportuno, desagradable
+- moles, molis (f.): mole, masa; terraplén, dique [1BAC]
 
-- mollio, -lire, -ivi, -litum: abrandar, suavizar
+- molestus, molesta, molestum: molesto, inoportuno, desagradable [1BAC]
 
-- mollis, molle: mol, brando, suave
+- mollio, -lire, -ivi, -litum: abrandar, suavizar [1BAC]
 
-- momentum, -ti: tempo, momento, instante
+- mollis, molle: mol, brando, suave [1BAC]
 
-- moneo, monere, monui, monitum: advertir, aconsellar
+- momentum, -ti: tempo, momento, instante [1BAC]
 
-- monitus, monitus (m.): advertencia, aviso, consello
+- moneo, monere, monui, monitum: advertir, aconsellar [1BAC]
 
-- mons, montis (m.): monte
+- monitus, monitus (m.): advertencia, aviso, consello [1BAC]
 
-- monstrum, -tri: prodixio, presaxio, monstro
+- mons, montis (m.): monte [4ESO]
 
-- monui: ver moneo
+- monstrum, -tri: prodixio, presaxio, monstro [4ESO]
 
-- monumentum, -ti: recordo, monumento de recordo
+- monui: ver moneo [1BAC]
 
-- mora, morae (f.): tardanza
+- monumentum, -ti: recordo, monumento de recordo [4ESO]
 
-- morbus, morbi (m.): enfermidade
+- mora, morae (f.): tardanza [1BAC]
 
-- mordeo, mordere, momordi, morsus: morder moribundus,-a, -um -moribundo
+- morbus, morbi (m.): enfermidade [1BAC]
 
-- morior, mori, mortuus sum: morrer
+- mordeo, mordere, momordi, morsus: morder moribundus,-a, -um -moribundo [1BAC]
 
-- moror, morari, moratus sum: deterse, demorarse
+- morior, mori, mortuus sum: morrer [1BAC]
 
-- mors, mortis (f.): morte
+- moror, morari, moratus sum: deterse, demorarse [1BAC]
+
+- mors, mortis (f.): morte [4ESO]
   1. mortem obire: morrer
 
-- morsus, morsus (m.): mordedura, picadura
+- morsus, morsus (m.): mordedura, picadura [1BAC]
 
-- mortalis, mortale: mortal, humano
+- mortalis, mortale: mortal, humano [1BAC]
 
-- mortuus, mortua, mortuum: morto
+- mortuus, mortua, mortuum: morto [4ESO]
 
-- mos, moris (m.): costume
+- mos, moris (m.): costume [1BAC]
 
-- motus, mota, motum: axitado, movido
+- motus, mota, motum: axitado, movido [1BAC]
 
-- motus, motus (m.): movemento
+- motus, motus (m.): movemento [1BAC]
 
-- moveo, movere, movi, motum: mover, trasladar
+- moveo, movere, movi, motum: mover, trasladar [1BAC]
 
-- mox adv.: de contado, a continuación
+- mox adv.: de contado, a continuación [4ESO]
 
-- Mucius, -ii: Mucio (nome propio) ora; unhas veces... outras
+- Mucius, -ii: Mucio (nome propio) ora; unhas veces... outras [1BAC]
 
-- mulceo, -es, -ere, mulsi, mulsum: abrandar, acariciar, calmar
+- mulceo, -es, -ere, mulsi, mulsum: abrandar, acariciar, calmar [1BAC]
 
-- mulier, mulieris (f.): muller
+- muliebris, -e: feminino, de muller [2BAC]
 
-- muliercula, -ae: mulleriña
+- mulier, mulieris (f.): muller [1BAC]
 
-- multi: moitos /// plurimi, plurimae,
+- muliercula, -ae: mulleriña [1BAC]
 
-- multitudo, multitudinis (f.): multitude
+- multi: moitos /// plurimi, plurimae, [1BAC]
 
-- multo: moito, moi
+- multitudo, multitudinis (f.): multitude [4ESO]
 
-- multum: moito
+- multo: moito, moi [1BAC]
+
+- multum: moito [4ESO]
   1. multum manans: empapado
 
-- multum manans: empapado, chorreando
+- multum manans: empapado, chorreando [1BAC]
 
-- multus): moitísimo
+- multus): moitísimo [1BAC]
 
-- multus, multa, multum: moito, moi
+- multus, multa, multum: moito, moi [4ESO]
 
-- munio, munire, munivi, munitum: protexer, inmunizar, fortificar
+- mulus, -i (m.): mulo [2BAC]
 
-- munitio, -ionis: fortificación, parapeto
+- Mummius, -ii (m.): Mummio [2BAC]
 
-- munus, muneris (n.): regalo, don,
+- munio, munire, munivi, munitum: protexer, inmunizar, fortificar [1BAC]
 
-- mus, muris: rato
+- munitio, -ionis: fortificación, parapeto [1BAC]
 
-- musca, -ae: mosca
+- munus, muneris (n.): regalo, don, [1BAC]
 
-- musicus, -i: músico
+- murrinus, -a, -um: de mirra (vaso de fluorita) [2BAC]
 
-- mussito, 1º: musitar, murmurar; calar
+- murus, -i m.: muro, parede [4ESO]
 
-- muto, mutare, mutari, mutatum: cambiar, mudar
+- mus, muris: rato [4ESO]
 
-- mutus, muta, mutum: mudo, silencioso
+- Mus, Muris (m.): Mus (sobrenome de Decio) [2BAC]
 
-- Myroupnous, -i: Miropno (nome propio)
+- musca, -ae: mosca [1BAC]
 
-- mysterium, -ii: misterio
+- Museum, -i n.: museo [4ESO]
+
+- musicus, -i: músico [1BAC]
+
+- mussito, 1º: musitar, murmurar; calar [1BAC]
+
+- muto, mutare, mutari, mutatum: cambiar, mudar [1BAC]
+
+- mutus, muta, mutum: mudo, silencioso [1BAC]
+
+- Myroupnous, -i: Miropno (nome propio) [1BAC]
+
+- myrtus, -i (f.): mirto [2BAC]
+
+- mysterium, -ii: misterio [1BAC]
 
 ## N
 
-- nactus, -a, -um: ver nascor, dep.
+- Nabis, -idis (m.): Nabis [2BAC]
 
-- nam: pois, en efecto
+- nactus, -a, -um: ver nascor, dep. [1BAC]
 
-- nando: ver no (nadar)
+- nam: pois, en efecto [4ESO]
 
-- narro, narrare, narravi, narratum: contar, narrar
+- nando: ver no (nadar) [1BAC]
 
-- nascor, nasci, natus sum: nacer, conseguir, lograr
+- narro, narrare, narravi, narratum: contar, narrar [4ESO]
 
-- nasus, nasus: nariz
+- nascor, nasci, natus sum: nacer, conseguir, lograr [1BAC]
 
-- nat: ver no
+- Nasica, -ae (m.): Násica [2BAC]
 
-- nata, natae: filla
+- nasus, nasus: nariz [1BAC]
 
-- natalis, natale: natal, do nacemento
+- nat: ver no [1BAC]
+
+- nata, natae: filla [1BAC]
+
+- natalis, natale: natal, do nacemento [1BAC]
   1. dies natalis, diei natales (m.): aniversario
   2. locus natalis m.: lugar/ país de nacemento
 
-- nato, natare, natavi: nadar
+- natio, -onis (f.): nación, pobo [2BAC]
 
-- natura, naturae (f.): natureza
+- nato, natare, natavi: nadar [4ESO]
 
-- natus: ver nascor
+- natura, naturae (f.): natureza [4ESO]
 
-- natus, nati (m.): fillo
+- natus: ver nascor [1BAC]
 
-- naufragium, naufragii (n.): naufraxio
+- natus, nati (m.): fillo [1BAC]
 
-- naufragus, naufragi: náufrago
+- naufragium, naufragii (n.): naufraxio [4ESO]
 
-- nauta, nautae (m.): mariñeiro
+- naufragus, naufragi: náufrago [1BAC]
 
-- nauticus, nautica, nauticum: náutico, mariño, dos mariñeiros
+- nauta, nautae (m.): mariñeiro [4ESO]
 
-- navalis, navale: naval
+- nauticus, nautica, nauticum: náutico, mariño, dos mariñeiros [1BAC]
 
-- navigatio, navigationis (f.): viaxe por mar, travesía
+- navalis, navale: naval [1BAC]
 
-- navigo, navigare, navigavi: navegar
+- navigatio, navigationis (f.): viaxe por mar, travesía [1BAC]
 
-- navis, navis (f.): nave, barco
+- navigo, navigare, navigavi: navegar [4ESO]
 
-- ne: que non, para que non
+- navis, navis (f.): nave, barco [4ESO]
+
+- ne: que non, para que non [1BAC]
   1. ne quid: que nada, para que nada
   2. ne illud dei sinant!: non o permitan os deuses!
   3. ne quis: que ninguén, para que ninguén
 
-- ne (enclítica -ne): acaso...?
+- ne (enclítica -ne): acaso...? [1BAC]
 
-- Neapolis: Nápoles
+- Neapolis: Nápoles [4ESO]
 
-- nebula, nebulae (f.): néboa
+- nebula, nebulae (f.): néboa [1BAC]
 
-- nec: e non, nin
+- nec: e non, nin [4ESO]
   1. nec iam: nunca máis
   2. nec... nec: nin... nin
 
-- necessarius, necessaria, neccesarium: necesario
+- necessarius, necessaria, neccesarium: necesario [1BAC]
 
-- necesse: necesario
+- necesse: necesario [4ESO]
 
-- necessitas, necessitatis (f.): necesidade
+- necessitas, necessitatis (f.): necesidade [1BAC]
 
-- necne: ¿acaso non...?
+- necne: ¿acaso non...? [1BAC]
 
-- neco, necare, necavi, necatum: matar
+- neco, necare, necavi, necatum: matar [1BAC]
 
-- nefastus, -a, -um: nefasto
+- nefastus, -a, -um: nefasto [4ESO]
 
-- neglectus, -a, -um: desprezado
+- neglectus, -a, -um: desprezado [1BAC]
 
-- neglegens, xen. neglegentis: descoidado
+- neglegens, xen. neglegentis: descoidado [1BAC]
 
-- neglegentia, neglegentiae (f.): neglixencia, descoido
+- neglegentia, neglegentiae (f.): neglixencia, descoido [1BAC]
 
-- neglexi: ver negligo
+- neglego, -ere, -lexi, -lectum: descoidar, desprezar [2BAC]
 
-- negligo, neglegere, neglexi, neglectum: desatender, non cumprir
+- neglexi: ver negligo [1BAC]
 
-- nego, negare, negavi, negatum: negar, dicir que non
+- negligo, neglegere, neglexi, neglectum: desatender, non cumprir [1BAC]
 
-- negotium, negotii (n.): negocio, traballo
+- nego, negare, negavi, negatum: negar, dicir que non [1BAC]
+
+- negotium, negotii (n.): negocio, traballo [4ESO]
   1. negotium agere: negociar, traballar
 
-- nemo, neminis: ninguén
+- nemo, neminis: ninguén [4ESO]
 
-- Neptunus, -i: Neptuno, deus do mar
+- nepos, -otis (m.): neto; sobriño [2BAC]
 
-- neque: e non, nin
+- Neptunus, -i: Neptuno, deus do mar [4ESO]
+
+- neque: e non, nin [1BAC]
   1. neque... neque: nin... nin
 
-- nequiquam: en van
+- nequiquam: en van [1BAC]
 
-- Nereis, Nereidis (f.): nereida, ninfa mariña
+- Nereis, Nereidis (f.): nereida, ninfa mariña [1BAC]
 
-- Nero, Neronis: Nerón (nome propio)
+- Nero, Neronis: Nerón (nome propio) [1BAC]
 
-- nescio, nescire, nescii: non saber
+- Nerva, -ae (m.): Nerva [2BAC]
 
-- neu: non, para que non
+- nescio, nescire, nescii: non saber [1BAC]
 
-- neve: nin
+- nescius, -a, -um (+ xen.): ignorante de, que non sabe [2BAC]
 
-- nex, necis (f.): matanza, morte violenta
+- neu: non, para que non [1BAC]
 
-- ni: = nisi
+- neve: nin [1BAC]
 
-- Nicomedenses, -sium, m. pl.: habitantes de Nicomedia
+- neuter, neutra, neutrum: ningún dos dous [4ESO]
 
-- Nicomedia, -diae: Nicomedia
+- nex, necis (f.): matanza, morte violenta [1BAC]
 
-- nidus, nidi (m.): niño
+- ni: = nisi [1BAC]
 
-- niger, nigra, nigrum: negro
+- Nicomedenses, -sium, m. pl.: habitantes de Nicomedia [1BAC]
 
-- Nigrina, -ae: Nigrina (nome propio)
+- Nicomedia, -diae: Nicomedia [1BAC]
 
-- nihil: nada
+- nidus, nidi (m.): niño [4ESO]
+
+- Niger, -gri (m.): Níger [2BAC]
+
+- niger, nigra, nigrum: negro [4ESO]
+
+- Nigrina, -ae: Nigrina (nome propio) [1BAC]
+
+- nihil: nada [4ESO]
   1. nihil opus est: non é preciso
 
-- nihilominus: con todo, non obstante
+- nihilominus: con todo, non obstante [1BAC]
 
-- Nilus, -i: Nilo, río de Africa
+- Nilus, -i: Nilo, río de Africa [4ESO]
 
-- nimbus, nimbi (m.): nube de choiva
+- nimbus, nimbi (m.): nube de choiva [1BAC]
 
-- nimis: demasiado
+- nimis: demasiado [4ESO]
 
-- nimium: demasiado
+- nimium: demasiado [1BAC]
 
-- ninguén, que ningún, ne... quidem: nin sequera
+- ninguén, que ningún, ne... quidem: nin sequera [1BAC]
 
-- nisi: a non ser que, se non
+- nisi: a non ser que, se non [1BAC]
 
-- nitidus, -a, -um: nidio, claro
+- nitidus, -a, -um: nidio, claro [1BAC]
 
-- nitor, niti, nixus sum: esforzarse, traballar
+- nitor, niti, nixus sum: esforzarse, traballar [1BAC]
 
-- nive: ver nix
+- nive: ver nix [1BAC]
 
-- niveus, nivea, niveum: níveo, de neve
+- niveus, nivea, niveum: níveo, de neve [1BAC]
 
-- nix, nivis (f.): neve
+- nix, nivis (f.): neve [1BAC]
 
-- no, nare, navi: nadar
+- no, nare, navi: nadar [1BAC]
 
-- nobilis, nobile: nobre, famoso
+- Nobilior, -oris (m.): Nobílior [2BAC]
 
-- nobis: ver nos
+- nobilis, nobile: nobre, famoso [1BAC]
 
-- nobiscum: ver nos
+- nobilitas, -atis (f.): nobreza [2BAC]
 
-- noceo, nocere, nocui + dat.: danar
+- nobis: ver nos [4ESO]
 
-- nocte: ver nox
+- nobiscum: ver nos [4ESO]
 
-- noctu: pola noite, de noite
+- nocens, -entis: culpable [4ESO]
 
-- nocui: ver noceo
+- noceo, nocere, nocui + dat.: danar [4ESO]
 
-- noli, nolite + infinitivo: = non + 2ª pers. s./pl. pres. de subx.
+- nocivus, -a, -um: nocivo, prexudicial [2BAC]
 
-- nollem: non quixera
+- nocte: ver nox [4ESO]
 
-- nolo, nolle, nolui: non querer
+- noctu: pola noite, de noite [1BAC]
 
-- nolui: ver nolo
+- nocturnus, -a, -um: nocturno [2BAC]
 
-- nomen, nominis. n.: nome
+- nocui: ver noceo [4ESO]
 
-- nomino, 1ª: nomear
+- Nola, -ae (f.): Nola [2BAC]
 
-- non: non
+- noli, nolite + infinitivo: = non + 2ª pers. s./pl. pres. de subx. [4ESO]
+
+- nollem: non quixera [1BAC]
+
+- nolo, nolle, nolui: non querer [4ESO]
+
+- nolui: ver nolo [4ESO]
+
+- nomen, nominis. n.: nome [4ESO]
+
+- Nomentanus, -a, -um: Nomentana (vía) [2BAC]
+
+- nomino, 1ª: nomear [1BAC]
+
+- non: non [4ESO]
   1.  non si: nin sequera se, nin aínda así
 
-- nonaginta: noventa
+- Nonae, -arum (f. pl.): nonas (día 5 ou 7 do mes) [2BAC]
 
-- nondum: aínda non, por agora non
+- nonagesimus, -a, -um: nonaxésimo [2BAC]
 
-- nongenti, nongentae, nongenta: novecentos
+- nonaginta: noventa [4ESO]
 
-- nonne?: ¿non é verdade que...?. ¿Acaso non...?
+- nondum: aínda non, por agora non [1BAC]
 
-- nonnulli, nonnullae, nonnulla: algúns
+- nongenti, nongentae, nongenta: novecentos [1BAC]
 
-- nonnumquam: algunha vez, a veces..
+- nonne?: ¿non é verdade que...?. ¿Acaso non...? [4ESO]
 
-- nonus, nona, nonum: noveno, nono alguén
+- nonnulli, nonnullae, nonnulla: algúns [4ESO]
 
-- norat: = noverat
+- nonnumquam: algunha vez, a veces.. [1BAC]
 
-- nos: nós
+- nonus, nona, nonum: noveno, nono alguén [4ESO]
 
-- noscito, noscitare, noscitavi: tentar recoñecer, recoñecer
+- norat: = noverat [1BAC]
 
-- nosse: = novisse
+- nos: nós [4ESO]
 
-- noster, nostra, nostrum: noso
+- noscito, noscitare, noscitavi: tentar recoñecer, recoñecer [1BAC]
 
-- notitia, notitiae (f.): coñecemento
+- nosco, -is, noscere, novi, notum (3): coñecer; noverat: coñecía [4ESO]
 
-- noto 1ª: notar, denotar
+- nosse: = novisse [1BAC]
 
-- notus, nota, notum: coñecido, famoso
+- noster, nostra, nostrum: noso [4ESO]
 
-- Notus, Noti (m.): noto (vento do sur)
+- notabilis, -e: notábel [2BAC]
 
-- novacula, -ae: navalla
+- notitia, notitiae (f.): coñecemento [1BAC]
 
-- novem: nove
+- noto 1ª: notar, denotar [1BAC]
 
-- novi:  (ver nosco) sei, coñezo
+- notus, nota, notum: coñecido, famoso [4ESO]
 
-- novo, novare, novavi, novatum: cambiar, facer unha revolución
+- Notus, Noti (m.): noto (vento do sur) [1BAC]
 
-- novus, nova, novum: novo
+- novacula, -ae: navalla [1BAC]
 
-- nox, noctis (f.): noite, escuridade
+- novem: nove [4ESO]
 
-- nubes, nubis (f.): nube
+- novi:  (ver nosco) sei, coñezo [1BAC]
 
-- nubo, nubere, nupsi (+ dat): casar con
+- novo, novare, novavi, novatum: cambiar, facer unha revolución [1BAC]
 
-- Nuceria, -iae: Nuceria
+- novus, nova, novum: novo [4ESO]
 
-- Nucerinus, -a, -um: nucerino, de Nuceria
+- nox, noctis (f.): noite, escuridade [4ESO]
 
-- nudus, nuda, nudum: espido
+- nubes, nubis (f.): nube [4ESO]
 
-- nuga, -ae: bobada, parvada
+- nubo, nubere, nupsi (+ dat): casar con [1BAC]
 
-- nullus, nulla, nullum: ningún, ninguén
+- Nuceria, -iae: Nuceria [4ESO]
 
-- num: se
+- Nucerinus, -a, -um: nucerino, de Nuceria [4ESO]
 
-- num ...?: ¿acaso?
+- nudus, nuda, nudum: espido [1BAC]
 
-- numeri, numerorum, m. pl.: unidades militares
+- nuga, -ae: bobada, parvada [1BAC]
 
-- numero, numerare, numeravi, numeratum: contar
+- nullus, nulla, nullum: ningún, ninguén [4ESO]
 
-- numerus, numeri (m.): número
+- num: se [4ESO]
 
-- nummus, -i: moeda.
+- num ...?: ¿acaso? [1BAC]
 
-- numquam: nunca, xamais
+- Numa, -ae (m.): Numa (Pompilio) [2BAC]
 
-- nunc: agora
+- Numantia, -ae (f.): Numancia; Numantini: numantinos [2BAC]
+
+- numen, -inis (n.): divindade [2BAC]
+
+- numeri, numerorum, m. pl.: unidades militares [1BAC]
+
+- numero, numerare, numeravi, numeratum: contar [4ESO]
+
+- numerus, numeri (m.): número [1BAC]
+
+- Numidae, -arum (m. pl.): númidas; [2BAC]
+
+- Numidia: Numidia [2BAC]
+
+- nummus, -i: moeda. [4ESO]
+
+- numquam: nunca, xamais [4ESO]
+
+- nunc: agora [4ESO]
   1. nunc iam: agora mesmo, precisamente agora
 
-- nuntio, nuntiare, nuntiavi, nuntiatum: anunciar, avisar
+- nuntio, nuntiare, nuntiavi, nuntiatum: anunciar, avisar [4ESO]
 
-- nuntius, nuntii (m.): mensaxeiro, recadeiro
+- nuntius, nuntii (m.): mensaxeiro, recadeiro [4ESO]
 
-- nuper: hai pouco, recentemente
+- nuper: hai pouco, recentemente [1BAC]
 
-- nupsi: ver nubo
+- nupsi: ver nubo [1BAC]
 
-- nuptiae, nuptiarum, f. pl.: nupcias, voda, casamento
+- nuptiae, nuptiarum, f. pl.: nupcias, voda, casamento [4ESO]
 
-- nuptialis, -e: nupcial
+- nuptialis, -e: nupcial [1BAC]
 
-- nupturus: ver nubo
+- nupturus: ver nubo [1BAC]
 
-- nusquam: en ningunha parte
+- nusquam: en ningunha parte [1BAC]
 
 ## O
 
-- ob prep.+ Ac.: por, a causa de, ante
+- o!: oh! [4ESO]
 
-- obdormio, obdormis, obdormire, obdormui: durmir profundamente
+- ob prep.+ Ac.: por, a causa de, ante [1BAC]
 
-- obduro, obdurare, obduravi: manterse firme
+- obdormio, obdormis, obdormire, obdormui: durmir profundamente [1BAC]
 
-- obeo, obire, obii: ir ao encontro de
+- obduro, obdurare, obduravi: manterse firme [1BAC]
+
+- obeo, obire, obii: ir ao encontro de [1BAC]
   1. mortem obire: morrer
 
-- obesus, obesa, obesum: obeso, gordo
+- obesus, obesa, obesum: obeso, gordo [1BAC]
 
-- obicio, -ere, obieci, -ectum: expor a, pór diante de, presentar
+- obicio, -ere, obieci, -ectum: expor a, pór diante de, presentar [1BAC]
 
-- obieci: ver obicio
+- obieci: ver obicio [1BAC]
 
-- obiectus: ver obicio
+- obiectus: ver obicio [1BAC]
 
-- oblido, oblidere, oblisi, oblisum: afogar, sufocar, esmagar
+- obitus, -us (m.): morte [2BAC]
 
-- oblisi: ver oblido
+- oblecto, -are, -avi, -atum: deleitar, recrear [2BAC]
 
-- oblitus, oblita, oblitum: ver obliviscor
+- oblido, oblidere, oblisi, oblisum: afogar, sufocar, esmagar [1BAC]
 
-- obliviscor, oblivisci, oblitus sum: esquecer
+- oblisi: ver oblido [1BAC]
 
-- obruo, -is, -ere, obrui: cubrir, enterrar, somerxer
+- oblitus, oblita, oblitum: ver obliviscor [4ESO]
 
-- obscenus, obscena, obscenum: obsceno, de mal gusto, indecente
+- obliviscor, oblivisci, oblitus sum: esquecer [4ESO]
 
-- obscurus, obscura, obscurum: escuro, tenebroso
+- obnoxius, -a, -um (+ dat.): exposto a [2BAC]
 
-- observo, observare, observavi, observatum: observar, considerar
+- obruo, -is, -ere, obrui: cubrir, enterrar, somerxer [4ESO]
 
-- obstinate: obstinadamente
+- obscenitas, -atis (f.): obscenidade [2BAC]
 
-- obstinatus, obstinata, obstinatum: obstinado
+- obscenus, obscena, obscenum: obsceno, de mal gusto, indecente [1BAC]
 
-- obstipesco, obstipescere, obstipui: quedarse atónito
+- obscurus, obscura, obscurum: escuro, tenebroso [1BAC]
 
-- obsto, obstare, obstiti + dat.: obstaculizar, obstruír
+- obsequor, -i, -secutus sum (+ dat.): obedecer, compracer [2BAC]
 
-- obstrictus, -ta, -tum: ver obstringo
+- observo, observare, observavi, observatum: observar, considerar [1BAC]
 
-- obstringo, -tringere, -trinxi, obstrictum: comprometer, obrigar
+- obses, -idis (m./f.): refén [2BAC]
 
-- obstruo, obstruere, obstruxi, obstructum: cerrar o paso por
+- obsideo, -ere, -sedi, -sessum: asediar [2BAC]
 
-- obstupefacio, -facere, -pefeci, -factum: encher de estupor
+- obstetrix, -icis f.: parteira [4ESO]
 
-- obtero, obterere, obtrivi, obtritum: pisar, esmagar, pisar
+- obstinate: obstinadamente [1BAC]
 
-- obtineo, obtines, obtinere, obtinui, obtentum: obter
+- obstinatus, obstinata, obstinatum: obstinado [4ESO]
 
-- obtuli: ver offero
+- obstipesco, obstipescere, obstipui: quedarse atónito [1BAC]
 
-- obviam eo, obviam ire, obviam i + dat.: ir ao encontro de
+- obsto, obstare, obstiti + dat.: obstaculizar, obstruír [1BAC]
 
-- obviam ire + dat.: ir ao encontro de
+- obstrictus, -ta, -tum: ver obstringo [1BAC]
 
-- occasio, occasionis (f.): oportunidade, ocasión
+- obstringo, -tringere, -trinxi, obstrictum: comprometer, obrigar [1BAC]
 
-- occidens, -entis: Occidente, Oeste
+- obstruo, obstruere, obstruxi, obstructum: cerrar o paso por [1BAC]
 
-- occido, -ere, occidi, occisus: matar,morrer, pórse (o sol)
+- obstupefacio, -facere, -pefeci, -factum: encher de estupor [1BAC]
 
-- occisus, occisa, occisum: ver occido
+- obtero, obterere, obtrivi, obtritum: pisar, esmagar, pisar [1BAC]
 
-- occupatus, occupata, occupatum: ocupado
+- obtineo, obtines, obtinere, obtinui, obtentum: obter [1BAC]
 
-- occupo occupare, occupavi, occupatum: ocupar, apoderarse de
+- obtuli: ver offero [1BAC]
 
-- occurro, occurrere, occurri: encontrarse con
+- obviam eo, obviam ire, obviam i + dat.: ir ao encontro de [1BAC]
 
-- oceanus, -i: océano
+- obviam ire + dat.: ir ao encontro de [1BAC]
 
-- ocellus, ocelli (m.): olliño
+- obvius, -a, -um: que sae ao encontro; transeúnte [2BAC]
 
-- octavus, octava, octavum: octavo
+- occasio, occasionis (f.): oportunidade, ocasión [1BAC]
 
-- octingenti, octingentae, octingenta: oitocentos
+- occidens, -entis: Occidente, Oeste [1BAC]
 
-- octo: oito
+- occido, -ere, occidi, occisus: matar,morrer, pórse (o sol) [1BAC]
 
-- october, Octobris, Octobre: Outubro
+- occisus, occisa, occisum: ver occido [1BAC]
 
-- octoginta: oitenta
+- occupatus, occupata, occupatum: ocupado [1BAC]
 
-- oculus, oculi (m.): ollo
+- occupo occupare, occupavi, occupatum: ocupar, apoderarse de [1BAC]
 
-- odi: (eu) odio, teño odio
+- occurro, occurrere, occurri: encontrarse con [1BAC]
 
-- odiosus, -a, -um: odioso
+- oceanus, -i: océano [4ESO]
 
-- odium, odii (n.): odio
+- ocellus, ocelli (m.): olliño [1BAC]
+
+- Octavianus, -i (m.): Octaviano [2BAC]
+
+- octavus, octava, octavum: octavo [1BAC]
+
+- octingentesimus, -a, -um: octingentésimo [2BAC]
+
+- octingenti, octingentae, octingenta: oitocentos [1BAC]
+
+- octo: oito [4ESO]
+
+- october, Octobris, Octobre: Outubro [1BAC]
+
+- octogesimus, -a, -um: octoxésimo [2BAC]
+
+- octoginta: oitenta [4ESO]
+
+- oculus, oculi (m.): ollo [4ESO]
+
+- odi: (eu) odio, teño odio [1BAC]
+
+- odiosus, -a, -um: odioso [1BAC]
+
+- odium, odii (n.): odio [1BAC]
   1. odio esse alicui: ser odioso para alguén
 
-- odor, oris: olor
+- odor, oris: olor [1BAC]
 
-- odoratus, odorata, odoratum: aromático
+- odoratus, odorata, odoratum: aromático [1BAC]
 
-- offendo, offendere, offendi, offensum: ofender, molestar
+- offendo, offendere, offendi, offensum: ofender, molestar [1BAC]
 
-- offensus: ver offendo
+- offensus: ver offendo [1BAC]
 
-- offero, offerre, obtuli, oblatum: ofrecer
+- offero, offerre, obtuli, oblatum: ofrecer [1BAC]
 
-- officina, -ae: oficina
+- officina, -ae: oficina [1BAC]
 
-- officium, officii (n.): deber, obrigación, cometido
+- officium, officii (n.): deber, obrigación, cometido [1BAC]
   1. officium agere: cumprir co seu deber
 
-- oleum, olei: aceite
+- oleum, olei: aceite [4ESO]
 
-- olfacio, -cis, -ere, olfeci, olfactum: cheirar
+- olfacio, -cis, -ere, olfeci, olfactum: cheirar [1BAC]
 
-- olim: unha vez, noutro tempo, ás veces
+- olim: unha vez, noutro tempo, ás veces [4ESO]
 
-- olla, -ae: ola
+- oliva, -ae (f.): oliveira [2BAC]
 
-- Olympus, Olympi: Monte Olimpo, residencia dos deuses
+- olla, -ae: ola [1BAC]
 
-- omen, ominis: presaxio, augurio
+- Olympias, -adis (f.): olimpíada [2BAC]
 
-- omissus, -a, -um: ver omitto
+- Olympus, Olympi: Monte Olimpo, residencia dos deuses [1BAC]
 
-- omitto, -ttere, omisi, omissum: omitir, escapar
+- omen, ominis: presaxio, augurio [1BAC]
 
-- omnia: todas as cousas, todo
+- omissus, -a, -um: ver omitto [1BAC]
 
-- omnino: completamente
+- omitto, -ttere, omisi, omissum: omitir, escapar [1BAC]
 
-- omnis, omne: todo
+- omnia: todas as cousas, todo [1BAC]
 
-- oper-ae, oper-arum: bandidos, mafias, ladróns
+- omnino: completamente [1BAC]
 
-- opera, operae (f.): traballo, atención
+- omnis, omne: todo [4ESO]
+
+- onus, -eris (n.): carga [2BAC]
+
+- oper-ae, oper-arum: bandidos, mafias, ladróns [1BAC]
+
+- opera, operae (f.): traballo, atención [1BAC]
   1. tua opera: pola túa culpa, por causa túa
 
-- operio, operire, operui, opertum: cubrir, enterrar, ocultar
+- operio, operire, operui, opertum: cubrir, enterrar, ocultar [1BAC]
 
-- operis: ver opus
+- operis: ver opus [1BAC]
 
-- opertus: ver operio
+- opertus: ver operio [1BAC]
 
-- operui: ver operio
+- operui: ver operio [1BAC]
 
-- operum: ver opus
+- operum: ver opus [1BAC]
 
-- opes, opum, f. pl.: riquezas, recursos
+- opes, opum, f. pl.: riquezas, recursos [1BAC]
 
-- opifex, opificis (m.): artífice, inventor, creador
+- opifex, opificis (m.): artífice, inventor, creador [1BAC]
 
-- oportet, oportere, oportuit: convir, ser necesario
+- oportet, oportere, oportuit: convir, ser necesario [1BAC]
 
-- oppidum, oppidi (n.): cidade
+- oppidum, oppidi (n.): cidade [4ESO]
 
-- opportunus, -a, -um: oportuno, conveniente
+- Oppius, -ii (m.): Opio [2BAC]
 
-- oppressus: ver ver opprimo
+- opportune: no momento xusto [4ESO]
 
-- opprimo, opprimere, oppressi, oppressum: apertar, oprimir, esmagar
+- opportunus, -a, -um: oportuno, conveniente [1BAC]
 
-- oppugno, oppugnare, oppugnasi, oppugnatum: atacar
+- oppressus: ver ver opprimo [4ESO]
 
-- optime: moi ben
+- opprimo, opprimere, oppressi, oppressum: apertar, oprimir, esmagar [1BAC]
 
-- optime: ver bene
+- oppugnatio, -onis (f.): asedio, ataque [2BAC]
 
-- optimus: ver bonus
+- oppugno, oppugnare, oppugnasi, oppugnatum: atacar [1BAC]
 
-- optimus,-a,-um: moi bo, o mellor
+- ops, opis (f.): axuda; (pl.) riquezas [2BAC]
 
-- optio, -ionis: elección, axudante do centurión
+- Optatus, -i m.: Optato [4ESO]
 
-- opto, optare, optavi, optatum: desexar, anhelar
+- optime: moi ben [4ESO]
 
-- opus, operis (n.): obra, construcción
+- optime: ver bene [4ESO]
+
+- optimus: ver bonus [4ESO]
+
+- optimus,-a,-um: moi bo, o mellor [4ESO]
+
+- optio, -ionis: elección, axudante do centurión [1BAC]
+
+- opto, optare, optavi, optatum: desexar, anhelar [1BAC]
+
+- opulentus, -a, -um: rico, poderoso [2BAC]
+
+- opus, operis (n.): obra, construcción [1BAC]
   1. nihil opus est: non é necesario, preciso
   2. opus est + abl.: é necesario
 
-- ora: ver os
+- ora: ver os [1BAC]
 
-- oratio, orationis (f.): discurso
+- oratio, orationis (f.): discurso [1BAC]
 
-- orator, oratoris (m.): orador, avogado
+- orator, oratoris (m.): orador, avogado [1BAC]
 
-- orba, orbae (f.): orfa
+- orba, orbae (f.): orfa [1BAC]
 
-- orbis, orbis (m.): orbe, círculo, globo
+- orbis, orbis (m.): orbe, círculo, globo [1BAC]
   1. orbis terrarum: o mundo, a terra
 
-- orbitas, orbitatis (f.): falta de fillos
+- orbitas, orbitatis (f.): falta de fillos [1BAC]
 
-- orbus, orba, orbum: aflixido, desamparado, privado
+- orbus, orba, orbum: aflixido, desamparado, privado [1BAC]
 
-- orcus, Ora (m.): o Orco (o inferno)
+- Orcades, -um (f. pl.): Orcadas (illas) [2BAC]
 
-- ordo, ordinis (m.): fila
+- orcus, Ora (m.): o Orco (o inferno) [1BAC]
 
-- ore: ver os
+- ordinarius, -a, -um: ordinario [2BAC]
 
-- orion, Orionis (m.): Orión (constelación)
+- ordino, -are, -avi, -atum: ordenar, organizar [2BAC]
 
-- orior, oriri, ortus sum: xurdir, levantarse, producirse, nacer
+- ordo, ordinis (m.): fila [4ESO]
 
-- ornamentum, ornamenti: equipo, armamento; adorno
+- ore: ver os [1BAC]
 
-- ornatrix, ornatricis: doncela
+- Oriens, -entis (m.): Oriente [2BAC]
 
-- ornatus, ornata, ornatum: ornamento, xoia
+- origo, -inis (f.): orixe [2BAC]
 
-- orno, ornare, ornavi, ornatum: adornar, decorar
+- orion, Orionis (m.): Orión (constelación) [1BAC]
 
-- oro, orare, oravi: pedir
+- orior, oriri, ortus sum: xurdir, levantarse, producirse, nacer [1BAC]
 
-- ortus, -a,: um ver orior
+- ornamentum, ornamenti: equipo, armamento; adorno [4ESO]
 
-- os, ossis (n.): óso
+- ornatrix, ornatricis: doncela [4ESO]
 
-- os, oris (n.): boca
+- ornatus, ornata, ornatum: ornamento, xoia [4ESO]
 
-- osculum, osculi (n.): bico
+- orno, ornare, ornavi, ornatum: adornar, decorar [1BAC]
 
-- ostendo, ostendere, ostendi, ostentum: mostrar
+- oro, orare, oravi: pedir [4ESO]
 
-- ostentus, -a,: um ver ostendo
+- ortus, -a,: um ver orior [1BAC]
 
-- ostrea, ae: ostra
+- os, ossis (n.): óso [1BAC]
 
-- otiosus, otiosa, otiosum: ocioso, desocupado
+- os, oris (n.): boca [1BAC]
 
-- otium, otii (n.): ocio, tempo libre
+- osculum, osculi (n.): bico [1BAC]
+
+- Osdroeni, -orum (m. pl.): osroenos [2BAC]
+
+- ostendo, ostendere, ostendi, ostentum: mostrar [4ESO]
+
+- ostentus, -a,: um ver ostendo [1BAC]
+
+- Ostia, -ae f.: Ostia (o porto de Roma) [4ESO]
+
+- ostium, -ii n.: entrada, porta [4ESO]
+
+- ostrea, ae: ostra [1BAC]
+
+- Otacilius, -ii (m.): Otacilio [2BAC]
+
+- Otho, -onis (m.): Otón [2BAC]
+
+- otiosus, otiosa, otiosum: ocioso, desocupado [4ESO]
+
+- otium, otii (n.): ocio, tempo libre [4ESO]
   1. per otium: tranquilamente
 
-- Ovidianus, -a, num: ovidiano, de Ovidio
+- Ovidianus, -a, num: ovidiano, de Ovidio [1BAC]
 
-- Ovidius, Ovidii: Ovidio, poeta latino
+- Ovidius, Ovidii: Ovidio, poeta latino [4ESO]
 
-- ovis, ovis (f.): ovella
+- ovis, ovis (f.): ovella [1BAC]
 
-- ovum, -i: ovo
+- ovum, -i: ovo [1BAC]
 
 ## P
 
-- pacatus, -a, -um: pacífico, pacificado, sosegado
+- pacatus, -a, -um: pacífico, pacificado, sosegado [1BAC]
 
-- paciscor, pacisci, pactus sum: dar a cambio, pór en xogo
+- paciscor, pacisci, pactus sum: dar a cambio, pór en xogo [1BAC]
 
-- paco, pacare, pacavi, pacatum: pacificar
+- paco, pacare, pacavi, pacatum: pacificar [1BAC]
 
-- paene: case
+- paedagogus, -i m.: pedagogo (escravo que acompañaba os nenos) [4ESO]
 
-- paenitentia, paenitentiae (f.): arrepentimento
+- paene: case [4ESO]
 
-- palaestra, -ae: palestra, ximnasio
+- paenitentia, paenitentiae (f.): arrepentimento [1BAC]
 
-- Palatinus, -na, -num: Palatino (monte de Roma)
+- Palaeopharsalus, -i (f.): Paleofarsalo (Farsalia) [2BAC]
 
-- pallesco, pallescere, pallui: palidecer
+- Palaestina, -ae (f.): Palestina [2BAC]
 
-- pallidus, pallida, pallidum: pálido
+- palaestra, -ae: palestra, ximnasio [4ESO]
 
-- pallium, -ii: manto
+- palam (adv.): abertamente, en público [2BAC]
 
-- pallui: ver palleo /pallesco
+- Palatinus, -na, -num: Palatino (monte de Roma) [1BAC]
 
-- palma, palmae (f.): man, palma
+- Palatium, -ii (n.): Palatino; palacio imperial [2BAC]
 
-- palus, paludis: lagoa, pantano
+- palleo, -es, pallere, pallui (2): poñerse pálido [4ESO]
 
-- palus, pali: poste, estaca
+- pallesco, pallescere, pallui: palidecer [1BAC]
 
-- panem: ver panis
+- pallidus, pallida, pallidum: pálido [1BAC]
 
-- panis, -is: pan
+- pallium, -ii: manto [1BAC]
 
-- Pantaghatus, -i: Pantagato (nome propio)
+- pallui: ver palleo /pallesco [4ESO]
 
-- pantomimus, pantomimi: pantomimo, actor de mimo
+- palma, palmae (f.): man, palma [1BAC]
 
-- Papylus, -i: Papilo, nome
+- palus, paludis: lagoa, pantano [1BAC]
 
-- par, paris: igual
+- palus, pali: poste, estaca [1BAC]
 
-- paratus, parata, paratum: preparado
+- panem: ver panis [1BAC]
 
-- Parca, -ae: Parca,deusa do destino, destino 
+- panis, -is: pan [1BAC]
 
-- parco, parcere, peperci:perdoar, aforrar, respectar (+ dat.)
+- Pannonia, -ae (f.): Panonia; Pannonii: panonios; Pannonicus: panónico [2BAC]
 
-- parens, parentis (m./f.): pai (ou nai)
+- Pansa, -ae (m.): Pansa [2BAC]
 
-- parentes, parentum (m./f. pl.): pais
+- Pantaghatus, -i: Pantagato (nome propio) [1BAC]
 
-- pareo, parere, parui: obedecer (+ dat.)
+- Panticapaeum, -i (n.): Panticapeo [2BAC]
 
-- paries, parietis (m.): parede 
+- pantomimus, pantomimi: pantomimo, actor de mimo [1BAC]
 
-- pario, parere, peperi, partum: adquirir, conseguir
+- Papirius, -ii (m.): Papirio [2BAC]
 
-- Paris, Paridis: Paris
+- Papylus, -i: Papilo, nome [1BAC]
 
-- pariter: igualmente, á vez, ao mesmo tempo
+- par, paris: igual [4ESO]
 
-- paro, parare, paravi, paratum: preparar
+- paratus, parata, paratum: preparado [1BAC]
 
-- pars, partis (f.): parte
+- Parca, -ae: Parca,deusa do destino, destino  [1BAC]
+
+- parco, parcere, peperci:perdoar, aforrar, respectar (+ dat.) [1BAC]
+
+- parcus, -a, -um: aforrador, sobrio [2BAC]
+
+- parens, parentis (m./f.): pai (ou nai) [1BAC]
+
+- parentes, parentum (m./f. pl.): pais [4ESO]
+
+- pareo, parere, parui: obedecer (+ dat.) [4ESO]
+
+- paries, parietis (m.): parede  [1BAC]
+
+- pario, parere, peperi, partum: adquirir, conseguir [4ESO]
+
+- Paris, Paridis: Paris [1BAC]
+
+- pariter: igualmente, á vez, ao mesmo tempo [1BAC]
+
+- paro, parare, paravi, paratum: preparar [4ESO]
+
+- parricidium, -ii (n.): parricidio, asasinato dun familiar [2BAC]
+
+- pars, partis (f.): parte [4ESO]
   1. summa sui parte: da súa parte máis alta
 
-- parui: ver pareo
+- Parthenius, -ii (m.): Partenio [2BAC]
 
-- parum: pouco
+- Parthi, -orum (m. pl.): partos; Parthicus: Pártico [2BAC]
 
-- parvus, parva, parvum: pequeno
+- Parthomasiris, -is (m.): Partamasiris [2BAC]
 
-- passer, passeris (m.): paxaro, gorrión
+- partim: en parte [2BAC]
 
-- passus, passa, passum: solto, despeiteado
+- partus, -us (m.): parto [2BAC]
 
-- passus, passa, passum: ver patior
+- parui: ver pareo [4ESO]
 
-- pastor, pastoris (m.): pastor
+- parum: pouco [1BAC]
 
-- patefacio, patefacere, patefeci, patefactum: revelar, descubrir
+- parvus, parva, parvum: pequeno [4ESO]
 
-- pateo, patere, patui: estar aberto
+- passer, passeris (m.): paxaro, gorrión [1BAC]
 
-- pater, patris (m.): pai
+- passus, passa, passum: solto, despeiteado [1BAC]
 
-- patera, -ae: pátera, vaso fondo
+- passus, passa, passum: ver patior [1BAC]
 
-- pati: ver patior
+- passus, -us (m.): paso (medida: c. 1,5 m); milia passuum: millas [2BAC]
 
-- patientia, patientiae (f.): paciencia
+- pastor, pastoris (m.): pastor [1BAC]
 
-- patior, pati, passus sum: sufrir, soportar; consentir
+- patefacio, patefacere, patefeci, patefactum: revelar, descubrir [1BAC]
 
-- patria, patriae (f.): patria, país natal
+- pateo, patere, patui: estar aberto [1BAC]
 
-- patrius, patria, patrium: patrio, do pai, paterno
+- pater, patris (m.): pai [4ESO]
 
-- patro, patrare, patravi, patratum: executar, realizar
+- patera, -ae: pátera, vaso fondo [1BAC]
 
-- patronus, patroni (m.): patrón
+- paternus, -a, -um: paterno [2BAC]
 
-- pauci, paucae, pauca: poucos
+- pati: ver patior [1BAC]
 
-- Paula, -ae: Paula (nome propio)
+- patiens, -entis (+ xen.): que soporta, sufrido [2BAC]
 
-- paulatim: pouco a pouco
+- patientia, patientiae (f.): paciencia [1BAC]
 
-- paulisper: por pouco tempo
+- patior, pati, passus sum: sufrir, soportar; consentir [1BAC]
 
-- paulo: un pouco, pouco
+- patria, patriae (f.): patria, país natal [1BAC]
 
-- paulum: un pouco
+- patrimonium, -ii (n.): patrimonio [2BAC]
 
-- pauper, xen. pauperis: pobre
+- patrius, patria, patrium: patrio, do pai, paterno [1BAC]
 
-- pavimentum, -i: solo, chan
+- patro, patrare, patravi, patratum: executar, realizar [1BAC]
 
-- pavor, pavoris (m.): pavor, pánico, medo
+- patronus, patroni (m.): patrón [1BAC]
 
-- pax, pacis (f.): paz
+- patruus, -i (m.): tío paterno [2BAC]
 
-- pecco, peccare, peccavi: cometer una falta, ser culpable
+- pauci, paucae, pauca: poucos [4ESO]
 
-- pectus, pectoris (n.): peito, corazón
+- Paula, -ae: Paula (nome propio) [1BAC]
 
-- pecunia, pecuniae (f.): diñeiro
+- paulatim: pouco a pouco [1BAC]
 
-- pedis: ver pes
+- paulisper: por pouco tempo [4ESO]
 
-- pedites, peditum, m. pl.: soldados de a pé, infantería
+- paulo: un pouco, pouco [1BAC]
 
-- peior: peor
+- paulum: un pouco [1BAC]
 
-- peior, peius: ver malus
+- Paulus, -i (m.): Paulo [2BAC]
 
-- pelagus, pelagi (n.): mar
+- pauper, xen. pauperis: pobre [1BAC]
 
-- pendo, pendere, pependi: estar colgado, pender
+- pavimentum, -i: solo, chan [4ESO]
 
-- Penelops, Penelopis: Penélope
+- pavor, pavoris (m.): pavor, pánico, medo [1BAC]
 
-- penes + ac.: en poder de, en mans de, en
+- pax, pacis (f.): paz [1BAC]
 
-- penna, pennae (f.): pluma, ala
+- pecco, peccare, peccavi: cometer una falta, ser culpable [1BAC]
 
-- peperci: ver parco
+- pecten, -inis (m.): peite [2BAC]
 
-- per: por, ao longo de, a través de, durante (+ ac.)
+- pectus, pectoris (n.): peito, corazón [1BAC]
+
+- pecunia, pecuniae (f.): diñeiro [4ESO]
+
+- pedes, -itis (m.): soldado de infantería [2BAC]
+
+- pedis: ver pes [4ESO]
+
+- pedites, peditum, m. pl.: soldados de a pé, infantería [1BAC]
+
+- peior: peor [1BAC]
+
+- peior, peius: ver malus [4ESO]
+
+- pelagus, pelagi (n.): mar [1BAC]
+
+- pello, -ere, pepuli, pulsum: expulsar, rexeitar [2BAC]
+
+- pendeo, -es, pendere, pependi (2): colgar, estar colgado [4ESO]
+
+- pendo, pendere, pependi: estar colgado, pender [1BAC]
+
+- Penelops, Penelopis: Penélope [1BAC]
+
+- penes + ac.: en poder de, en mans de, en [1BAC]
+
+- penitus (adv.): completamente [2BAC]
+
+- penna, pennae (f.): pluma, ala [1BAC]
+
+- peperci: ver parco [1BAC]
+
+- per: por, ao longo de, a través de, durante (+ ac.) [4ESO]
   1. per gaudium: con xúbilo, con ledicia
   2. per otium: tranquilamente
   3. per artem: por medio dun artificio
 
-- percipio, -pere, percepi, perceptum: facer unha presa, atrapar
+- pera, -ae (f.): alforxa, fardel [2BAC]
 
-- perclusus, -a, -um: cerrado
+- percipio, -pere, percepi, perceptum: facer unha presa, atrapar [1BAC]
 
-- percussi: ver percutio
+- perclusus, -a, -um: cerrado [1BAC]
 
-- percussor, percussoris (m.): sicario, asasino
+- percussi: ver percutio [4ESO]
 
-- percussus: ver percutio
+- percussor, percussoris (m.): sicario, asasino [1BAC]
 
-- percutio, -is, ere, percussi, percussum: golpear
+- percussus: ver percutio [4ESO]
 
-- perdidi: ver perdo
+- percutio, -is, ere, percussi, percussum: golpear [4ESO]
 
-- perditus, perdita, perditum: perdido para sempre
+- perdidi: ver perdo [1BAC]
 
-- perdo, perdere, perdidi, perditum: gastar, dilapidar, perder
+- perditus, perdita, perditum: perdido para sempre [1BAC]
 
-- perdomitus, perdomita, perdomitum: vencido, dominado
+- perdo, perdere, perdidi, perditum: gastar, dilapidar, perder [1BAC]
 
-- perduco, -ere, perduxi, perductum: traer, conducir, continuar
+- perdomitus, perdomita, perdomitum: vencido, dominado [1BAC]
 
-- pereo, perire. perii: perecer, morrer
+- perdomo, -are, -ui, -itum: someter por completo [2BAC]
 
-- perfeci: ver perficio
+- perduco, -ere, perduxi, perductum: traer, conducir, continuar [1BAC]
 
-- perfectus, perfecta, perfectum: perfecto, acabado perfer imperativo de perfero
+- pereo, perire. perii: perecer, morrer [4ESO]
 
-- perfero, -ferre, -tuli, -latum: facer chegar, soportar, aguantar
+- perfeci: ver perficio [1BAC]
 
-- perficio, perficere, perfeci, perfectum: terminar, acabar
+- perfectus, perfecta, perfectum: perfecto, acabado perfer imperativo de perfero [1BAC]
 
-- perfidia, perfidiae (f.): deslealdade, traizón, felonía
+- perfero, -ferre, -tuli, -latum: facer chegar, soportar, aguantar [1BAC]
 
-- perfidus, perfida, perfidum: traidor, desleal, pérfido
+- perficio, perficere, perfeci, perfectum: terminar, acabar [1BAC]
 
-- perfodio, perfodii,: escavar
+- perfidia, perfidiae (f.): deslealdade, traizón, felonía [1BAC]
 
-- perfuga, -ae: pérfuga, desertor
+- perfidus, perfida, perfidum: traidor, desleal, pérfido [1BAC]
 
-- Pergama, -orum: Pérgamo, cidadela de Troia
+- perfodio, perfodii,: escavar [1BAC]
 
-- periculosus, periculosa, periculosum: perigoso
+- perfuga, -ae: pérfuga, desertor [1BAC]
 
-- periculum, periculi (n.): perigo
+- Pergama, -orum: Pérgamo, cidadela de Troia [1BAC]
 
-- perii: ver pereo
+- pergo, -ere, perrexi, perrectum: avanzar, dirixirse [2BAC]
 
-- peristylum -i: peristilo.
+- periculosus, periculosa, periculosum: perigoso [4ESO]
 
-- peritia, -ae: pericia, destreza
+- periculum, periculi (n.): perigo [4ESO]
 
-- peritus, perita, peritum: hábil
+- perii: ver pereo [4ESO]
 
-- permisceo, permiscere, permiscui, permixtum: mesturar
+- peristylum -i: peristilo. [4ESO]
 
-- permotus, permota, permotum: inquedo, axitado, nervioso
+- perite: con habilidade [4ESO]
 
-- perosus, perosa, perosum: que odia, que detesta, odiando
+- peritia, -ae: pericia, destreza [1BAC]
 
-- perpetuus, perpetua, perpetuum: perpetuo
+- peritus, perita, peritum: hábil [4ESO]
+
+- permaneo, -ere, -mansi, -mansum: permanecer, perdurar [2BAC]
+
+- permisceo, permiscere, permiscui, permixtum: mesturar [1BAC]
+
+- permitto, -ere, -misi, -missum: permitir [2BAC]
+
+- permotus, permota, permotum: inquedo, axitado, nervioso [1BAC]
+
+- permutatio, -onis (f.): intercambio [2BAC]
+
+- pernicies, -ei (f.): ruína, desastre [2BAC]
+
+- peroro, -are, -avi, -atum: rematar o discurso, defender (unha causa) [2BAC]
+
+- perosus, perosa, perosum: que odia, que detesta, odiando [1BAC]
+
+- perpetuus, perpetua, perpetuum: perpetuo [1BAC]
   1. in perpetuum: para sempre
 
-- perrupi: ver perrumpo
+- perrupi: ver perrumpo [1BAC]
 
-- perscrutor 1ª: escudriñar, examinar
+- perscrutor 1ª: escudriñar, examinar [1BAC]
 
-- persecutus: ver persequor
+- persecutus: ver persequor [1BAC]
 
-- persevero, perseverare, perseseravi: proseguir, seguir 
+- persequor, -i, -secutus sum: perseguir [2BAC]
 
-- persona, -ae: persoa, máscara de teatro 
+- persevero, perseverare, perseseravi: proseguir, seguir  [1BAC]
 
-- persta: imperativo de persto
+- Perseus, -i (m.): Perseo [2BAC]
 
-- persto, perstare, perstiti: persistir, obstinarse, manterse 
+- Persis, -idis (f.): Persia; Persicus: persa [2BAC]
 
-- persuadeo, persuadere, persuasi: persuadir
+- persona, -ae: persoa, máscara de teatro  [1BAC]
 
-- persuasi: ver persuadeo
+- persta: imperativo de persto [1BAC]
 
-- perterritus, perterrita, perterritum: aterrorizado, aterrado
+- persto, perstare, perstiti: persistir, obstinarse, manterse  [1BAC]
 
-- pertinacia, pertinaciae (f.): pertinacia, obstinación, teima
+- persuadeo, persuadere, persuasi: persuadir [4ESO]
 
-- pertineo, pertinere, pertinui: concernir, pertencer
+- persuasi: ver persuadeo [4ESO]
+
+- perterritus, perterrita, perterritum: aterrorizado, aterrado [4ESO]
+
+- pertinacia, pertinaciae (f.): pertinacia, obstinación, teima [1BAC]
+
+- pertinax, -acis: obstinado, tenaz [2BAC]
+
+- Pertinax, -acis (m.): Pertinax [2BAC]
+
+- pertineo, pertinere, pertinui: concernir, pertencer [1BAC]
   1. pertinere ad exemplum: servir de exemplo, sentar un precedente
 
-- perturbo, perturbare, perturbavi, -batus: confundir, trastornar
+- perturbo, perturbare, perturbavi, -batus: confundir, trastornar [1BAC]
 
-- pervenio, pervenire, perveni: chegar
+- pervenio, pervenire, perveni: chegar [4ESO]
 
-- pes, pedis (m.): pé
+- pes, pedis (m.): pé [4ESO]
 
-- pessimus: ver malus
+- Pescennius, -ii (m.): Pescenio [2BAC]
 
-- pessimus, pessima, pessimum: moi malo
+- pessimus: ver malus [4ESO]
 
-- pestis, pestis (f.): desastre, calamidade
+- pessimus, pessima, pessimum: moi malo [4ESO]
 
-- petauristarius, -ii: equilibrista, funámbulo
+- pestilentia, -ae (f.): peste, epidemia [2BAC]
 
-- peto, petere, -tivi, petitum: buscar, dirixirse a, atacar
+- pestis, pestis (f.): desastre, calamidade [4ESO]
 
-- Pharus, -i: Faros (illa cun faro)
+- petauristarius, -ii: equilibrista, funámbulo [1BAC]
 
-- Philadelphus, -i: Filadelfo
+- peto, petere, -tivi, petitum: buscar, dirixirse a, atacar [4ESO]
 
-- philosophus, -sophi: filósofo
+- Petreius, -ii (m.): Petreio [2BAC]
 
-- Philus, Phili: Filo (nome propio)
+- Petro, -onis m.: Petrón [4ESO]
 
-- pica: pega
+- Petronius, -ii (m.): Petronio [2BAC]
 
-- pictor, -oris: pintor
+- Phaedrus, -i (m.): Fedro [2BAC]
 
-- pictura, -ae: pintura
+- Pharnaces, -is (m.): Farnaces [2BAC]
 
-- pietas, -atis (f.): deber, respecto, afecto aos deuses, á familia
+- Pharus, -i: Faros (illa cun faro) [1BAC]
 
-- pila, -ae: pelota, bola de xogo
+- Philadelphus, -i: Filadelfo [1BAC]
 
-- pingit: ver pingo
+- Philippi, -orum (m. pl.): Filipos (cidade) [2BAC]
 
-- pingo, -is, -gere, pinxi, pictum: pintar, debuxar
+- Philippus, -i (m.): Filipo [2BAC]
 
-- pinguis, pingue: gordo, cebado, obeso
+- philosophia, -ae (f.): filosofía [2BAC]
 
-- pinus, pini (f.): piñeiro, nave, barco
+- philosophus, -sophi: filósofo [1BAC]
 
-- pinxi: ver pingo
+- Philus, Phili: Filo (nome propio) [1BAC]
 
-- pipio, pipiare, pipiavi: piar
+- Phoebus, -i (m.): Febo (Apolo) [2BAC]
 
-- piscis, piscis (m.): peixe
+- pica: pega [4ESO]
 
-- pistor, oris: panadeiro
+- Picenum, -i (n.): Piceno [2BAC]
 
-- pius, pia, pium: piadoso, virtuoso
+- pictor, -oris: pintor [1BAC]
 
-- placeo, placere, placui + dat.: agradar, parecer ben
+- pictura, -ae: pintura [1BAC]
 
-- placidus, placida, placidum: tranquilo, plácido
+- pietas, -atis (f.): deber, respecto, afecto aos deuses, á familia [1BAC]
 
-- placui: ver placeo
+- pila, -ae: pelota, bola de xogo [4ESO]
 
-- plancus, -i: Planco (nome propio)
+- pilus, -i (m.): pelo, cabelo [2BAC]
 
-- plane: certamente
+- pingit: ver pingo [1BAC]
 
-- planus, plana, planum: liso, chan
+- pingo, -is, -gere, pinxi, pictum: pintar, debuxar [1BAC]
 
-- plaudo, plaudere, plausi, plausum: aplaudir
+- pinguis, pingue: gordo, cebado, obeso [1BAC]
 
-- plausi: ver plaudo
+- pinus, pini (f.): piñeiro, nave, barco [1BAC]
 
-- plaustrum, plaustri (n.): carro, carreta
+- pinxi: ver pingo [1BAC]
 
-- plausus, plausus: aplauso
+- pipio, pipiare, pipiavi: piar [1BAC]
 
-- plenus, plena, plenum: cheo
+- pirata, -ae m.: pirata [4ESO]
 
-- plerique, pleraeque, pleraque: a maior parte, a maioría
+- pirum, -i n.: pera [4ESO]
 
-- Plinius, Plinii: Plinio (escritor romano)
+- piscis, piscis (m.): peixe [1BAC]
 
-- Plotina, -ae: Plotina (nome propio)
+- piscor, -ari, -atus sum: pescar [2BAC]
 
-- pluit, pluebat, pluere: chover
+- pistor, oris: panadeiro [1BAC]
 
-- pluma, plumae (f.): pluma
+- Pius, -ii (m.): Pío (sobrenome de Antonino) [2BAC]
 
-- plumbum, plumbi (n.): chumbo
+- pius, pia, pium: piadoso, virtuoso [1BAC]
 
-- plura, plus: ver multus
+- placeo, placere, placui + dat.: agradar, parecer ben [4ESO]
 
-- plures, plura (comp. de magis): moitos
+- Placidus, -i (m.): Plácido [2BAC]
 
-- plurima: moitísimos
+- placidus, placida, placidum: tranquilo, plácido [4ESO]
 
-- plurimus, -a, -um: (superlativo de
+- placui: ver placeo [4ESO]
 
-- plurimus, plurima, plurimum: a maior parte
+- plancus, -i: Planco (nome propio) [1BAC]
 
-- plus: máis
+- plane: certamente [4ESO]
 
-- plus, xen. pluris: máis
+- planus, plana, planum: liso, chan [1BAC]
 
-- poculum, poculi (n.): copa
+- plaudo, plaudere, plausi, plausum: aplaudir [4ESO]
 
-- poena, poenae (f.): castigo
+- plausi: ver plaudo [4ESO]
+
+- plaustrum, plaustri (n.): carro, carreta [1BAC]
+
+- plausus, plausus: aplauso [1BAC]
+
+- Plautius, -ii (m.): Plaucio [2BAC]
+
+- plebs, plebis (f.): plebe [2BAC]
+
+- plenus, plena, plenum: cheo [4ESO]
+
+- plerique, pleraeque, pleraque: a maior parte, a maioría [1BAC]
+
+- Plinius, Plinii: Plinio (escritor romano) [1BAC]
+
+- Plotina, -ae: Plotina (nome propio) [4ESO]
+
+- pluit, pluebat, pluere: chover [1BAC]
+
+- pluma, plumae (f.): pluma [1BAC]
+
+- plumbum, plumbi (n.): chumbo [1BAC]
+
+- plura, plus: ver multus [4ESO]
+
+- plures, plura (comp. de magis): moitos [1BAC]
+
+- plurima: moitísimos [1BAC]
+
+- plurimi, -ae, -a: moitísimos (sup. de multi) [4ESO]
+
+- plurimus, -a, -um: (superlativo de [1BAC]
+
+- plurimus, plurima, plurimum: a maior parte [1BAC]
+
+- plus: máis [1BAC]
+
+- plus, xen. pluris: máis [1BAC]
+
+- Plutarchus, -i (m.): Plutarco [2BAC]
+
+- poculum, poculi (n.): copa [1BAC]
+
+- poema, -atis (n.): poema [2BAC]
+
+- poena, poenae (f.): castigo [1BAC]
   1. poenas dare: ser castigado
 
-- poeta, poetae (m.): poeta
+- Poeni, -orum (m. pl.): púnicos, cartaxineses; Punicus: púnico [2BAC]
 
-- polio, 4ª: pulir, abrillantar, branquear
+- poeta, poetae (m.): poeta [4ESO]
 
-- Polla, -ae: Pola (nome propio)
+- Polemo, -onis (m.): Polemón; Pontus Polemoniacus: Ponto Polemoníaco [2BAC]
 
-- pollex, pollicis (m.): pulga
+- polio, 4ª: pulir, abrillantar, branquear [1BAC]
 
-- polliceor, polliceri, pollicitus sum: prometer
+- Polla, -ae: Pola (nome propio) [1BAC]
 
-- pollicitus-: ver polliceor
+- pollex, pollicis (m.): pulga [1BAC]
 
-- polyspaston, polyspasti: grúa, montacargas
+- polliceor, polliceri, pollicitus sum: prometer [1BAC]
 
-- pompa, pompae (f.): procesión, desfile
+- pollicitus-: ver polliceor [1BAC]
 
-- Pompei, orum: Pompeia
+- polyspaston, polyspasti: grúa, montacargas [1BAC]
 
-- Pompeianus, -a, -um: pompeiano, de Pompeia
+- Pometia, -ae (f.): Pomecia (Suessa Pometia) [2BAC]
 
-- Pomponianus,-a,-um: pomponiano
+- pompa, pompae (f.): procesión, desfile [4ESO]
 
-- Pomponius, -ii: Pomponio
+- Pompei, orum: Pompeia [1BAC]
 
-- pondere: ver pondus
+- Pompeianus, -a, -um: pompeiano, de Pompeia [4ESO]
 
-- pondus, ponderis (n.): peso
+- Pompeii, -orum m.: Pompeia; Pompeiis: en Pompeia [4ESO]
 
-- pono, -ere, posui, -itum: pór, colocar
+- Pompeius, -ii (m.): Pompeio [2BAC]
 
-- pons, pontis (m.): ponte
+- Pompilius, -ii (m.): Pompilio [2BAC]
 
-- pontifex, pontificis (m.): pontífice
+- Pomponianus,-a,-um: pomponiano [1BAC]
 
-- Pontilianus, -i: Pontiliano (nome propio)
+- Pomponius, -ii: Pomponio [4ESO]
 
-- pontus, ponti (m.): mar, océano
+- pondere: ver pondus [1BAC]
 
-- Popaea, -ae: Popea (muller de Nerón)
+- pondo (indecl.): libra (de peso) [2BAC]
 
-- poposci: ver posco
+- pondus, ponderis (n.): peso [1BAC]
 
-- populus, populi (m.): pobo
+- pono, -ere, posui, -itum: pór, colocar [4ESO]
 
-- porrigo, porrexi, porrectum: estender, alongar
+- pons, pontis (m.): ponte [1BAC]
 
-- porro: adiante, máis lonxe, ao lonxe
+- pontifex, pontificis (m.): pontífice [4ESO]
 
-- porta, portae (f.): porta, portal
+- Pontilianus, -i: Pontiliano (nome propio) [4ESO]
 
-- porticus, -i: pórtico, portal, portalón
+- Pontus, -i (m.): Ponto (rexión); mar Negro [2BAC]
 
-- porto, portare, portavi, portatum: levar, transportar
+- pontus, ponti (m.): mar, océano [1BAC]
 
-- portus, portus (m.): porto
+- Popaea, -ae: Popea (muller de Nerón) [1BAC]
 
-- posco, poscere, poposci: esixir, pedir
+- poposci: ver posco [4ESO]
 
-- positus: ver pono
+- Poppaea, -ae f.: Popea [4ESO]
 
-- posse: ver possum
+- populor, -ari, -atus sum: devastar, saquear [2BAC]
 
-- possedi: ver possideo
+- populus, populi (m.): pobo [1BAC]
 
-- possideo, possidere, possedi, possessum: ter, posuír
+- porrigo, porrexi, porrectum: estender, alongar [1BAC]
 
-- possum, posse, potui: poder
+- porro: adiante, máis lonxe, ao lonxe [1BAC]
 
-- post + ac.: despois de, detrás de
+- Porsenna, -ae (m.): Porsena [2BAC]
 
-- postea: despois
+- porta, portae (f.): porta, portal [4ESO]
 
-- posterus, -a, -um: seguinte
+- porticus, -i: pórtico, portal, portalón [1BAC]
 
-- posticum, postici: porta posterior, postigo, poxigo
+- porto, portare, portavi, portatum: levar, transportar [4ESO]
 
-- postis, -is: poste
+- portus, portus (m.): porto [4ESO]
 
-- postquam: despois (de) que
+- posco, poscere, poposci: esixir, pedir [4ESO]
 
-- postremo: finalmente
+- positus: ver pono [4ESO]
 
-- postremus, postrema, postremum: último
+- posse: ver possum [4ESO]
 
-- postridie: ao día seguinte
+- possedi: ver possideo [1BAC]
 
-- postulo, postulare, postulavi, postulatum: pedir
+- possideo, possidere, possedi, possessum: ter, posuír [1BAC]
 
-- posui: ver pono
+- possum, posse, potui: poder [4ESO]
 
-- potens, xen. potentis: poderoso
+- post + ac.: despois de, detrás de [4ESO]
 
-- potentia, potentiae: poder, poderío
+- postea: despois [4ESO]
 
-- poteram: ver possum
+- posteaquam, postquam (conx.): despois que [2BAC]
 
-- potes: ver possum
+- posterior: posterior [2BAC]
 
-- potestas, potestatis (f.): poder, potestade
+- posterus, -a, -um: seguinte [1BAC]
 
-- potio, ionis: bebida, bebedizo
+- posticum, postici: porta posterior, postigo, poxigo [4ESO]
 
-- potis, pote: posible, capaz, que pode
+- postis, -is: poste [1BAC]
+
+- postquam: despois (de) que [4ESO]
+
+- postremo: finalmente [4ESO]
+
+- postremus, postrema, postremum: último [1BAC]
+
+- postridie: ao día seguinte [4ESO]
+
+- postulo, postulare, postulavi, postulatum: pedir [4ESO]
+
+- Postumius, -ii (m.): Postumio [2BAC]
+
+- posui: ver pono [4ESO]
+
+- potens, xen. potentis: poderoso [1BAC]
+
+- potentia, potentiae: poder, poderío [1BAC]
+
+- poteram: ver possum [4ESO]
+
+- potes: ver possum [4ESO]
+
+- potestas, potestatis (f.): poder, potestade [1BAC]
+
+- potio, ionis: bebida, bebedizo [1BAC]
+
+- potior, -iri, -itus sum (+ abl. / xen.): apoderarse de [2BAC]
+
+- potis, pote: posible, capaz, que pode [1BAC]
   1. qui potis est?: como é posible...?
 
-- potius: máis ben
+- potius: máis ben [1BAC]
 
-- potui: ver possum
+- potui: ver possum [4ESO]
 
-- prae : antes que, mellor que, en vez de (+ abl.)
+- prae : antes que, mellor que, en vez de (+ abl.) [1BAC]
 
-- praebeo, ere, praebui, praebitum: prestar, subministrar, ofrecer
+- praebeo, ere, praebui, praebitum: prestar, subministrar, ofrecer [1BAC]
 
-- praebui: ver praebeo
+- praebui: ver praebeo [1BAC]
 
-- praecepi: ver praecipio
+- praecedo, -ere, -cessi, -cessum: ir diante, preceder [2BAC]
 
-- praeceps, xen. praecipitis: de cabeza, precipitado, rápido
+- praecepi: ver praecipio [1BAC]
 
-- praeceptum, praecepti (n.): instrucción, orde
+- praeceps, xen. praecipitis: de cabeza, precipitado, rápido [1BAC]
 
-- praecipio, -pere, -cepi, praeceptum: ordenar, dar instruccións
+- praeceptum, praecepti (n.): instrucción, orde [1BAC]
 
-- praecipito, 1ª: ir de cabeza
+- praecipio, -pere, -cepi, praeceptum: ordenar, dar instruccións [1BAC]
 
-- praecipue: principalmente, sobre todo
+- praecipito, 1ª: ir de cabeza [1BAC]
 
-- praeco, praeconis (m.): mensaxeiro, heraldo, pregoeiro
+- praecipue: principalmente, sobre todo [1BAC]
 
-- praecucurri: ver praecurro
+- praecipuus, -a, -um: principal, destacado; praecipue: sobre todo [2BAC]
 
-- praecurro, praecurrere, praecucurri: correr diante, preceder
+- praeco, praeconis (m.): mensaxeiro, heraldo, pregoeiro [1BAC]
 
-- praecursor, praecursoris (m.): precursor
+- praecucurri: ver praecurro [1BAC]
 
-- praeda, praedae (f.): presa, botín
+- praecurro, praecurrere, praecucurri: correr diante, preceder [1BAC]
 
-- praedico: predicir, prever
+- praecursor, praecursoris (m.): precursor [1BAC]
 
-- praeditus, -a, -um + Ab: dotado de, provisto de
+- praeda, praedae (f.): presa, botín [1BAC]
 
-- praedium, praedii (n.): propiedade, finca, posesión
+- praedico: predicir, prever [1BAC]
 
-- praedixi: ver praedico
+- praeditus, -a, -um + Ab: dotado de, provisto de [1BAC]
 
-- praefectus,praefecti (m.): prefecto
+- praedium, praedii (n.): propiedade, finca, posesión [1BAC]
 
-- praeficio, praeficere, praefeci, praefectum: pór ao frente de
+- praedixi: ver praedico [1BAC]
 
-- praemium, praemii (n.): recompensa, premio
+- praefectus,praefecti (m.): prefecto [1BAC]
 
-- praeruptus, -a, -um: roto, quebrado
+- praefero, -ferre, -tuli, -latum: levar diante; preferir [2BAC]
 
-- praesens, praesentis: inmediato, presente
+- praeficio, praeficere, praefeci, praefectum: pór ao frente de [1BAC]
+
+- praemium, praemii (n.): recompensa, premio [1BAC]
+
+- Praeneste, -is (n./f.): Preneste; Praenestini: prenestinos [2BAC]
+
+- praepono, -ere, -posui, -positum: pór á fronte de (+ dat.) [2BAC]
+
+- praeruptus, -a, -um: roto, quebrado [4ESO]
+
+- praesens, praesentis: inmediato, presente [1BAC]
   1. ad praesens: polo momento
 
-- praesertim: sobre todo, especialmente
+- praesertim: sobre todo, especialmente [1BAC]
 
-- praesidium, praesidii (n.): protección, defensa
+- praeses, -idis (m.): gobernador (de provincia) [2BAC]
 
-- praestiti: ver praesto
+- praesidium, praesidii (n.): protección, defensa [1BAC]
 
-- praesto, praestare, praestiti: mostrar, demostrar
+- praestiti: ver praesto [1BAC]
 
-- praesum, praesse, praefui + dat.: estar ao frente de, presidir
+- praesto, praestare, praestiti: mostrar, demostrar [1BAC]
 
-- praesumo, praesumere, praesumpsi, praesumptum: tomar (antes)
+- praesum, praesse, praefui + dat.: estar ao frente de, presidir [4ESO]
 
-- praeter + ac.: excepto, a excepción de
+- praesumo, praesumere, praesumpsi, praesumptum: tomar (antes) [1BAC]
 
-- praeterea: ademais
+- praeter + ac.: excepto, a excepción de [1BAC]
 
-- praetereo, praeterire, praeterii: pasar por diante de
+- praeterea: ademais [1BAC]
 
-- praeterii: ver praetereo
+- praetereo, praeterire, praeterii: pasar por diante de [1BAC]
 
-- praetextus, -ta, -tum: pretexta, toga do civís antes dos 16 anos
+- praeterii: ver praetereo [1BAC]
 
-- praetor, -oris: pretor
+- praetexta (toga), -ae (f.): toga pretexta (de maxistrado) [2BAC]
 
-- praetorianus, -a, um: pretoriano (garda do emperador)
+- praetextus, -ta, -tum: pretexta, toga do civís antes dos 16 anos [1BAC]
 
-- praetorium, -ii: pretorio, cuartel do xeneral
+- praetor, -oris: pretor [1BAC]
 
-- praevaleo, praevalere, praevalui: prevalecer, seguir dominando
+- praetorianus, -a, um: pretoriano (garda do emperador) [1BAC]
 
-- pratum, prati (n.): prado
+- praetorium, -ii: pretorio, cuartel do xeneral [1BAC]
 
-- pravus, prava, pravum: malvado, perverso
+- praetorius, -a, -um: pretorio; praetorii: expretores [2BAC]
 
-- precor, precari, precatus sum: suplicar, rogar
+- praevaleo, praevalere, praevalui: prevalecer, seguir dominando [1BAC]
 
-- premo, premere, pressi, pressum: esmagar, oprimir
+- prandium, -ii (n.): xantar [2BAC]
 
-- prenso 1ª: tratar de coller, levar polo brazo, solicitar
+- pratum, prati (n.): prado [1BAC]
 
-- pressus, -sa, -sum: detido, preso
+- pravus, prava, pravum: malvado, perverso [4ESO]
 
-- pretiosus, -a, -um: valioso, caro
+- preces, -um f. pl.: oracións, súplicas [4ESO]
 
-- pretium, pretii (n.): prezo
+- precor, precari, precatus sum: suplicar, rogar [1BAC]
 
-- prex, precis: súplica, rogo
+- premo, premere, pressi, pressum: esmagar, oprimir [4ESO]
 
-- pridie: o día antes, a véspera
+- prenso 1ª: tratar de coller, levar polo brazo, solicitar [1BAC]
 
-- primo: en primeiro lugar, primeiro
+- pressus, -sa, -sum: detido, preso [1BAC]
 
-- primum: primeiramente, por primeira vez
+- pretiosus, -a, -um: valioso, caro [4ESO]
 
-- primus, prima, primum: primeiro
+- pretium, pretii (n.): prezo [4ESO]
 
-- princeps, principis (m.): príncipe, xefe, emperador
+- prex, precis: súplica, rogo [1BAC]
 
-- principatus, principatus (m.): principado, reinado
+- pridie: o día antes, a véspera [1BAC]
 
-- principia, principiorum, n. pl.: cuartel xeral
+- primo: en primeiro lugar, primeiro [4ESO]
 
-- principium, -ii: principio, comezo
+- primum: primeiramente, por primeira vez [1BAC]
 
-- prior, prius: primeiro, antes
+- primus, prima, primum: primeiro [4ESO]
 
-- priscus, prisca, priscum: antigo
+- princeps, principis (m.): príncipe, xefe, emperador [1BAC]
 
-- prius: antes, antes de agora
+- principatus, principatus (m.): principado, reinado [1BAC]
 
-- priusquam: antes (de) que
+- principia, principiorum, n. pl.: cuartel xeral [1BAC]
 
-- privatus, privata, privatum: privado, particular
+- principium, -ii: principio, comezo [1BAC]
 
-- pro: diante de, a cambio de (+ abl.)
+- prior, prius: primeiro, antes [1BAC]
+
+- Priscus, -i m.: Prisco [4ESO]
+
+- priscus, prisca, priscum: antigo [1BAC]
+
+- privatim (adv.): en privado [2BAC]
+
+- privignus, -i (m.): fillastro [2BAC]
+
+- prius: antes, antes de agora [1BAC]
+
+- priusquam: antes (de) que [1BAC]
+
+- privatus, privata, privatum: privado, particular [1BAC]
+
+- pro: diante de, a cambio de (+ abl.) [4ESO]
   1. pro certo habere: ter por seguro, dar por probado
 
-- probo, probare, probavi, probatum: probar, examinar; recoñecer
+- probo, probare, probavi, probatum: probar, examinar; recoñecer [1BAC]
 
-- probus, -a, -um: honrado
+- probus, -a, -um: honrado [1BAC]
 
-- procax, -cacis: procaz, desvergonzado
+- procax, -cacis: procaz, desvergonzado [1BAC]
 
-- procedo, procedere, processi, processum: avanzar
+- procedo, procedere, processi, processum: avanzar [4ESO]
 
-- processus: ver procedo
+- processus: ver procedo [4ESO]
 
-- processus, -us: progresión, avance, adianto
+- processus, -us: progresión, avance, adianto [1BAC]
 
-- procubui: ver procumbo
+- proconsul, -is (m.): procónsul; pro consule: como procónsul [2BAC]
 
-- procul: lonxe, ao lonxe
+- procubui: ver procumbo [1BAC]
 
-- procumbo, procumbere, procubui: prostrarse, caer
+- procul: lonxe, ao lonxe [4ESO]
 
-- procurator, -toris: gobernador
+- procumbo, procumbere, procubui: prostrarse, caer [1BAC]
 
-- procurro, procurrere, procurri: sobresaír, avanzar correndo
+- procurator, -toris: gobernador [1BAC]
 
-- proderit: ver prosum
+- procurro, procurrere, procurri: sobresaír, avanzar correndo [1BAC]
 
-- prodesse: ver prosum
+- proderit: ver prosum [1BAC]
 
-- prodidi: ver prodo
+- prodesse: ver prosum [1BAC]
 
-- proditor, proditoris (m.): traidor, delator
+- prodidi: ver prodo [1BAC]
 
-- prodo, prodere, prodidi, proditum: traizoar
+- proditor, proditoris (m.): traidor, delator [1BAC]
 
-- produco, -cere, -duxi, productum: impulsar, facer saír, alongar
+- prodo, prodere, prodidi, proditum: traizoar [1BAC]
 
-- proelium, proelii (n.): combate, batalla, loita
+- produco, -cere, -duxi, productum: impulsar, facer saír, alongar [1BAC]
 
-- profectus, -a -um: ver proficiscor
+- proelium, proelii (n.): combate, batalla, loita [1BAC]
 
-- proficiscor, proficisci, profectus sum: marcharse
+- profectus, -a -um: ver proficiscor [1BAC]
 
-- profiteor, profiteri, professus sum: declarar, confesar
+- proficiscor, proficisci, profectus sum: marcharse [1BAC]
 
-- progredior, progredi, progressus sum: avanzar, marchar
+- profiteor, profiteri, professus sum: declarar, confesar [1BAC]
 
-- progressus, -sa,: sum ver progredior
+- profluvium, -ii (n.) (ventris): diarrea [2BAC]
 
-- prohibeo, prohibere, prohibui, prohibitum: impedir
+- progredior, progredi, progressus sum: avanzar, marchar [1BAC]
 
-- proicio, proicere, proieci, proiectum: tirar, arroxar
+- progressus, -sa,: sum ver progredior [1BAC]
 
-- proles, prolis (f.): prole, cría, descendencia
+- prohibeo, prohibere, prohibui, prohibitum: impedir [1BAC]
 
-- promisi: ver promitto
+- proicio, proicere, proieci, proiectum: tirar, arroxar [1BAC]
 
-- promissum, promissi (n.): promesa, o prometido
+- proles, prolis (f.): prole, cría, descendencia [1BAC]
 
-- promitto, promittere, promisi, promissus: prometer
+- promisi: ver promitto [1BAC]
 
-- promotus, -a,-um: ascendido, promovido
+- promissum, promissi (n.): promesa, o prometido [1BAC]
 
-- promptus, prompta, promptum: presto, pronto, fácil
+- promitto, promittere, promisi, promissus: prometer [1BAC]
 
-- promunturium, promunturii (n.): promontorio
+- promotus, -a,-um: ascendido, promovido [1BAC]
 
-- pronuntio, 1ª: pronunciar
+- promptus, prompta, promptum: presto, pronto, fácil [1BAC]
 
-- pronus, prona, pronum: fácil, favorable, cómodo
+- promunturium, promunturii (n.): promontorio [1BAC]
 
-- prope adv.: cerca, preto
+- pronuntio, 1ª: pronunciar [1BAC]
 
-- propheta, -ae: profeta, provisor
+- pronus, prona, pronum: fácil, favorable, cómodo [1BAC]
 
-- propinquus, propinqui (m.): parente
+- prope adv.: cerca, preto [4ESO]
 
-- propior: máis cerca, máis preto
+- propensus, -a, -um: inclinado, propenso [2BAC]
 
-- propono, proponere, proposui, propositum: propor, ofrecer
+- propheta, -ae: profeta, provisor [1BAC]
 
-- propositum, propositi (n.): propósito, intención
+- propinquus, propinqui (m.): parente [1BAC]
 
-- proposui: ver propono
+- propior: máis cerca, máis preto [1BAC]
 
-- proprius, propria, proprium: propio, que pertence a un
+- propono, proponere, proposui, propositum: propor, ofrecer [4ESO]
 
-- propter, prepos.+ ac.: a causa de
+- propositum, propositi (n.): propósito, intención [1BAC]
 
-- propterea: por esa razón
+- proposui: ver propono [4ESO]
 
-- prora, prorae (f.): proa
+- proprius, propria, proprium: propio, que pertence a un [4ESO]
 
-- prosecutus: ver prosequor
+- propter, prepos.+ ac.: a causa de [1BAC]
 
-- prosequor, prosequi, prosecutus sum: seguir, acompañar
+- propterea: por esa razón [1BAC]
 
-- prosilio, prosilire, prosilui: saltar, saltar cara adiante
+- propugnator, -oris (m.): defensor, combatente [2BAC]
 
-- prosilui: ver prosilio
+- prora, prorae (f.): proa [1BAC]
 
-- prospectus, prospectus (m.): perspectiva, aspecto
+- proscribo, -ere, -scripsi, -scriptum: proscribir [2BAC]
 
-- prospexi: ver prospicio
+- prosecutus: ver prosequor [1BAC]
 
-- prospicio, prospexi, prospectum: ver
+- prosequor, prosequi, prosecutus sum: seguir, acompañar [1BAC]
 
-- prosum, prodesse, profui + dat.: aproveitar, servir a, ser útil
+- prosilio, prosilire, prosilui: saltar, saltar cara adiante [1BAC]
 
-- protectus, -a, -um: cuberto, protexido
+- prosilui: ver prosilio [1BAC]
 
-- protego, protegere, protexi, protectum: protexer
+- prospectus, prospectus (m.): perspectiva, aspecto [1BAC]
 
-- protendo, protendere, protendi, protentum: estender cara adiante
+- prosper, -era, -erum: próspero, favorábel; prospere: con éxito [2BAC]
 
-- providi: ver provideo
+- prospexi: ver prospicio [1BAC]
 
-- provincia, provinciae (f.): provincia
+- prospicio, prospexi, prospectum: ver [1BAC]
 
-- provoco 1ª: desafiar, retar, apelar, estimular
+- prostituo, -ere, -ui, -utum: prostituír, deshonrar [2BAC]
 
-- proximus, proxima, proximum: moi próximo, o máis próximo, pasado
+- prosum, prodesse, profui + dat.: aproveitar, servir a, ser útil [1BAC]
 
-- prudens, xen. prudentis: prudente, sensato
+- protectus, -a, -um: cuberto, protexido [1BAC]
 
-- prudentia, prudentiae (f.): prudencia, bo sentido
+- protego, protegere, protexi, protectum: protexer [1BAC]
 
-- Prusenses, prusensium: Prusenos, habitantes de Prusenos
+- protendo, protendere, protendi, protentum: estender cara adiante [1BAC]
 
-- psittacus, psittaci: loro
+- protinus (adv.): inmediatamente [2BAC]
 
-- publicus, -a, -um: público
+- providi: ver provideo [1BAC]
 
-- Publius, -ii: Publio (nome propio)
+- provincia, provinciae (f.): provincia [1BAC]
 
-- pudens, pudentis: púdico, pudendo
+- provincialis, -e / provinciales, -ium (m. pl.): provincial; habitantes das provincias [2BAC]
 
-- pudicitia, pudicitiae (f.): castidade, pudor
+- provisio, -onis (f.): previsión [2BAC]
 
-- pudicus, pudica, pudicum: casto
+- provoco 1ª: desafiar, retar, apelar, estimular [1BAC]
 
-- puella,puellae (f.): rapaza, nena
+- proximus, proxima, proximum: moi próximo, o máis próximo, pasado [4ESO]
 
-- puer, pueri (m.): neno, rapaz
+- prudens, xen. prudentis: prudente, sensato [1BAC]
 
-- pugil, pugilis: púxil, boxeador
+- prudentia, prudentiae (f.): prudencia, bo sentido [1BAC]
 
-- pugio, pugionis (m.): puñal
+- Prusenses, prusensium: Prusenos, habitantes de Prusenos [1BAC]
 
-- pugna, pugnae (f.): loita
+- Prusias, -ae (m.): Prusias [2BAC]
 
-- pugno, pugnare, pugnavi: loitar, combater
+- Pseudophilippus, -i (m.): Pseudofilipo [2BAC]
 
-- pulcher, pulchra, pulchrum: fermoso
+- psittacus, psittaci: loro [4ESO]
 
-- pulchritudo, pulchritudinis (f.): beleza, fermosura
+- Ptolomaeus, -i (m.): Tolomeo [2BAC]
 
-- pullus, -a, -um: negro, pardo, escuro; pequeno, polo
+- Publicola, -ae (m.): Publícola [2BAC]
 
-- pulso, pulsare, pulsavi, pulsatum: golpear
+- publicus, -a, -um: público [1BAC]
 
-- pulvinum, -ni: almofada, cabezal
+- Publius, -ii: Publio (nome propio) [1BAC]
 
-- pumilio, xen., pumilionis: anano
+- pudens, pudentis: púdico, pudendo [1BAC]
 
-- punio, punire, punivi, punitum: castigar
+- pudicitia, pudicitiae (f.): castidade, pudor [1BAC]
 
-- puppis, puppis (f.): popa, barco
+- pudicus, pudica, pudicum: casto [1BAC]
 
-- purgo, 1ª: purgar, limpar
+- puella,puellae (f.): rapaza, nena [4ESO]
 
-- puriter: limpamente, claramente, con agua clara
+- puer, pueri (m.): neno, rapaz [4ESO]
 
-- purus, pura, purum: puro, limpo
+- puerilis, -e: infantil, de neno [2BAC]
 
-- puto, putare, putavi: pensar
+- pugil, pugilis: púxil, boxeador [1BAC]
 
-- pyra, pyrae: pira, fogueira, larada
+- pugio, pugionis (m.): puñal [4ESO]
 
-- pyramis, -dis: pirámide
+- pugna, pugnae (f.): loita [4ESO]
+
+- pugnator, -oris (m.): combatente [2BAC]
+
+- pugnax, -acis: loitador, combativo [4ESO]
+
+- pugno, pugnare, pugnavi: loitar, combater [4ESO]
+
+- Pulcher, -chri (m.): Pulcro [2BAC]
+
+- pulcher, pulchra, pulchrum: fermoso [4ESO]
+
+- pulchre (adv.): fermosamente; moi ben [2BAC]
+
+- pulchritudo, pulchritudinis (f.): beleza, fermosura [1BAC]
+
+- pullus, -a, -um: negro, pardo, escuro; pequeno, polo [1BAC]
+
+- pulso, pulsare, pulsavi, pulsatum: golpear [4ESO]
+
+- Pulvillus, -i (m.): Pulvilo [2BAC]
+
+- pulvinum, -ni: almofada, cabezal [1BAC]
+
+- pumilio, xen., pumilionis: anano [1BAC]
+
+- punio, punire, punivi, punitum: castigar [4ESO]
+
+- puppis, puppis (f.): popa, barco [4ESO]
+
+- purgo, 1ª: purgar, limpar [1BAC]
+
+- puriter: limpamente, claramente, con agua clara [1BAC]
+
+- purus, pura, purum: puro, limpo [4ESO]
+
+- puto, putare, putavi: pensar [4ESO]
+
+- pyra, pyrae: pira, fogueira, larada [1BAC]
+
+- pyramis, -dis: pirámide [1BAC]
+
+- Pyrenaeus, -i (m.): Pireneos [2BAC]
+
+- Pyrrus, -i (m.): Pirro [2BAC]
 
 ## Q
 
-- qua: por onde
+- qua: por onde [1BAC]
 
-- quadraginta: corenta
+- Quadi, -orum (m. pl.): cuados [2BAC]
 
-- quadratus, quadrata, quadratum: cadrado, en bloques
+- quadragesimus, -a, -um: cuadraxésimo [2BAC]
 
-- quadriga, quadrigae (f.): cuadriga, carreta de cabalos
+- quadraginta: corenta [4ESO]
 
-- quadringenti, quadringentae, quadringenta: catrocentos
+- quadratus, quadrata, quadratum: cadrado, en bloques [1BAC]
 
-- quaedam: ver quidam
+- quadriga, quadrigae (f.): cuadriga, carreta de cabalos [1BAC]
 
-- quaequae: ver quisque
+- quadringentesimus, -a, -um: cuadrinxentésimo [2BAC]
 
-- quaero, quaerere, quaesivi, quaesitum: buscar
+- quadringenti, quadringentae, quadringenta: catrocentos [1BAC]
 
-- quaesitus, -a, -um: ver quaero
+- quaedam: ver quidam [4ESO]
 
-- quaesivi: ver quaero
+- quaequae: ver quisque [1BAC]
 
-- quaeso: por favor
+- quaero, quaerere, quaesivi, quaesitum: buscar [4ESO]
 
-- qualis, quale: que clase de, cal
+- quaesitus, -a, -um: ver quaero [4ESO]
 
-- quam: que, ca
+- quaesivi: ver quaero [4ESO]
+
+- quaeso: por favor [1BAC]
+
+- quaestor, -oris (m.): cuestor [2BAC]
+
+- qualis, quale: que clase de, cal [1BAC]
+
+- quam: que, ca [4ESO]
   1. quam: ¡que!
   2. quam celerrime: o máis rapidamente posible
   3. tam... quam: tanto... como
 
-- quam celerrime: o máis rapidamente posible
+- quam celerrime: o máis rapidamente posible [1BAC]
 
-- quamquam: aínda que
+- quamquam: aínda que [4ESO]
 
-- quamvis: aínda que
+- quamvis: aínda que [1BAC]
 
-- quando?: ¿cando?
+- quando?: ¿cando? [1BAC]
 
-- quandoquidem: xa que
+- quandoquidem: xa que [1BAC]
 
-- quantum: como, canto
+- quantum: como, canto [1BAC]
 
-- quantus, quanta, quantum: que grande, canto, como
+- quantus, quanta, quantum: que grande, canto, como [1BAC]
 
-- quare: polo tanto
+- quare: polo tanto [1BAC]
 
-- quare?: por que..?
+- quare?: por que..? [1BAC]
 
-- quartus, quarta, quartum: cuarto
+- Quartus, -i m.: Cuarto [4ESO]
 
-- quasi: como se
+- quartus, quarta, quartum: cuarto [4ESO]
 
-- quasso, quassare, quassavi, quassatum: sacudir violentamente
+- quasi: como se [1BAC]
 
-- quater: catro veces
+- quasso, quassare, quassavi, quassatum: sacudir violentamente [1BAC]
 
-- quatio, -is, quatere: axitar, bater
+- quater: catro veces [1BAC]
 
-- quattuor: catro
+- quaterni, -ae, -a: catro cada un [2BAC]
 
-- quattuordecim: catorce
+- quatio, -is, quatere: axitar, bater [1BAC]
 
-- que (enclítico -que): e
+- quattuor: catro [4ESO]
+
+- quattuordecim: catorce [1BAC]
+
+- que (enclítico -que): e [1BAC]
   1. -que... -que: tanto... como
 
-- querela, querelae (f.): queixa, lamento
+- quercus, -us (f.): carballo [2BAC]
 
-- queror, queri, questus sum: queixarse, lamentar
+- querela, querelae (f.): queixa, lamento [1BAC]
 
-- questus, questus (m.): queixa, lamento
+- queror, queri, questus sum: queixarse, lamentar [1BAC]
 
-- qui, quae, quod: que, o que, cal, quen
+- questus, questus (m.): queixa, lamento [1BAC]
+
+- qui, quae, quod: que, o que, cal, quen [4ESO]
   1. qui potis est?: ¿como é posible?
   2. id quod: o que, aquilo que
   3. qui? quae? quod?: ¿quen..? ¿cal..?
 
-- quia: porque
+- quia: porque [4ESO]
 
-- quicquam: ver quisquam
+- quicquam: ver quisquam [1BAC]
 
-- quicquid: ver quisquis
+- quicquid: ver quisquis [1BAC]
 
-- quicumque, quaecumque, -quodcumque: calquera que
+- quicumque, quaecumque, -quodcumque: calquera que [1BAC]
 
-- quid: ver quis
+- quid: ver quis [4ESO]
 
-- quid plura.: ¿para que dicir máis?
+- quid plura.: ¿para que dicir máis? [1BAC]
 
-- quidam, quaedam, quoddam: un, tal, un certo
+- quidam, quaedam, quoddam: un, tal, un certo [4ESO]
 
-- quidem: sen dúbida, certamente
+- quidem: sen dúbida, certamente [1BAC]
   1. ne... quidem: nin sequera 
   
-- quidlibet: calquera, o que queiras
+- quidlibet: calquera, o que queiras [1BAC]
 
-- quidquam: ver quisquam
+- quidquam: ver quisquam [1BAC]
 
-- quidquid: ver quisquis
+- quidquid: ver quisquis [1BAC]
 
-- quidquid o quicquid: calquera cousa (que)
+- quidquid o quicquid: calquera cousa (que) [1BAC]
   1. quidquid est: ocorra o que ocorra, pase o que pase
 
-- quies, quietis (f.): descanso, tranquilidade
+- quies, quietis (f.): descanso, tranquilidade [1BAC]
 
-- quiesco, quiescis, quiescere, quievi, quietum: descansar
+- quiesco, quiescis, quiescere, quievi, quietum: descansar [4ESO]
 
-- quietus, quieta, quietum: descansado, tranquilo
+- quietus, quieta, quietum: descansado, tranquilo [4ESO]
 
-- quilibet, quaelibet, quodlibet: calquera
+- quilibet, quaelibet, quodlibet: calquera [1BAC]
 
-- quin: que non, ¿por que non?; é máis, máis aínda
+- quin: que non, ¿por que non?; é máis, máis aínda [1BAC]
 
-- quindecim: quince
+- quindecim: quince [1BAC]
 
-- quingenti, quingentae, quingenta: quiñentos
+- quingentesimus, -a, -um: quinxentésimo [2BAC]
 
-- quinquaginta: cincuenta
+- quingenti, quingentae, quingenta: quiñentos [1BAC]
 
-- quinque: cinco
+- quini, -ae, -a: cinco cada un [2BAC]
 
-- Quintilianus, -i: Quintiliano
+- quinquagesimus, -a, -um: quincuaxésimo [2BAC]
 
-- quintus, quinta, quintum: quinto
+- quinquaginta: cincuenta [4ESO]
 
-- Quintus -i: Quinto (nome propio)
+- quinque: cinco [4ESO]
 
-- quis, quae, quid: algún, alguén, algo
+- Quintilianus, -i: Quintiliano [1BAC]
+
+- Quintius, -ii (m.): Quincio [2BAC]
+
+- quintus, quinta, quintum: quinto [1BAC]
+
+- Quintus -i: Quinto (nome propio) [4ESO]
+
+- quippe (adv.): de feito; quippe cum: dado que [2BAC]
+
+- Quirinalis, -is (m.): Quirinal (monte) [2BAC]
+
+- quis, quae, quid: algún, alguén, algo [4ESO]
   1. ne quis: que ninguén, para que ninguén
   2. si quis: se algún, se alguén
   3. si quid: se algo
@@ -5448,1378 +7054,1834 @@
   6. quid plura?: ¿Para que dicir máis?
   7. quid proderit?: ¿De que vai a servir? ¿Que aproveitará?
 
-- quisquam, quicquam o quidquam: alguén, (en orac. neg.) ninguén
+- quisquam, quicquam o quidquam: alguén, (en orac. neg.) ninguén [1BAC]
 
-- quisque, quaeque, quodque: cada, cada un
+- quisque, quaeque, quodque: cada, cada un [1BAC]
   1. ut quisque: tan pronto como, cada un
 
-- quisquis: quenquera (que)
+- quisquis: quenquera (que) [1BAC]
 
-- quo?: a onde?
+- quo?: a onde? [4ESO]
   1. quo modo?: como?, de que maneira?
 
-- quod: porque
+- quod: porque [4ESO]
   1. ideo quod: (por esto), porque
 
-- quodam: ver qui-dam
+- quodam: ver qui-dam [1BAC]
 
-- quodcumque: ver quicumque
+- quodcumque: ver quicumque [1BAC]
 
-- quomodo: como, de que modo
+- quomodo: como, de que modo [1BAC]
 
-- quondam: un día, unha vez, noutro tempo, nunha ocasión
+- quondam: un día, unha vez, noutro tempo, nunha ocasión [1BAC]
 
-- quoniam: posto que, xa que
+- quoniam: posto que, xa que [1BAC]
 
-- quoque: tamén
+- quoque: tamén [4ESO]
 
-- quosdam: ver qui-dam
+- quosdam: ver qui-dam [1BAC]
 
-- quot?: ¿cantos?
+- quot?: ¿cantos? [4ESO]
 
-- quotannis: todos os anos
+- quotannis: todos os anos [4ESO]
 
-- quotiens: cada vez que, sempre que
+- quotiens: cada vez que, sempre que [1BAC]
+
+- quousque (adv.): até que, até cando [2BAC]
 
 ## R
 
-- Rabirius, -ii: Rabirio (nome propio)
+- Rabirius, -ii: Rabirio (nome propio) [1BAC]
 
-- rado, -is, -ere, rasi, rasum: afeitar, rasurar, rapar
+- rado, -is, -ere, rasi, rasum: afeitar, rasurar, rapar [1BAC]
 
-- rapere: ver rapio
+- Raetia, -ae (f.): Recia [2BAC]
 
-- rapidus, rapida, rapidum: rápido, impetuoso
+- rapere: ver rapio [1BAC]
 
-- rapio, rapis, rapere, rapui, raptum: raptar, facer prisioneiro
+- rapidus, rapida, rapidum: rápido, impetuoso [1BAC]
 
-- raptim: ás escondidas, sen que ninguén se dea conta
+- rapio, rapis, rapere, rapui, raptum: raptar, facer prisioneiro [1BAC]
 
-- rapui: ver rapto raro adv. raras veces, poucas veces
+- raptim: ás escondidas, sen que ninguén se dea conta [1BAC]
 
-- rarus, rara, rarum: pouco denso, pouco espeso
+- rapui: ver rapto raro adv. raras veces, poucas veces [1BAC]
 
-- rasi: ver rado
+- raro: poucas veces [4ESO]
 
-- ratio, rationis: plan
+- rarus, rara, rarum: pouco denso, pouco espeso [1BAC]
 
-- rationes, rationum, f. pl.: contas, plans
+- rasi: ver rado [1BAC]
 
-- ratis, ratis (f.): embarcación, nave, balsa
+- ratio, rationis: plan [1BAC]
 
-- raucus, -a, -um: ronco
+- rationes, rationum, f. pl.: contas, plans [1BAC]
 
-- re vera: realmente, en efecto
+- ratis, ratis (f.): embarcación, nave, balsa [1BAC]
 
-- rebello, 1ª: rebelarse, renovar a guerra
+- raucus, -a, -um: ronco [4ESO]
 
-- recedo, recedis, -edere, -essi, recessum: retroceder, retirarse
+- re vera: realmente, en efecto [1BAC]
 
-- recepi: ver recipio
+- Rea Silvia, -ae (f.): Rea Silvia [2BAC]
 
-- recessi: ver recedo
+- rebello, 1ª: rebelarse, renovar a guerra [1BAC]
 
-- recido,-is, -ere, -isi, -casum: recaer, pasar, converterse
+- recedo, recedis, -edere, -essi, recessum: retroceder, retirarse [1BAC]
 
-- recipio, recipere, recepi, receptum: recibir, aceptar, recobrar
+- recepi: ver recipio [4ESO]
 
-- recitatio, -ionis: declamación, recitación
+- recessi: ver recedo [1BAC]
 
-- recito, recitare, recitavi, recitatum: recitar, ler en voz alta
+- recido,-is, -ere, -isi, -casum: recaer, pasar, converterse [4ESO]
 
-- recte: correctamente, ben, convenientemente
+- recipio, recipere, recepi, receptum: recibir, aceptar, recobrar [4ESO]
 
-- rector, rectoris (m.): piloto
+- recitatio, -ionis: declamación, recitación [1BAC]
 
-- rectus, -a, -um: recto, dereito
+- recito, recitare, recitavi, recitatum: recitar, ler en voz alta [4ESO]
 
-- recumbo, recumbere, recubui: tombarse, deitarse
+- recognosco, -ere, -novi, -nitum: recoñecer [2BAC]
 
-- recuso, recusare, recusavi, recusatum: rexeitar
+- recordor, -ari, -atus sum: lembrar [2BAC]
 
-- reddo, reddere, reddidi, redditum: devolver
+- recta: directamente [4ESO]
 
-- redemptor. xen. redemptoris: redentor, salvador
+- recte: correctamente, ben, convenientemente [1BAC]
 
-- redeo, redis, redire, redii: volver, regresar
+- rector, rectoris (m.): piloto [1BAC]
 
-- redigo, redigere, redegi, redactum: facer volver, someter
+- rectus, -a, -um: recto, dereito [1BAC]
 
-- redii: ver redeo
+- recumbo, recumbere, recubui: tombarse, deitarse [1BAC]
 
-- reditus, reditus (f.): retorno, volta, rédito
+- recuso, recusare, recusavi, recusatum: rexeitar [4ESO]
 
-- reduco, reducere, reduxi, reductum: levar de volta, facer volver
+- reddo, reddere, reddidi, redditum: devolver [4ESO]
 
-- reduxi: ver reduco
+- redemptor. xen. redemptoris: redentor, salvador [1BAC]
 
-- refeci: ver reficio
+- redeo, redis, redire, redii: volver, regresar [4ESO]
 
-- refectus: ver reficio
+- redigo, redigere, redegi, redactum: facer volver, someter [1BAC]
 
-- refero, -ferre, -tuli, relatum: referir, relatar, traer de volta
+- redii: ver redeo [4ESO]
 
-- refert, referre, retuli: importa, importa saber
+- redimo, -ere, -emi, -emptum: rescatar [2BAC]
 
-- reficio, reficere, refeci, refectum: reparar, refacer
+- reditus, reditus (f.): retorno, volta, rédito [1BAC]
 
-- regina, reginae (f.): raíña
+- reduco, reducere, reduxi, reductum: levar de volta, facer volver [1BAC]
 
-- regio, regionis (f.): rexión
+- reduxi: ver reduco [1BAC]
 
-- regis: ver rex
+- refeci: ver reficio [1BAC]
 
-- Regnensis, -e: regnense
+- refectus: ver reficio [1BAC]
 
-- regnum, regni (n.): reino, trono
+- refero, -ferre, -tuli, relatum: referir, relatar, traer de volta [1BAC]
 
-- rego, regere, rexi, rectum: gobernar
+- refert, referre, retuli: importa, importa saber [1BAC]
 
-- regredior, regredi, regressus sum: regresar
+- reficio, reficere, refeci, refectum: reparar, refacer [1BAC]
 
-- regressus: ver regredior
+- refugio, -ere, -fugi: fuxir, escapar [2BAC]
 
-- Regulus, -i: Régulo (nome propio)
+- regina, reginae (f.): raíña [1BAC]
 
-- rei: ver res
+- regio, regionis (f.): rexión [1BAC]
 
-- reieci: ver reiicio
+- regis: ver rex [4ESO]
 
-- reiicio, -is, -ere, -eci, -iectum: rexeitar, devolver, retardar
+- regius, -a, -um: real, rexio [2BAC]
 
-- relego, relegare, relegavi, relegatum: desterrar
+- Regnensis, -e: regnense [1BAC]
 
-- relictus, -a, -um: deixado, abandonado
+- regno, -are, -avi, -atum: reinar [2BAC]
 
-- relinquo, relinquere, reliqui, relictum: deixar, abandonar
+- regnum, regni (n.): reino, trono [1BAC]
 
-- reliqui: ver relinquo
+- rego, regere, rexi, rectum: gobernar [1BAC]
 
-- reliquiae, -quarum: restos, o que queda
+- regredior, regredi, regressus sum: regresar [1BAC]
 
-- reliquus, reliqua, reliquum: restante, resto, o que queda
+- regressus: ver regredior [1BAC]
 
-- relucesco, relucescere, reluxi: comezar a lucir de novo
+- Regulus, -i: Régulo (nome propio) [1BAC]
 
-- reluxi: ver reluceo
+- rei: ver res [4ESO]
 
-- rem: ver res
+- reieci: ver reiicio [1BAC]
 
-- rem administrare: ocuparse do asunto
+- reiicio, -is, -ere, -eci, -iectum: rexeitar, devolver, retardar [1BAC]
 
-- rem administrare: ocuparse dos asuntos
+- relego, relegare, relegavi, relegatum: desterrar [1BAC]
 
-- rem efficere: levar a cabo o emprendido, efectuar o labor
+- relictus, -a, -um: deixado, abandonado [1BAC]
 
-- rem referre: contar o sucedido
+- relinquo, relinquere, reliqui, relictum: deixar, abandonar [4ESO]
 
-- remaneo, remanere, remansi, remansum: quedarse
+- reliqui: ver relinquo [4ESO]
 
-- remansi: ver remaneo
+- reliquiae, -quarum: restos, o que queda [1BAC]
 
-- remedium, remedii (n.): remedio
+- reliquus, reliqua, reliquum: restante, resto, o que queda [1BAC]
 
-- Remi, -orum: Os remos (un pobo)
+- relucesco, relucescere, reluxi: comezar a lucir de novo [1BAC]
 
-- remigium, remigii (n.): remo, ala
+- reluxi: ver reluceo [1BAC]
 
-- remigo 1ª: remar
+- rem: ver res [4ESO]
 
-- remissi: ver remito
+- rem administrare: ocuparse do asunto [1BAC]
 
-- remitto, -is, -ere, issi, remissum: remitir, volver a enviar
+- rem administrare: ocuparse dos asuntos [1BAC]
 
-- remus, remi (m.): remo
+- rem efficere: levar a cabo o emprendido, efectuar o labor [1BAC]
 
-- renideo, renidere: sorrir
+- rem referre: contar o sucedido [1BAC]
 
-- renovo, 1ª: renovar
+- remando, -are: responder (cunha mensaxe) [2BAC]
 
-- repello, -pellere, repuli, repulsum: rexeitar repente de repente, subitamente
+- remaneo, remanere, remansi, remansum: quedarse [1BAC]
 
-- reperio, reperire, -peri, -pertum: descubrir, encontrar
+- remansi: ver remaneo [1BAC]
 
-- repertus: ver reperio
+- remedium, remedii (n.): remedio [4ESO]
 
-- repeto, repetere, -petivi, repetitum: pedir, solicitar, reclamar
+- Remi, -orum: Os remos (un pobo) [1BAC]
 
-- repleo, -es, -re, replevi, repletum: volver a encher, completar
+- remigium, remigii (n.): remo, ala [1BAC]
 
-- repo, repsi, reptum: arrastrarse, reptar, serpear
+- remigo 1ª: remar [1BAC]
 
-- reporto: traer
+- remissi: ver remito [1BAC]
 
-- reprehendo, -dis, -dere, -hendi, -hensum: reter, deter, agarrar
+- remitto, -is, -ere, issi, remissum: remitir, volver a enviar [1BAC]
 
-- repsi: ver repo
+- removeo, -ere, -movi, -motum: retirar, afastar [2BAC]
 
-- repto 1ª: reptar, arrastrarse
+- Remus, -i (m.): Remo [2BAC]
 
-- repudio, -diare, repudiatum: repudiar, divorciarse
+- remus, remi (m.): remo [1BAC]
 
-- repulsus, -a, -um: rexeitado
+- renideo, renidere: sorrir [1BAC]
 
-- requiro, -ere, -isivi, -situm: preguntar, buscar
+- renovo, 1ª: renovar [1BAC]
 
-- res adversae: a adversidade
+- renuntio, -are, -avi, -atum: informar, comunicar [2BAC]
 
-- res, rei (f.): cousa, asunto
+- reparo, -are, -avi, -atum: renovar, restabelecer [2BAC]
 
-- resido, residere, resedi: sentarse
+- repello, -pellere, repuli, repulsum: rexeitar repente de repente, subitamente [1BAC]
 
-- resigno 1ª: quitar o selo, garantía
+- reperio, reperire, -peri, -pertum: descubrir, encontrar [1BAC]
 
-- resisto, resistere, restiti + dat.: resistir
+- repertus: ver reperio [1BAC]
 
-- resono, resonare, resonavi: resoar
+- repeto, repetere, -petivi, repetitum: pedir, solicitar, reclamar [1BAC]
 
-- resorbeo, resorbere: resorber, retirarse, retroceder
+- repleo, -es, -re, replevi, repletum: volver a encher, completar [1BAC]
 
-- respecto, respectare, repectavi: mirar a, esperar, contar con
+- repo, repsi, reptum: arrastrarse, reptar, serpear [1BAC]
 
-- respicio, respicere, respexi: mirar, mirar cara atrás, volverse
+- reporto: traer [4ESO]
 
-- respiro, -pirare, -iravi: tomar alento, repor forzas
+- reprehendo, -dis, -dere, -hendi, -hensum: reter, deter, agarrar [1BAC]
 
-- respondeo, respondere, respondi: responder
+- repsi: ver repo [1BAC]
 
-- responsum, responsi (n.): resposta
+- repto 1ª: reptar, arrastrarse [1BAC]
 
-- respublica, reipublicae (f.): a república, o estado
+- repudio, -diare, repudiatum: repudiar, divorciarse [1BAC]
 
-- restiti: ver resto
+- repulsus, -a, -um: rexeitado [1BAC]
 
-- restituo, restituere, restitui, restitutum: devolver, restituír
+- requiro, -ere, -isivi, -situm: preguntar, buscar [1BAC]
 
-- resto, -is, -ere, restiti, restitum: deterse, quedarse
+- res adversae: a adversidade [1BAC]
 
-- resumo, -is, -ere, -sumi, resumptum: recobrar
+- res, rei (f.): cousa, asunto [4ESO]
 
-- resumptus, -a, -um: recobrado ver resumo
+- resido, residere, resedi: sentarse [1BAC]
 
-- resurgo, -is, -ere, -rexi, -rectum: levantarse, resucitar
+- resigno 1ª: quitar o selo, garantía [1BAC]
 
-- resurrexi: ver resurgo
+- resisto, resistere, restiti + dat.: resistir [4ESO]
 
-- retentus, -a, -um: descansado, relaxado
+- resono, resonare, resonavi: resoar [1BAC]
 
-- retiarius, -ii: retiario, gladiador de circo
+- resorbeo, resorbere: resorber, retirarse, retroceder [1BAC]
 
-- retineo, retinere, retinui, retentum: reter, refrear
+- respecto, respectare, repectavi: mirar a, esperar, contar con [1BAC]
 
-- retraho, -his, -ere, -traxi, -tractum: retirar, apartar
+- respicio, respicere, respexi: mirar, mirar cara atrás, volverse [1BAC]
 
-- retraxi: ver retraho
+- respiro, -pirare, -iravi: tomar alento, repor forzas [1BAC]
 
-- retro: cara atrás
+- respondeo, respondere, respondi: responder [4ESO]
 
-- rettuli: ver refero
+- responsum, responsi (n.): resposta [1BAC]
 
-- reunido: ver committo
+- respublica, reipublicae (f.): a república, o estado [1BAC]
 
-- reus, rei (m.): acusado, reo
+- restiti: ver resto [1BAC]
+
+- restituo, restituere, restitui, restitutum: devolver, restituír [1BAC]
+
+- resto, -is, -ere, restiti, restitum: deterse, quedarse [1BAC]
+
+- resumo, -is, -ere, -sumi, resumptum: recobrar [1BAC]
+
+- resumptus, -a, -um: recobrado ver resumo [1BAC]
+
+- resurgo, -is, -ere, -rexi, -rectum: levantarse, resucitar [1BAC]
+
+- resurrexi: ver resurgo [1BAC]
+
+- rete, -is (n.): rede [2BAC]
+
+- retentus, -a, -um: descansado, relaxado [1BAC]
+
+- retiarius, -ii: retiario, gladiador de circo [1BAC]
+
+- retineo, retinere, retinui, retentum: reter, refrear [4ESO]
+
+- retraho, -his, -ere, -traxi, -tractum: retirar, apartar [4ESO]
+
+- retraxi: ver retraho [4ESO]
+
+- retro: cara atrás [1BAC]
+
+- rettuli: ver refero [1BAC]
+
+- reveho, -ere, -vexi, -vectum: levar de volta, traer [2BAC]
+
+- reverentia, -ae (f.): respecto [2BAC]
+
+- reunido: ver committo [1BAC]
+
+- reus, rei (m.): acusado, reo [1BAC]
   1. voti reus: obrigado ao cumprimento dunha promesa.
 
-- revenio, revenire, reveni: volver, regresar
+- revenio, revenire, reveni: volver, regresar [4ESO]
 
-- reversus, -a,: um ver revertor
+- reversus, -a,: um ver revertor [1BAC]
 
-- revertor, reverti, reversus sum: volver, regresar
+- revertor, reverti, reversus sum: volver, regresar [1BAC]
 
-- revoco, revocare, revocavi, revocatum: recuperar, facer volver
+- revoco, revocare, revocavi, revocatum: recuperar, facer volver [1BAC]
 
-- revomo, revomere, revomui: vomitar
+- revomo, revomere, revomui: vomitar [1BAC]
 
-- rex, regis (m.): rei
+- rex, regis (m.): rei [4ESO]
 
-- rexisse: ver rego
+- rexisse: ver rego [1BAC]
 
-- rhetor, rhetoris (m.): mestre de retórica, rétor
+- Rhenus, -i m.: Rin [4ESO]
 
-- rideo, ridere, risi: rir, sorrir
+- rhetor, rhetoris (m.): mestre de retórica, rétor [4ESO]
 
-- ridiculus, -a, -um: ridículo
+- Rhodanus, -i (m.): Ródano [2BAC]
 
-- rima, -ae: burato
+- Rhodus, -i (f.): Rodas [2BAC]
 
-- ripa, ripae (f.): beira, ribeira
+- rideo, ridere, risi: rir, sorrir [4ESO]
 
-- risi: ver rideo
+- ridiculus, -a, -um: ridículo [4ESO]
 
-- risus, risus (m.): riso
+- rigeo, -ere: estar ríxido, conxelado [2BAC]
 
-- rite: como é debido
+- rima, -ae: burato [1BAC]
 
-- rivus, rivi (m.): regueiro, río pequeno
+- ripa, ripae (f.): beira, ribeira [1BAC]
 
-- robustus, -ta, -tum: forte, robusto
+- risi: ver rideo [4ESO]
 
-- rogo, rogare, rogavi, rogatum: pedir, preguntar
+- risus, risus (m.): riso [1BAC]
 
-- rogus, rogi (m.): pira
+- rite: como é debido [1BAC]
 
-- Roma, Romae (f.): Roma xuramento
+- rivus, rivi (m.): regueiro, río pequeno [4ESO]
 
-- Romani, Romanorum, m. pl.: os romanos
+- robustus, -ta, -tum: forte, robusto [1BAC]
 
-- Romanus, Romana, Romanum: romano
+- rogo, rogare, rogavi, rogatum: pedir, preguntar [4ESO]
 
-- roncus, -a, -um: rouco
+- rogus, rogi (m.): pira [1BAC]
 
-- rosa, rosae: flor, rosa
+- Roma, Romae (f.): Roma xuramento [4ESO]
 
-- rostrum, rostri (n.): esporón, uña
+- Romani, Romanorum, m. pl.: os romanos [1BAC]
 
-- rota, -ae: roda, roda de carro
+- Romanus, Romana, Romanum: romano [4ESO]
 
-- rubeo, rubere: estar roxo
+- Romulus, -i (m.): Rómulo [2BAC]
 
-- Rubria, -ae: Rubria (nome de muller)
+- roncus, -a, -um: rouco [1BAC]
 
-- rudens, rudentis: amarra, cable de barco
+- rosa, rosae: flor, rosa [4ESO]
 
-- Rufus, Rufi: Rufo
+- Rostra, -orum (n. pl.): Rostros (tribuna do foro) [2BAC]
 
-- ruina, ruinae (f.): ruína, desgracia
+- rostratus, -a, -um: provisto de esporón [2BAC]
 
-- rumor, rumoris (m.): rumor
+- rostrum, rostri (n.): esporón, uña [1BAC]
 
-- rumores, rumorum, m. pl.: rumores
+- rota, -ae: roda, roda de carro [1BAC]
 
-- rumpo, rumpere, rupi, ruptum: romper, rebentar, quebrantar
+- rubeo, rubere: estar roxo [1BAC]
 
-- ruo, ruere, rui: precipitarse, derrubarse
+- ruber, -bra, -brum: vermello; mare Rubrum: mar Vermello [2BAC]
 
-- rupes, rupis. f.: rocha, pena
+- Rubico, -onis m.: Rubicón [4ESO]
 
-- Ruphila, Ruphilae: Rufila
+- Rubria, -ae: Rubria (nome de muller) [1BAC]
 
-- ruri (locativo): no campo
+- rudens, rudentis: amarra, cable de barco [4ESO]
 
-- rursus: de novo, outra vez
+- Rufinus, -i (m.): Rufino [2BAC]
 
-- rus, ruris (n.): campo
+- Rufus, Rufi: Rufo [4ESO]
 
-- rusticus, rustica, rusticum: rústico, rural, de campo
+- ruina, ruinae (f.): ruína, desgracia [1BAC]
+
+- rumor, rumoris (m.): rumor [1BAC]
+
+- rumores, rumorum, m. pl.: rumores [1BAC]
+
+- rumpo, rumpere, rupi, ruptum: romper, rebentar, quebrantar [1BAC]
+
+- ruo, ruere, rui: precipitarse, derrubarse [4ESO]
+
+- rupes, rupis. f.: rocha, pena [1BAC]
+
+- Ruphila, Ruphilae: Rufila [1BAC]
+
+- ruri (locativo): no campo [1BAC]
+
+- rursus: de novo, outra vez [4ESO]
+
+- rus, ruris (n.): campo [1BAC]
+
+- rusticus, rustica, rusticum: rústico, rural, de campo [4ESO]
 
 ## S
 
-- Sabidius, Sabidii: Sabidio (nome propio)
+- Sabidius, Sabidii: Sabidio (nome propio) [1BAC]
 
-- Sabinus, Sabini (m.): sabino
+- Sabini, -orum (m. pl.): sabinos; Sabinus: Sabino [2BAC]
 
-- saccarius, -ii: de saco; descargador de sacos
+- Sabinus, Sabini (m.): sabino [1BAC]
 
-- saccus, -i: saco
+- saccarius, -ii: de saco; descargador de sacos [1BAC]
 
-- sacer, sacra, sacrum: sagrado
+- saccus, -i: saco [4ESO]
 
-- sacerdos, sacerdotis (m.): sacerdote
+- sacer, sacra, sacrum: sagrado [4ESO]
 
-- sacerdotium, sacerdotii: sacerdocio
+- sacerdos, sacerdotis (m.): sacerdote [4ESO]
 
-- sacramentum, sacramenti (n.): xuramento
+- sacerdotium, sacerdotii: sacerdocio [1BAC]
+
+- sacra, -orum (n. pl.): ritos, cerimonias sagradas [2BAC]
+
+- sacramentum, sacramenti (n.): xuramento [1BAC]
   1. sacramentum dicere: prestar
 
-- sacrificium, sacrificii (n.): sacrificio
+- sacrificium, sacrificii (n.): sacrificio [4ESO]
 
-- sacrifico, -ficare, -ficavi, -ficatum: sacrificar
+- sacrifico, -ficare, -ficavi, -ficatum: sacrificar [1BAC]
 
-- sacrificus, -a, -um: sacrificador, o oferente
+- sacrificus, -a, -um: sacrificador, o oferente [1BAC]
 
-- saepe: frecuentemente, a miúdo
+- saepe: frecuentemente, a miúdo [4ESO]
 
-- saepissime: moitísimas veces
+- saepissime: moitísimas veces [1BAC]
 
-- saevio, saevire, saevii: estar furioso, estar tolo
+- saevio, saevire, saevii: estar furioso, estar tolo [4ESO]
 
-- saevus, saeva, saevum: cruel, salvaxe, furioso
+- saevitia, -ae (f.): crueldade [2BAC]
 
-- sagitta, sagittae (f.): frecha
+- saevus, saeva, saevum: cruel, salvaxe, furioso [1BAC]
 
-- saír con forza, Erylus, -i: Erilo (nome propio)
+- sagitta, sagittae (f.): frecha [1BAC]
 
-- sal, salis: sal; chiste, agudeza
+- Saguntum, -i (n.): Sagunto; Saguntini: saguntinos [2BAC]
 
-- salio, salis, salire, salui, saltum: saltar, bailar
+- saír con forza, Erylus, -i: Erilo (nome propio) [1BAC]
 
-- salsus, salsa, salsum: salgado
+- sal, salis: sal; chiste, agudeza [1BAC]
 
-- saltatrix, saltatricis (f.): bailarina
+- Salaria (via), -ae (f.): vía Salaria [2BAC]
 
-- salto 1ª: bailar, dar saltos
+- Salassi, -orum (m. pl.): salasos [2BAC]
 
-- salubris, salubre: cómodo, san
+- Salinator, -oris (m.): Salinátor [2BAC]
 
-- salus, salutis (f.): salvación, saúde, saúdo
+- salio, salis, salire, salui, saltum: saltar, bailar [4ESO]
 
-- salutatio, -ionis (f.): saúdo, visita
+- salsus, salsa, salsum: salgado [1BAC]
 
-- saluto, salutare, salutavi, salutatum: saudar salve!- ¡ola!
+- saltatrix, saltatricis (f.): bailarina [1BAC]
 
-- salvete!: ¡ola!
+- salto 1ª: bailar, dar saltos [4ESO]
 
-- Salvius, Salvii: Salvio
+- saltus, -us (m.): souto, bosque [2BAC]
 
-- sane: sen dúbida
+- salubris, salubre: cómodo, san [1BAC]
 
-- sanguis, sanguinis (m.): o sangue
+- salve! / salvete!: ola! (a unha persoa / a varias) [4ESO]
 
-- sano 1ª: sandar, curar
+- salus, salutis (f.): salvación, saúde, saúdo [1BAC]
 
-- sanus, sana, sanum: san, salvo
+- salutatio, -ionis (f.): saúdo, visita [1BAC]
 
-- sapiens, xen. sapientis: sabio, prudente sapienter -sabiamente, con sabedoría
+- saluto, salutare, salutavi, salutatum: saudar salve!- ¡ola! [4ESO]
 
-- sarcina, -ae: carga, fardo, maleta
+- salvete!: ¡ola! [1BAC]
 
-- satis: bastante, dabondo
+- Salvius, Salvii: Salvio [1BAC]
+
+- salvus, -a, -um: salvo, intacto [2BAC]
+
+- Samnites, -ium (m. pl.): samnitas [2BAC]
+
+- Samus, -i (f.): Samos [2BAC]
+
+- sane: sen dúbida [1BAC]
+
+- sanguis, sanguinis (m.): o sangue [4ESO]
+
+- sano 1ª: sandar, curar [4ESO]
+
+- sanus, sana, sanum: san, salvo [1BAC]
+
+- sapiens, xen. sapientis: sabio, prudente sapienter -sabiamente, con sabedoría [1BAC]
+
+- sarcina, -ae: carga, fardo, maleta [1BAC]
+
+- Sardi, -orum (m. pl.): sardos; Sardinia: Cerdeña [2BAC]
+
+- Sardinia, -ae f.: Cerdeña [4ESO]
+
+- Sarmatae, -arum (m. pl.): sármatas; Sarmatia: Sarmacia [2BAC]
+
+- satis: bastante, dabondo [4ESO]
   1. satis constat: está suficientemente probado
 
-- satis constat: está ben probado
+- satis constat: está ben probado [1BAC]
 
-- saxum, saxi (n.): rocha, pedra
+- sator, -oris (m.): pai, creador [2BAC]
 
-- scaena, scaenae: escena, escenario
+- saucio, -are, -avi, -atum: ferir [2BAC]
 
-- scala, scalae: escaleira, escala
+- Sauromatae, -arum (m. pl.): sauromatas [2BAC]
 
-- scapha, scaphae (f.): barca, esquife
+- saxum, saxi (n.): rocha, pedra [1BAC]
 
-- Sceledrus, -i: Esceledro (nome propio)
+- scaena, scaenae: escena, escenario [4ESO]
 
-- scelestus, -lesta, scelestum: malvado, criminal
+- scala, scalae: escaleira, escala [1BAC]
 
-- scelus, sceleris (n.): crime
+- scapha, scaphae (f.): barca, esquife [1BAC]
 
-- sceptrum, -i: cetro, bastón de mando
+- Sceledrus, -i: Esceledro (nome propio) [1BAC]
 
-- scidi: ver scindo
+- sceleratus, -a, -um: criminal, malvado [2BAC]
 
-- scilicet: está claro, é evidente
+- scelestus, -lesta, scelestum: malvado, criminal [1BAC]
 
-- scindo, scindere, scidi, scissum: resgar, cortar
+- scelus, sceleris (n.): crime [1BAC]
 
-- scio, scire, scivi, scitum: saber
+- sceptrum, -i: cetro, bastón de mando [1BAC]
 
-- Scipio, Scipionis: Escipión
+- schola, -ae f.: escola [4ESO]
 
-- scissus: ver scindo
+- scidi: ver scindo [4ESO]
 
-- scopa, -ae (f.): vasoira
+- scientia, -ae (f.): coñecemento, ciencia [2BAC]
 
-- scopulus, scopuli (m.): escollo, rocha
+- scilicet: está claro, é evidente [1BAC]
 
-- Scorpio -ionis: Escorpión (signo do zodíaco)
+- scindo, scindere, scidi, scissum: resgar, cortar [4ESO]
 
-- scribo, -is, ere, scripsi, scriptum: escribir
+- scio, scire, scivi, scitum: saber [4ESO]
 
-- scripsi: ver scribo
+- Scipio, Scipionis: Escipión [1BAC]
 
-- scriptor, -oris: escritor
+- scissus: ver scindo [4ESO]
 
-- scriptus, -a, -um: escrito
+- scopa, -ae (f.): vasoira [1BAC]
 
-- sculpo, -is, -ere, sculpsi, sculptum: esculpir, tallar
+- scopae, -arum f.: vasoira [4ESO]
 
-- sculptus, sculpta, sculptum: esculpido
+- scopulus, scopuli (m.): escollo, rocha [1BAC]
 
-- scurrilis, scurrile: bufón, pallaso
+- Scorpio -ionis: Escorpión (signo do zodíaco) [4ESO]
 
-- se invito: contra a súa vontade
+- scribo, -is, ere, scripsi, scriptum: escribir [4ESO]
 
-- se(se): a si, a el, a ela
+- Scribonia, -ae f.: Escribonia [4ESO]
 
-- seco, secare, secui, sectum: cortar
+- scripsi: ver scribo [4ESO]
 
-- secretus, secreta, secretum: secreto, oculto
+- scriptor, -oris: escritor [4ESO]
 
-- sector, sectari, sectatus sum: seguir, perseguir, correr tras
+- scriptus, -a, -um: escrito [1BAC]
 
-- secui: ver seco
+- sculpo, -is, -ere, sculpsi, sculptum: esculpir, tallar [1BAC]
 
-- secum: consigo
+- sculptus, sculpta, sculptum: esculpido [1BAC]
 
-- secum: ver se
+- scurrilis, scurrile: bufón, pallaso [1BAC]
 
-- secundus, secunda, secundum: segundo, favorable
+- Scythae, -arum (m. pl.): escitas [2BAC]
 
-- securitas, securitatis (f.): tranquilidade, serenidade
+- se invito: contra a súa vontade [1BAC]
 
-- securus, secura, securum: seguro, sen preocupación
+- se(se): a si, a el, a ela [1BAC]
 
-- secus, securis: macheta, machado
+- seco, secare, secui, sectum: cortar [4ESO]
+
+- secretus, secreta, secretum: secreto, oculto [1BAC]
+
+- sectio, -onis (f.): poxa, subasta [2BAC]
+
+- sector, sectari, sectatus sum: seguir, perseguir, correr tras [1BAC]
+
+- secui: ver seco [4ESO]
+
+- secum: consigo [1BAC]
+
+- secum: ver se [1BAC]
+
+- Secundus, -i (m.): Segundo [2BAC]
+
+- secundus, secunda, secundum: segundo, favorable [4ESO]
+
+- securitas, securitatis (f.): tranquilidade, serenidade [1BAC]
+
+- securus, secura, securum: seguro, sen preocupación [1BAC]
+
+- secus, securis: macheta, machado [1BAC]
   1. secus adverbio: de outro xeito, de outro modo
 
-- secuti: ver sequor
+- secuti: ver sequor [1BAC]
 
-- secutus: ver sequor
+- secutus: ver sequor [1BAC]
 
-- sed: pero, senón
+- sed: pero, senón [4ESO]
 
-- sedecim: dezaseis
+- sedecim: dezaseis [1BAC]
 
-- sedeo, sedere, sedi, sessum: estar sentado
+- sedeo, sedere, sedi, sessum: estar sentado [4ESO]
 
-- sedes, sedis (f.): asento
+- sedes, sedis (f.): asento [1BAC]
 
-- seditio, seditionis: sedición
+- seditio, seditionis: sedición [1BAC]
 
-- sedo, 1ª: calmar
+- sedo, 1ª: calmar [1BAC]
 
-- seges, segetis: sega
+- seges, segetis: sega [4ESO]
 
-- segnis, segne: indolente
+- segnis, segne: indolente [1BAC]
 
-- seiunctus, -ta, -tum: separado, desunido
+- seiunctus, -ta, -tum: separado, desunido [1BAC]
 
-- sella, sellae (f.): cadeira
+- Seleucia, -ae (f.): Seleucia [2BAC]
 
-- semel: unha vez, unha soa vez
+- sella, sellae (f.): cadeira [4ESO]
 
-- semiruptus, -a, -um: medio roto
+- semel: unha vez, unha soa vez [1BAC]
 
-- semper: sempre
+- semibarbarus, -a, -um: medio bárbaro [2BAC]
 
-- Sempronius, -ii: Sempronio (nome propio)
+- semiruptus, -a, -um: medio roto [1BAC]
 
-- senator, senatoris (m.): senador
+- semirutus, -a, -um: medio derrubado [4ESO]
 
-- senatus, senatus: o senado
+- semper: sempre [4ESO]
 
-- Seneca, Senecae: Séneca
+- Sempronius, -ii: Sempronio (nome propio) [1BAC]
 
-- senectus, senectutis: vellez
+- Sena, -ae (f.): Sena (Galica) [2BAC]
 
-- senex, senis (m.): vello, ancián
+- senator, senatoris (m.): senador [4ESO]
 
-- senilis, senile: senil, de ancián
+- senatus, senatus: o senado [1BAC]
 
-- senior, senius: maior, de máis idade
+- Seneca, Senecae: Séneca [1BAC]
 
-- senis: ver senex
+- senectus, senectutis: vellez [1BAC]
 
-- sensi: ver sentio
+- senex, senis (m.): vello, ancián [4ESO]
 
-- sensus, sensus (m.): sentido
+- senilis, senile: senil, de ancián [1BAC]
 
-- sententia, sententiae (f.): sentencia, opinión
+- senior, senius: maior, de máis idade [1BAC]
 
-- sentio, sentire, sensi, sensum: sentir, notar
+- senis: ver senex [4ESO]
 
-- sepelio, sepelire, sepelivi, sepultum: sepultar
+- sensi: ver sentio [4ESO]
 
-- septem: sete
+- sensus, sensus (m.): sentido [1BAC]
 
-- septendecim: dezasete
+- sententia, sententiae (f.): sentencia, opinión [4ESO]
 
-- septimus, septima, septimums: sétimo
+- sentio, sentire, sensi, sensum: sentir, notar [4ESO]
 
-- septingenti, septingentae, septingenta: setecentos
+- Sentius, -ii (m.): Sencio [2BAC]
 
-- septuaginta: setenta que segue
+- sepelio, sepelire, sepelivi, sepultum: sepultar [1BAC]
 
-- sepulcrum, sepulcri (n.): sepulcro
+- septem: sete [4ESO]
 
-- sepultura, sepulturae (f.): sepultura
+- September, -bris, -bre: de setembro [2BAC]
 
-- sepultus, sepulti (m.): o sepultado
+- septendecim: dezasete [1BAC]
 
-- sequens, xen. sequentis: seguinte, o
+- Septimius, -ii (m.): Septimio [2BAC]
 
-- sequi: ver sequor
+- septimus, septima, septimums: sétimo [1BAC]
 
-- sequor, sequi, secutus sum: seguir, ir detrás
+- septingentesimus, -a, -um: septinxentésimo [2BAC]
 
-- Serapis, Serapidis: Serapis, deusa exipcia
+- septingenti, septingentae, septingenta: setecentos [1BAC]
 
-- serenus, serena, serenum: tranquilo
+- septuagesimus, -a, -um: septuaxésimo; anno septuagesimo nono: no ano 79 [4ESO]
 
-- seric-us, -a, -um: de seda
+- septuaginta: setenta que segue [4ESO]
 
-- sermo, sermonis (m.): conversación, coloquio
+- sepulcrum, sepulcri (n.): sepulcro [4ESO]
 
-- sero: tarde, despois de largo tempo
+- sepultura, sepulturae (f.): sepultura [1BAC]
 
-- serpens, serpentis: serpe, cobra, réptil
+- sepultus, sepulti (m.): o sepultado [1BAC]
 
-- serva, -ae: escrava, criada
+- Sequani, -orum (m. pl.): sécuanos [2BAC]
 
-- Servianus, -a, -um: serviano, de Servio
+- sequens, xen. sequentis: seguinte, o [1BAC]
 
-- servio, servire, servivi + dat.: servir (como escravo)
+- sequi: ver sequor [1BAC]
 
-- servitus, -utis: escravitude, servidume
+- sequor, sequi, secutus sum: seguir, ir detrás [1BAC]
 
-- servo, servare, servavi, servatum: salvar, gardar
+- Serapis, Serapidis: Serapis, deusa exipcia [4ESO]
 
-- servus, servi (m.): escravo
+- Serapium, -ii (n.): Serapeo (templo de Serapis) [2BAC]
 
-- sescenti, sescentae, sescenta: seiscentos
+- serenus, serena, serenum: tranquilo [1BAC]
 
-- sese: = se
+- Sergius, -ii (m.): Serxio [2BAC]
 
-- sestertius, sestertii (m.): sestercio
+- seric-us, -a, -um: de seda [1BAC]
 
-- Setinus, Setina, Setinum: setino, de Setia
+- sericus, -a, -um: de seda [4ESO]
 
-- severe: severamente, gravemente
+- sermo, sermonis (m.): conversación, coloquio [4ESO]
 
-- severitas, severitatis (f.): severidade, seriedade
+- sero: tarde, despois de largo tempo [1BAC]
 
-- severus, severa, severum: severo, serio
+- serpens, serpentis: serpe, cobra, réptil [1BAC]
 
-- sex: seis
+- serva, -ae: escrava, criada [1BAC]
 
-- sexaginta: sesenta
+- Servianus, -a, -um: serviano, de Servio [1BAC]
 
-- sextus, sexta, sextum: sexto
+- Servilius, -ii (m.): Servilio [2BAC]
 
-- si: se
+- servio, servire, servivi + dat.: servir (como escravo) [1BAC]
+
+- servitium, -ii (n.): escravitude [2BAC]
+
+- servitus, -utis: escravitude, servidume [1BAC]
+
+- Servius, -ii (m.): Servio [2BAC]
+
+- servo, servare, servavi, servatum: salvar, gardar [4ESO]
+
+- servus, servi (m.): escravo [4ESO]
+
+- sescentesimus (sexcentesimus), -a, -um: sexcentésimo [2BAC]
+
+- sescenti, sescentae, sescenta: seiscentos [1BAC]
+
+- sese: = se [1BAC]
+
+- sestertius, sestertii (m.): sestercio [4ESO]
+
+- Setinus, Setina, Setinum: setino, de Setia [1BAC]
+
+- severe: severamente, gravemente [1BAC]
+
+- severitas, severitatis (f.): severidade, seriedade [1BAC]
+
+- Severus, -i (m.): Severo [2BAC]
+
+- severus, severa, severum: severo, serio [1BAC]
+
+- sex: seis [4ESO]
+
+- sexagenarius, -a, -um: sesentón; maior sexagenario: de máis de sesenta anos [2BAC]
+
+- sexagesimus, -a, -um: sesaxésimo [2BAC]
+
+- sexaginta: sesenta [4ESO]
+
+- Sextus, -i m.: Sexto [4ESO]
+
+- sextus, sexta, sextum: sexto [1BAC]
+
+- si: se [4ESO]
   1. si quid: se algo (SI ali-QUID)
   2. si quis: se algún, se alguén (SI ali-quis)
 
-- sibi: ver se
+- sibi: ver se [1BAC]
 
-- sibi reddi: volver ao seu san xuízo
+- sibi reddi: volver ao seu san xuízo [1BAC]
 
-- sibilo, 1ª: asubiar
+- sibilo, 1ª: asubiar [1BAC]
 
-- sic: así, desta maneira
+- sic: así, desta maneira [1BAC]
 
-- sicco 1ª: secar
+- sicco 1ª: secar [1BAC]
 
-- siccus, sicca, siccum: seco
+- siccus, sicca, siccum: seco [1BAC]
 
-- sicut: como
+- Sicilia, -ae f.: Sicilia [4ESO]
 
-- sidus, sideris (n.): astro, estrela
+- sicut: como [4ESO]
 
-- signator, -oris: signatario, fiador
+- sidus, sideris (n.): astro, estrela [1BAC]
 
-- signatus, -ta, -tum: sinalado, selado
+- signator, -oris: signatario, fiador [1BAC]
 
-- signo: sinalar
+- signatus, -ta, -tum: sinalado, selado [1BAC]
 
-- signum, signi (n.): selo, sinatura, sinal
+- signo: sinalar [1BAC]
 
-- Silanus, -ni: Silano
+- signum, signi (n.): selo, sinatura, sinal [4ESO]
 
-- silentium, silentii (n.): silencio
+- Silanus, -ni: Silano [4ESO]
 
-- sileo, silere, silui: calar, permanecer en silencio
+- silentium, silentii (n.): silencio [4ESO]
 
-- silva, silvae (f.): bosque
+- sileo, silere, silui: calar, permanecer en silencio [1BAC]
 
-- sim: ver sum similis, simile + dat. semellante
+- silva, silvae (f.): bosque [4ESO]
 
-- simul: ao mesmo tempo
+- sim: ver sum similis, simile + dat. semellante [4ESO]
 
-- simulac (atque): ao mesmo tempo que, en canto
+- similis, -e: semellante, parecido [2BAC]
 
-- simulatio, simulationis (f.): finximento, simulación
+- simius, -ii (m.): mono [2BAC]
 
-- simulo, simulare, simulavi, simulatum: finxir
+- simul: ao mesmo tempo [4ESO]
 
-- simulque: e o mesmo tempo
+- simulac (atque): ao mesmo tempo que, en canto [4ESO]
 
-- sine + abl.: sen
+- simulacrum, -i (n.): imaxe, reflexo [2BAC]
 
-- sino, sinere, sivi, situm: permitir, deixar
+- simulatio, simulationis (f.): finximento, simulación [1BAC]
 
-- sipo, siponis (m.): bomba contraincendios
+- simulo, simulare, simulavi, simulatum: finxir [1BAC]
 
-- sis: = si vis siste imperat. sisto sisto, -is, -ere, stit, statum -colocar, pór, establecerse
+- simulque: e o mesmo tempo [1BAC]
 
-- sitio, sitire, sitivi: ter sede, ter ganas de beber
+- sine + abl.: sen [4ESO]
 
-- sitis, sitis (f.): sede
+- singularis, -e: singular; singulare certamen: combate individual [2BAC]
 
-- situs, sita, situm: situado, sito
+- singuli, -ae, -a: cadanseu, un cada un [2BAC]
 
-- socia, -ae: socia, compañeira
+- sinister, -tra, -trum: esquerdo [2BAC]
 
-- socius, socii (m.): socio, compañeiro
+- sino, sinere, sivi, situm: permitir, deixar [1BAC]
 
-- sol, solis (m.): sol, día
+- sinus, -us (m.): seo, colo [2BAC]
 
-- solacium, -ii: solaz, descanso
+- sipo, siponis (m.): bomba contraincendios [1BAC]
 
-- soleo, solere, solitus sum (semidep.): adoitar, ter por costume
+- Sipylus, -i (m.): Sípilo (monte) [2BAC]
 
-- solitudo, solitudinis (f.): lugar solitario, páramo
+- sis: = si vis siste imperat. sisto sisto, -is, -ere, stit, statum -colocar, pór, establecerse [4ESO]
 
-- solitus, solita, solitum: habitual, usual
+- sitio, sitire, sitivi: ter sede, ter ganas de beber [1BAC]
 
-- sollemnis, e: solemne
+- sitis, sitis (f.): sede [1BAC]
 
-- sollemniter: solemnemente
+- situs, sita, situm: situado, sito [4ESO]
 
-- sollicitudo, -udinis: preocupación, inquietude, angustia
+- socer, -eri (m.): sogro [2BAC]
 
-- sollicitus, -cita, sollicitum: preocupado, inquieto, angustiado
+- socia, -ae: socia, compañeira [1BAC]
 
-- solus, sola, solum: so
+- societas, -atis (f.): sociedade, alianza [2BAC]
 
-- solutus, -a, -um: solto, desatado, libre
+- socius, socii (m.): socio, compañeiro [1BAC]
 
-- solvo, solvere, solvi, solutum: desatar; afrouxar
+- socordia, -ae (f.): indolencia, estupidez [2BAC]
 
-- somnium, -ii: soño
+- sol, solis (m.): sol, día [1BAC]
 
-- somnus, somni (m.): sono
+- solacium, -ii: solaz, descanso [1BAC]
 
-- sonitus, sonitus (m.): son, ruído
+- Solentinus, -i (m.): Solentino (rei) [2BAC]
 
-- sono, sonare, sonui: soar
+- soleo, solere, solitus sum (semidep.): adoitar, ter por costume [4ESO]
 
-- sordidus, sordida, sordidum: sucio, feo
+- solitudo, solitudinis (f.): lugar solitario, páramo [1BAC]
 
-- soror, sororis (f.): irmá
+- solitus, solita, solitum: habitual, usual [1BAC]
 
-- sors, sortis (f.): fado, azar, destino
+- sollemnis, e: solemne [1BAC]
 
-- spargo, -gere, sparsi, sparsus: espallar, propagar
+- sollemniter: solemnemente [1BAC]
 
-- Sparsus, -i: Esparso (nome propio)
+- sollicito, -are, -avi, -atum: tentar, incitar, subornar [2BAC]
 
-- sparsus, -a, -um: ver spargo
+- sollicitudo, -udinis: preocupación, inquietude, angustia [1BAC]
 
-- spatiosus, spatiosa, spatiosum: enorme
+- sollicitus, -cita, sollicitum: preocupado, inquieto, angustiado [1BAC]
 
-- spatium, spatii (n.): espacio, distancia
+- solum: só, soamente; non solum… sed etiam: non só… senón tamén [4ESO]
 
-- spe: ver spes
+- solum, -i (n.): solo, terra [2BAC]
 
-- species, speciei (f.): aparencia, aspecto
+- solus, sola, solum: so [4ESO]
 
-- speciosus, -a, -um: fermoso, brillante, bonito
+- solutus, -a, -um: solto, desatado, libre [1BAC]
 
-- spectaculum, spectaculi (n.): espectáculo
+- solvo, solvere, solvi, solutum: desatar; afrouxar [4ESO]
 
-- spectator, spectatoris: espectador, observador
+- somnium, -ii: soño [4ESO]
 
-- specto, spectare, spectavi, spectatum: mirar, ver
+- somnus, somni (m.): sono [1BAC]
 
-- specus, -us (f.): cova, caverna
+- sonitus, sonitus (m.): son, ruído [4ESO]
 
-- sperno, -nere, sprevi, spretum: desprezar, desdeñar
+- sono, sonare, sonui: soar [4ESO]
 
-- spero, sperare, speravi: esperar
+- sonus, -i m.: son, ruído [4ESO]
 
-- spes, spei (f.): esperanza
+- sordidus, sordida, sordidum: sucio, feo [4ESO]
 
-- spina, -ae: espiña, pincho
+- soror, sororis (f.): irmá [4ESO]
 
-- spiritus, -i: espírito
+- sors, sortis (f.): fado, azar, destino [1BAC]
 
-- splendidus, -da, -dum: espléndido
+- spargo, -gere, sparsi, sparsus: espallar, propagar [4ESO]
 
-- spolio, spoliare, spoliavi, spoliatum: despoxar, privar
+- Sparsus, -i: Esparso (nome propio) [1BAC]
 
-- spongia, -ae: esponxa, pedra pómez
+- sparsus, -a, -um: ver spargo [4ESO]
 
-- sportula -ae: cestiña, pequena
+- Spartacus, -i m.: Espártaco [4ESO]
 
-- spumo, spumare, spumavi: espumar, botar espuma
+- spatiosus, spatiosa, spatiosum: enorme [1BAC]
 
-- spurius, -a, -um: espurio, bastardo, ilexítimo
+- spatium, spatii (n.): espacio, distancia [1BAC]
 
-- squalidus. -da, -dum: escuálido, áspero, rugoso
+- spe: ver spes [1BAC]
 
-- stabam: ver sto
+- species, speciei (f.): aparencia, aspecto [1BAC]
 
-- statim: inmediatamente
+- speciosus, -a, -um: fermoso, brillante, bonito [1BAC]
 
-- statio, stationis (f.): posto, posto de garda
+- spectaculum, spectaculi (n.): espectáculo [4ESO]
 
-- statua, statuae (f.): estatua
+- spectator, spectatoris: espectador, observador [4ESO]
 
-- statura, -ae: estatura, grandeza
+- specto, spectare, spectavi, spectatum: mirar, ver [4ESO]
 
-- status, -us: estado, situación
+- speculum, -i (n.): espello [2BAC]
 
-- stella, stellae: estrela, astro
+- specus, -us (f.): cova, caverna [1BAC]
 
-- sterno, -nere, stravi, stratum: derrubar, abater
+- sperno, -nere, sprevi, spretum: desprezar, desdeñar [1BAC]
 
-- steti: ver sto
+- spero, sperare, speravi: esperar [1BAC]
 
-- stilus, stili (m.): estilete, punzón
+- spes, spei (f.): esperanza [1BAC]
 
-- stiva, stivae (f.): barbeito
+- spina, -ae: espiña, pincho [4ESO]
 
-- sto, stare, steti: estar (de pé), estar ancorado
+- spiritus, -i: espírito [1BAC]
 
-- stoicus, -a, -um: estoico
+- splendidus, -da, -dum: espléndido [4ESO]
 
-- stola, stolae (f.): estola (vestido de muller)
+- spolio, spoliare, spoliavi, spoliatum: despoxar, privar [1BAC]
 
-- stratus, -ta, -tum: tirado, prostrado
+- spolium, -ii (n.): despoxo; (pl.) botín [2BAC]
 
-- strenue: con ansia, de firme
+- spondeo, -ere, spopondi, sponsum: prometer solemnemente [2BAC]
 
-- strepitus, strepitus (m.): ruído, estrépito
+- spongia, -ae: esponxa, pedra pómez [4ESO]
 
-- Strictio, -ionis: Estrictión (nome propio)
+- sponte (abl.): voluntariamente; sponte sua: por vontade propia [2BAC]
 
-- strigilis, -ilis: rascón, almofada para rascarse despois do baño
+- sportula -ae: cestiña, pequena [1BAC]
 
-- stringo, stringere, strinxi, strictum: desenvaiñar
+- spumo, spumare, spumavi: espumar, botar espuma [1BAC]
 
-- studeo, studere, studui: afanarse, dedicarse, estudiar
+- spurius, -a, -um: espurio, bastardo, ilexítimo [1BAC]
 
-- studium, studii (n.): afán, entusiasmo; estudio
+- squalidus. -da, -dum: escuálido, áspero, rugoso [1BAC]
 
-- stultitia, stultitiae: bobada, necidade
+- stabam: ver sto [4ESO]
 
-- stultus, stulta, stultum: necio, parvo, idiota
+- stadium, -ii (n.): estadio [2BAC]
 
-- suadeo, suadere, suasi + dat.: aconsellar, suxerir
+- statim: inmediatamente [4ESO]
 
-- suavis, suave: doce
+- statio, stationis (f.): posto, posto de garda [1BAC]
 
-- suaviter: docemente
+- statua, statuae (f.): estatua [4ESO]
 
-- sub + abl.: debaixo de esporta, cabaz
+- statura, -ae: estatura, grandeza [1BAC]
 
-- sub + ac.: debaixo de, no interior de
+- status, -us: estado, situación [1BAC]
 
-- subduco, -cis, -ere, -uxi, ctum: levantar, subir, sacar, quitar
+- stella, stellae: estrela, astro [1BAC]
 
-- subeo, subire, subii: aproximarse, subir, encargarse de
+- stercus, -oris (n.): esterco, excremento [2BAC]
 
-- subinde: sen interrupción, con frecuencia.
+- sterilis, -e: estéril, sen froito [2BAC]
 
-- subito: de repente
+- sterno, -nere, stravi, stratum: derrubar, abater [1BAC]
 
-- subitus, subita, subitum: repentino
+- steti: ver sto [4ESO]
+
+- stilus, stili (m.): estilete, punzón [4ESO]
+
+- stipendiarius, -a, -um: tributario [2BAC]
+
+- stipendium, -ii (n.): soldo; servizo militar [2BAC]
+
+- stiva, stivae (f.): barbeito [1BAC]
+
+- sto, stare, steti: estar (de pé), estar ancorado [4ESO]
+
+- stoicus, -a, -um: estoico [1BAC]
+
+- stola, stolae (f.): estola (vestido de muller) [4ESO]
+
+- strangulo, -are, -avi, -atum: estrangular [2BAC]
+
+- stratus, -ta, -tum: tirado, prostrado [1BAC]
+
+- strenue: con ansia, de firme [1BAC]
+
+- strenuus, -a, -um: activo, enérxico, valente; strenue: con valor [2BAC]
+
+- strepitus, strepitus (m.): ruído, estrépito [1BAC]
+
+- Strictio, -ionis: Estrictión (nome propio) [1BAC]
+
+- strigilis, -ilis: rascón, almofada para rascarse despois do baño [1BAC]
+
+- stringo, stringere, strinxi, strictum: desenvaiñar [1BAC]
+
+- studeo, studere, studui: afanarse, dedicarse, estudiar [4ESO]
+
+- studiosus, -a, -um: afanoso; studiosissime: con grande afán [2BAC]
+
+- studium, studii (n.): afán, entusiasmo; estudio [1BAC]
+
+- stultitia, stultitiae: bobada, necidade [1BAC]
+
+- stultus, stulta, stultum: necio, parvo, idiota [4ESO]
+
+- stupro, -are, -avi, -atum: violar, deshonrar [2BAC]
+
+- stuprum, -i (n.): violación, estupro; relación ilícita [2BAC]
+
+- suadeo, suadere, suasi + dat.: aconsellar, suxerir [1BAC]
+
+- suavis, suave: doce [1BAC]
+
+- suaviter: docemente [1BAC]
+
+- sub + abl.: debaixo de esporta, cabaz [4ESO]
+
+- sub + ac.: debaixo de, no interior de [1BAC]
+
+- subduco, -cis, -ere, -uxi, ctum: levantar, subir, sacar, quitar [1BAC]
+
+- subeo, subire, subii: aproximarse, subir, encargarse de [1BAC]
+
+- subicio, -ere, -ieci, -iectum: pór debaixo [2BAC]
+
+- subigo, -ere, -egi, -actum: someter [2BAC]
+
+- subinde: sen interrupción, con frecuencia. [1BAC]
+
+- subito: de repente [4ESO]
+
+- subitus, subita, subitum: repentino [1BAC]
   1. in rem subitam: para unha situación de emerxencia
 
-- sublatus: ver suffero
+- subiugo, -are, -avi, -atum: subxugar, someter [2BAC]
 
-- sublevo, sublevare, sublevavi, sublevatum: quitar, mitigar
+- sublatus: ver suffero [1BAC]
 
-- subrideo, subridere, subrisi: sorrir
+- sublevo, sublevare, sublevavi, sublevatum: quitar, mitigar [1BAC]
 
-- subscribo, -is, -ere, -psi, -ptum: firmar, poñer inscrición
+- subrideo, subridere, subrisi: sorrir [1BAC]
 
-- subsellium, subsell-ii (n.): banquiño
+- subripio, -ere, -ripui, -reptum: roubar, subtraer [2BAC]
 
-- subsisto, subsistere, substiti: deterse
+- subscribo, -is, -ere, -psi, -ptum: firmar, poñer inscrición [1BAC]
 
-- substiti: ver subsisto
+- subsellium, subsell-ii (n.): banquiño [1BAC]
 
-- Subura, -ae: Subura, barrio de Roma
+- subsisto, subsistere, substiti: deterse [1BAC]
 
-- suburgeo, suburgere: achegar, dirixir cara a
+- substiti: ver subsisto [1BAC]
 
-- subvenio, subvenire, subveni + dat.: socorrer, vir en axuda de
+- Subura, -ae: Subura, barrio de Roma [1BAC]
 
-- successus, successus (m.): éxito
+- suburbanum, -i (n.): vila nos arredores de Roma [2BAC]
 
-- sudo 1ª: suar, transpirar
+- suburgeo, suburgere: achegar, dirixir cara a [1BAC]
 
-- suffero, sufers, sufferre, sustuli, siblatum: levantar
+- subvenio, subvenire, subveni + dat.: socorrer, vir en axuda de [1BAC]
 
-- sufficiens, xen. sufficientis: suficiente, bastante, dabondo
+- succedo, -ere, -cessi, -cessum (+ dat.): suceder, substituír [2BAC]
 
-- sufficio, -is, -ere, -feci, -fectum: subministrar, prover, dar suffixus, -a, -um -fixado, suxeito, cravado
+- successor, -oris (m.): sucesor [2BAC]
 
-- sui: ver se
+- successus, successus (m.): éxito [1BAC]
 
-- sui, suorum, m. pl.: os seus
+- sudo 1ª: suar, transpirar [1BAC]
 
-- Sul, Sul-is: Deusa Sulis, Auga-Sulis, cidade de Bretaña
+- sudor, -oris (m.): suor [2BAC]
 
-- sulco, sulcare, sulcavi: sucar, atravesar
+- Suessa, -ae (f.): Suesa (Pometia) [2BAC]
 
-- Sulpicius, Sulpicii: Sulpicio
+- Suevi, -orum (m. pl.): suevos; Suevia: Suevia [2BAC]
 
-- sum, esse, fui: ser, estar, existir (hai)
+- suffero, sufers, sufferre, sustuli, siblatum: levantar [1BAC]
 
-- sumersi: ver summergo
+- sufficiens, xen. sufficientis: suficiente, bastante, dabondo [1BAC]
 
-- summa, summae (f.): a responsabilidade, o mando supremo
+- sufficio, -is, -ere, -feci, -fectum: subministrar, prover, dar suffixus, -a, -um -fixado, suxeito, cravado [1BAC]
 
-- summergo, summergere, summersi, summersum: somerxer, mergullar
+- sui: ver se [1BAC]
 
-- summersus, -a, um: somerxido
+- sui, suorum, m. pl.: os seus [4ESO]
 
-- summus, summa, summum: o máis alto, o máis grande, sumo
+- Sul, Sul-is: Deusa Sulis, Auga-Sulis, cidade de Bretaña [1BAC]
+
+- sulco, sulcare, sulcavi: sucar, atravesar [1BAC]
+
+- Sulla, -ae (m.): Sila [2BAC]
+
+- Sulpicius, Sulpicii: Sulpicio [1BAC]
+
+- sum, esse, fui: ser, estar, existir (hai) [4ESO]
+
+- sumersi: ver summergo [1BAC]
+
+- summa, summae (f.): a responsabilidade, o mando supremo [1BAC]
+
+- summergo, summergere, summersi, summersum: somerxer, mergullar [1BAC]
+
+- summersus, -a, um: somerxido [1BAC]
+
+- summoveo, -ere, -movi, -motum: apartar, rexeitar [2BAC]
+
+- summus, summa, summum: o máis alto, o máis grande, sumo [4ESO]
   1. summa sui parte: da súa parte máis alta
 
-- sumo, -is, -ere, sumpsi, sumptum: tomar, coller sumptuosus, sumptuosa, sumptuosum
+- sumo, -is, -ere, sumpsi, sumptum: tomar, coller sumptuosus, sumptuosa, sumptuosum [1BAC]
 
-- suopte: = suo
+- sumptus, -us (m.): gasto [2BAC]
 
-- super prep. + Ac: sobre
+- suopte: = suo [1BAC]
 
-- superbus, superba, superbum: orgulloso, arrogante, chulo, soberbio, altivo
+- supellex, -lectilis (f.): mobiliario, axuar [2BAC]
 
-- supercilium, supercilii,n.: cella
+- super prep. + Ac: sobre [1BAC]
 
-- superior, superius: máis alto, máis arriba
+- superbia, -ae (f.): soberbia, orgullo [2BAC]
 
-- supero, -rare, superavi, superatum: superar, vencer
+- Superbus, -i (m.): Soberbio (sobrenome de Tarquinio) [2BAC]
 
-- superpositus, -a, -um: superposto
+- superbus, superba, superbum: orgulloso, arrogante, chulo, soberbio, altivo [1BAC]
 
-- superstes, superstitis (m.): sobrevivente
+- supercilium, supercilii,n.: cella [1BAC]
 
-- supersum, superesse, superfui: sobrevivir, quedar
+- superi, -orum (m. pl.): os deuses (do ceo) [2BAC]
 
-- suppliciter: humildemente
+- superior, superius: máis alto, máis arriba [1BAC]
 
-- supplicium, supplicii (n.): pena, castigo
+- supero, -rare, superavi, superatum: superar, vencer [4ESO]
+
+- superpositus, -a, -um: superposto [1BAC]
+
+- superstes, superstitis (m.): sobrevivente [1BAC]
+
+- supersum, superesse, superfui: sobrevivir, quedar [1BAC]
+
+- supervenio, -ire, -veni, -ventum (+ dat.): caer enriba de, sorprender [2BAC]
+
+- suppliciter: humildemente [1BAC]
+
+- supplicium, supplicii (n.): pena, castigo [1BAC]
   1. supplicium ultimum: pena de morte
 
-- suppresi: ver supprimo
+- suppresi: ver supprimo [1BAC]
 
-- supprimo, -is, -ere, -si, -presum: fundir, suprimir, ir a pique
+- supprimo, -is, -ere, -si, -presum: fundir, suprimir, ir a pique [1BAC]
 
-- supra + ac.: sobre, encima de
+- supputatio, -onis (f.): cálculo, cómputo [2BAC]
 
-- supremus, suprema, supremum: último
+- supra + ac.: sobre, encima de [1BAC]
 
-- surdus, -a, -um: xordo; descoñecido
+- supremus, suprema, supremum: último [1BAC]
 
-- surgo, surgere, surrexi, surrectum: levantarse, erguerse
+- surdus, -a, -um: xordo; descoñecido [1BAC]
 
-- surrexi: ver surgo
+- surgo, surgere, surrexi, surrectum: levantarse, erguerse [4ESO]
 
-- suscipio, suscipere, suscepi, susceptum: encargarse de, asumir
+- surrexi: ver surgo [4ESO]
 
-- suspicatus, -a, -um: sospeitoso
+- suscipio, suscipere, suscepi, susceptum: encargarse de, asumir [4ESO]
 
-- suspicio, -cionis: sospeita, desconfianza
+- suspendo, -ere, -pendi, -pensum: colgar [2BAC]
 
-- suspiciosus, -ciosa, -ciosum: suspicaz, desconfiado
+- suspicatus, -a, -um: sospeitoso [1BAC]
 
-- suspicor, suspicari, suspicatus sum: sospeitar
+- suspicio, -cionis: sospeita, desconfianza [1BAC]
 
-- suspirium -ii: suspiro, respiración
+- suspiciosus, -ciosa, -ciosum: suspicaz, desconfiado [1BAC]
 
-- sustuli: ver suffero
+- suspicor, suspicari, suspicatus sum: sospeitar [1BAC]
 
-- susurro, 1ª: murmurar
+- suspirium -ii: suspiro, respiración [1BAC]
 
-- suus, sua, suum: seu, de el
+- sustineo, -ere, -tinui, -tentum: soster, soportar [2BAC]
 
-- Syphax, Syphacis: Sifax (nome propio)
+- sustuli: ver suffero [1BAC]
 
-- Syria, -ae: Siria
+- susurro, 1ª: murmurar [4ESO]
 
-- Syrius, -a, -um: sirio, de Siria
+- Sutrini, -orum (m. pl.): sutrinos [2BAC]
 
-- Syros, -i: Siro (nome propio)
+- suus, sua, suum: seu, de el [4ESO]
+
+- Syphax, Syphacis: Sifax (nome propio) [1BAC]
+
+- Syra, -ae f.: Sira [4ESO]
+
+- Syracusae, -arum (f. pl.): Siracusa; Syracusanus: siracusano [2BAC]
+
+- Syri, -orum m.: os sirios [4ESO]
+
+- Syria, -ae: Siria [1BAC]
+
+- Syrius, -a, -um: sirio, de Siria [4ESO]
+
+- Syros, -i: Siro (nome propio) [1BAC]
 
 ## T
 
-- taberna, tabernae (f.): tenda, pousada 
+- taberna, tabernae (f.): tenda, pousada  [4ESO]
 
-- tabernarius, -ii: tendeiro, taberneiro
+- tabernarius, -ii: tendeiro, taberneiro [4ESO]
 
-- tabesco, tabescere, tabui: derreterse
+- tabesco, tabescere, tabui: derreterse [1BAC]
 
-- tablinum, tablini (n.): despacho
+- tablinum, tablini (n.): despacho [4ESO]
 
-- tabula, tabulae (f.): táboa, mesa
+- tabula, tabulae (f.): táboa, mesa [4ESO]
 
-- taceo, tacere, tacui, tacitum: calar
+- taceo, tacere, tacui, tacitum: calar [4ESO]
 
-- tacite: caladamente, en silencio
+- tacite: caladamente, en silencio [4ESO]
 
-- tacitus, tacita, tacitum: calado
+- tacitus, tacita, tacitum: calado [4ESO]
 
-- tacui: ver taceo
+- tacui: ver taceo [4ESO]
 
-- taedet, taedere: anoxarse, estar farto
+- taedet, taedere: anoxarse, estar farto [1BAC]
 
-- talis, tale: tal
+- Taifali, -orum (m. pl.): taifalos [2BAC]
 
-- tam: tan
+- talentum, -i (n.): talento (moeda) [2BAC]
+
+- talis, tale: tal [1BAC]
+
+- tam: tan [4ESO]
   1. tam... quam: tanto... como
 
-- tamen: sen embargo
+- tamen: sen embargo [4ESO]
 
-- tamquam: como
+- tamquam: como [1BAC]
 
-- tan, ita vero: si, así é
+- tan, ita vero: si, así é [1BAC]
 
-- tandem: finalmente
+- tandem: finalmente [4ESO]
   1. vix tandem: por fin
 
-- tango, tangere, tetigi, tactum: tocar
+- tango, tangere, tetigi, tactum: tocar [1BAC]
 
-- tantum: tan grande número, tal cantidade
+- tantum: tan grande número, tal cantidade [1BAC]
 
-- tantum: soamente
+- tantum: soamente [4ESO]
 
-- tantus, tanta, tantum: tan grande
+- tantus, tanta, tantum: tan grande [4ESO]
 
-- tapete, tapetis: alfombra, tapiz
+- tapete, tapetis: alfombra, tapiz [1BAC]
 
-- tarde: tardiamente, tarde, lentamente
+- tarde: tardiamente, tarde, lentamente [1BAC]
 
-- tardus, tarda, tardum: atrasado, con atraso, lento
+- tardus, tarda, tardum: atrasado, con atraso, lento [1BAC]
 
-- taurus, tauri (m.): touro
+- Tarentum, -i (n.): Tarento; Tarentini: tarentinos [2BAC]
 
-- te: ver tu ( tui, tibi, te, tecum)
+- Tarquinius, -ii (m.): Tarquinio [2BAC]
 
-- tectum, tecti (n.): teito, tellado, edificio, casa
+- Tauromenitani, -orum (m. pl.): habitantes de Tauromenio (Taormina) [2BAC]
 
-- tecum: ver te
+- taurus, tauri (m.): touro [4ESO]
 
-- tego, tegere, texi, tectum: cubrir, tapar, tellar
+- te: ver tu ( tui, tibi, te, tecum) [4ESO]
 
-- tegula, tegulae: tella
+- tectum, tecti (n.): teito, tellado, edificio, casa [1BAC]
 
-- tellus, telluris (f.): a terra, terra, solo,
+- tecum: ver te [4ESO]
 
-- temor, temoris: temor
+- tego, tegere, texi, tectum: cubrir, tapar, tellar [1BAC]
 
-- temperans, -antis: moderado, temperado
+- tegula, tegulae: tella [1BAC]
 
-- tempestas, tempestatis (f.): tempestade
+- tellus, telluris (f.): a terra, terra, solo, [1BAC]
 
-- templum, templi (n.): templo
+- temor, temoris: temor [1BAC]
 
-- tempto, temptare, temptavi, temptatum: tentar, probar
+- temperans, -antis: moderado, temperado [1BAC]
 
-- tempus, temporis (n.): tempo
+- tempestas, tempestatis (f.): tempestade [4ESO]
 
-- tendo, tendere, tetendi, tentum: esforzarse, tender, pugnar
+- templum, templi (n.): templo [4ESO]
 
-- tenebrae, tenebrarum, f. pl.: escuridade, tebras
+- tempto, temptare, temptavi, temptatum: tentar, probar [1BAC]
 
-- tenebricosus, tenebricosa, tenebricosum: tenebroso
+- tempus, temporis (n.): tempo [1BAC]
 
-- teneo, tenere, tenui, tentum: soster, suxeitar, posuír
+- tendo, tendere, tetendi, tentum: esforzarse, tender, pugnar [1BAC]
 
-- tener, tenera, tenerum: tenro, delicado, indefenso
+- tenebrae, tenebrarum, f. pl.: escuridade, tebras [1BAC]
 
-- tentans, -antis: tentando, tocando, palpando
+- tenebricosus, tenebricosa, tenebricosum: tenebroso [1BAC]
 
-- tenuatus, -a, -um: ver tenuo
+- teneo, tenere, tenui, tentum: soster, suxeitar, posuír [4ESO]
 
-- tenuis, tenue: delgado, fino, tenue, sutil
+- tener, tenera, tenerum: tenro, delicado, indefenso [1BAC]
 
-- tenuo, tenuare, tenuavi, tenuatum: debilitar, minguar, enrarecer
+- tentans, -antis: tentando, tocando, palpando [1BAC]
 
-- tepidarium, -ii: terma de auga quente
+- tenuatus, -a, -um: ver tenuo [1BAC]
 
-- tergeo, -es, -ere, tersi, tersum: limpar, asear, pulir
+- tenuis, tenue: delgado, fino, tenue, sutil [1BAC]
 
-- tergum, tergi (n.): lombo
+- tenuitas, -atis (f.): pobreza, humildade [2BAC]
 
-- tero, teris, terere, trivi, tritum: fregar, desgastar
+- tenuo, tenuare, tenuavi, tenuatum: debilitar, minguar, enrarecer [1BAC]
 
-- terra, terrae (f.): terra
+- tepidarium, -ii: terma de auga quente [4ESO]
+
+- ter (adv.): tres veces [2BAC]
+
+- Terentius, -ii (m.): Terencio [2BAC]
+
+- tergeo, -es, -ere, tersi, tersum: limpar, asear, pulir [1BAC]
+
+- tergum, tergi (n.): lombo [4ESO]
+
+- terminus, -i (m.): límite, fin [2BAC]
+
+- tero, teris, terere, trivi, tritum: fregar, desgastar [1BAC]
+
+- terra, terrae (f.): terra [4ESO]
   1. orbis terrarum: o mundo, a terra
 
-- terreo, terrere, terrui, territum: aterrar, amedrentar, pór medo
+- terreo, terrere, terrui, territum: aterrar, amedrentar, pór medo [4ESO]
 
-- terrestris, terrestre: terrestre
+- terrestris, terrestre: terrestre [1BAC]
 
-- terribilis, terribile: terrible
+- terribilis, terribile: terrible [1BAC]
 
-- terror, terroris (m.): terror, espanto
+- territorium, -ii (n.): territorio [2BAC]
 
-- terrui: ver terreo
+- terror, terroris (m.): terror, espanto [1BAC]
 
-- tertius, tertia, tertium: terceiro
+- terrui: ver terreo [4ESO]
 
-- testaceum opus, testacei operis (n.): obra de ladrillos
+- tertius, tertia, tertium: terceiro [1BAC]
 
-- testamentum, testamenti (n.): testamento
+- Tervingi, -orum (m. pl.): tervingos [2BAC]
 
-- testimonium, testimunii: testemuño chan
+- testaceum opus, testacei operis (n.): obra de ladrillos [1BAC]
 
-- testis, testis, m. f.: testemuña
+- testamentum, testamenti (n.): testamento [1BAC]
 
-- testor, 1ª: ser testemuña
+- testimonium, testimunii: testemuño chan [4ESO]
 
-- tete: = te
+- testis, testis, m. f.: testemuña [4ESO]
 
-- Teucri, Teucrorum, m. pl.: os Teucros (= os troianos)
+- testor, 1ª: ser testemuña [1BAC]
 
-- Thais: Tais (nome propio)
+- tete: = te [4ESO]
 
-- theatrum, theatri (n.): teatro
+- Teucri, Teucrorum, m. pl.: os Teucros (= os troianos) [1BAC]
 
-- Theodorus, -i: Teodoro
+- Thais: Tais (nome propio) [1BAC]
 
-- Thermae, thermarum: termas, baños quentes
+- theatrum, theatri (n.): teatro [4ESO]
 
-- Thrasimacus, -i: Tasímaco (nome propio)
+- Theodorus, -i: Teodoro [4ESO]
 
-- Tiber, tiberi: Tiber
+- thermae, -arum f.: termas [4ESO]
 
-- Tiberius, -ii: Tiberio
+- Thermae, thermarum: termas, baños quentes [1BAC]
 
-- tibi: ver tu
+- thesaurus, -i (m.): tesouro [2BAC]
 
-- tibia, tibiae: frauta
+- Thessalia, -ae (f.): Tesalia [2BAC]
 
-- tibicen, tibicinis: frautista
+- Thracia, -ae (f.): Tracia [2BAC]
 
-- Tiburs, Tiburtis (m.): tiburtino
+- Thrasimacus, -i: Tasímaco (nome propio) [1BAC]
 
-- tignum, -i: pao, estaca
+- Thrax, Thracis m.: tracio, de Tracia [4ESO]
 
-- timeo, timere, timui: temer
+- Tiber, tiberi: Tiber [1BAC]
 
-- timide: con medo, timidamente
+- Tiberis, -is (m.): Tíber [2BAC]
 
-- timidus, timida, timidum: tímido, medroso
+- Tiberius, -ii: Tiberio [1BAC]
 
-- timor, timoris (m.): temor, medo
+- tibi: ver tu [4ESO]
 
-- timui: ver timeo
+- tibia, tibiae: frauta [4ESO]
 
-- tintino, tintinare, tintinavi: zumbar, chiar
+- tibicen, tibicinis: frautista [4ESO]
 
-- tiro, tironis (m.): recruta, novato
+- Tiburs, Tiburtis (m.): tiburtino [1BAC]
 
-- titulus, tituli: título
+- tignum, -i: pao, estaca [1BAC]
 
-- Titus, Titi: Tito (nome romano)
+- Tigranes, -is (m.): Tigranes [2BAC]
 
-- toga, togae (f.): toga
+- timeo, timere, timui: temer [4ESO]
 
-- tonsor, tonsoris (m.): barbeiro
+- timide: con medo, timidamente [1BAC]
 
-- tormentum, tormenti: tortura, sufrimento; máquina de guerra
+- timidus, timida, timidum: tímido, medroso [1BAC]
 
-- torpeo, torpere: paralizarse
+- timor, timoris (m.): temor, medo [1BAC]
 
-- torqueo, torquere, torsi, tortum: torturar, retorcer, xirar
+- timui: ver timeo [4ESO]
 
-- tot: tantos
+- tintinnabulum, -i (n.): campaíña, cencerro [2BAC]
 
-- totidem: outros tantos
+- tintino, tintinare, tintinavi: zumbar, chiar [1BAC]
 
-- totus, tota, totum: todo, enteiro, completo
+- tiro, tironis (m.): recruta, novato [1BAC]
 
-- tracto, tractare, tractavi, tractatum: tocar, manipular, manexar
+- titulus, tituli: título [1BAC]
 
-- tradidi: ver trado
+- Titurius, -ii (m.): Titurio [2BAC]
 
-- trado, tradere, tradidi, traditum: entregar, dar
+- Titus, Titi: Tito (nome romano) [4ESO]
 
-- tragoedia, -ae: traxedia
+- toga, togae (f.): toga [4ESO]
 
-- traho, -here, traxi, -ctum: arrastrar, tirar de, sacar, derivar
+- togatus, -a, -um: vestido coa toga [2BAC]
 
-- Traianus, Traiani: Traxano, un emperador
+- tollo, -is, tollere, sustuli, sublatum (3): erguer, levantar; quitar [4ESO]
 
-- tranquillitas, -atis: tranquilidade
+- Tolumnius, -ii (m.): Tolumnio [2BAC]
 
-- tranquillum, tranquilli (n.): tempo de calma
+- tonsor, tonsoris (m.): barbeiro [1BAC]
 
-- trans + ac.: ao outro lado de
+- tormentum, tormenti: tortura, sufrimento; máquina de guerra [1BAC]
 
-- transcendo, -is, -ere, -di, -sum: subir, escalar, atravesar
+- torpeo, torpere: paralizarse [1BAC]
 
-- transeo, transire, transii, transitum: pasar ao outro lado
+- Torquatus, -i (m.): Torcuato [2BAC]
 
-- transfero, transferre, transtuli, translatum: trasladar, botar
+- torqueo, torquere, torsi, tortum: torturar, retorcer, xirar [1BAC]
 
-- transfigo, 3ª, transfixi, transfixum: atravesar, cruzar
+- torques, -is (m.): colar [2BAC]
 
-- transii: ver transeo
+- tot: tantos [1BAC]
 
-- transilio, -is, ire: saltar, pasar por riba
+- totidem: outros tantos [1BAC]
 
-- transire: ver transeo
+- totus, tota, totum: todo, enteiro, completo [4ESO]
 
-- traxi: ver traho
+- tracto, tractare, tractavi, tractatum: tocar, manipular, manexar [1BAC]
 
-- trecenti, trecentae, trecenta: trescentos
+- tradidi: ver trado [4ESO]
 
-- tredecim: trece
+- trado, tradere, tradidi, traditum: entregar, dar [4ESO]
 
-- tredecim annos nata: de trece anos
+- tragicus, -a, -um: tráxico, de actor tráxico [2BAC]
 
-- tremo, tremere, tremui: tremer
+- tragoedia, -ae: traxedia [4ESO]
 
-- tremor, tremoris (m.): tremor, estremecemento, sacudida
+- traho, -here, traxi, -ctum: arrastrar, tirar de, sacar, derivar [1BAC]
 
-- tremui: ver tremo
+- Traianus, Traiani: Traxano, un emperador [1BAC]
 
-- tremulus, tremula, tremulum: tremente
+- traicio, -ere, -ieci, -iectum: trasladar, pasar (ao outro lado) [2BAC]
 
-- tres, tria: tres
+- tranquillitas, -atis: tranquilidade [1BAC]
+
+- tranquillum, tranquilli (n.): tempo de calma [1BAC]
+
+- tranquillus, -a, -um: tranquilo; tranquille: con calma [2BAC]
+
+- trans + ac.: ao outro lado de [1BAC]
+
+- transcendo, -is, -ere, -di, -sum: subir, escalar, atravesar [1BAC]
+
+- transeo, transire, transii, transitum: pasar ao outro lado [4ESO]
+
+- transfero, transferre, transtuli, translatum: trasladar, botar [1BAC]
+
+- transfigo, 3ª, transfixi, transfixum: atravesar, cruzar [1BAC]
+
+- transfuga, -ae (m.): tránsfuga, desertor [2BAC]
+
+- transigo, -ere, -egi, -actum: rematar, concluír [2BAC]
+
+- transii: ver transeo [4ESO]
+
+- transilio, -is, ire: saltar, pasar por riba [1BAC]
+
+- transire: ver transeo [4ESO]
+
+- Transitorium (forum), -ii (n.): Foro Transitorio [2BAC]
+
+- transmarinus, -a, -um: de ultramar [2BAC]
+
+- traxi: ver traho [1BAC]
+
+- Trebia, -ae (m.): Trebia (río) [2BAC]
+
+- trecentesimus, -a, -um: tricentésimo [2BAC]
+
+- trecenti, trecentae, trecenta: trescentos [1BAC]
+
+- tredecim: trece [1BAC]
+
+- tredecim annos nata: de trece anos [1BAC]
+
+- tremo, tremere, tremui: tremer [4ESO]
+
+- tremor, tremoris (m.): tremor, estremecemento, sacudida [1BAC]
+
+- tremui: ver tremo [4ESO]
+
+- tremulus, tremula, tremulum: tremente [1BAC]
+
+- tres, tria: tres [4ESO]
   1. tres adeo: até tres
 
-- tria: ver tres
+- tria: ver tres [4ESO]
 
-- tribunal, tribunalis: tribunal
+- tribunal, tribunalis: tribunal [1BAC]
 
-- tribunus, tribuni (m.): tribuno
+- tribunus, tribuni (m.): tribuno [1BAC]
 
-- tributo, ofrenda, murus, muri (m.): muro
+- tribuo, -ere, -ui, -utum: atribuír, dar [2BAC]
 
-- tributus, -ta, -tum: asignar, atribuír
+- tributo, ofrenda, murus, muri (m.): muro [1BAC]
 
-- tricies: trinta veces
+- tributum, -i (n.): tributo, imposto [2BAC]
 
-- triclinium, triclinii (n.): triclinio, comedor
+- tributus, -ta, -tum: asignar, atribuír [1BAC]
 
-- tridens, -entis: tridente
+- tricesimus, -a, -um: trixésimo [2BAC]
 
-- trierarchus, trierarchi (m.): trierarco (capitán de barco)
+- tricies: trinta veces [1BAC]
 
-- triginta: trinta
+- Tricipitinus, -i (m.): Tricipitino [2BAC]
 
-- tripes, triped-is: trespés, trepia
+- triclinium, triclinii (n.): triclinio, comedor [4ESO]
 
-- tristis, triste: triste
+- tridens, -entis: tridente [1BAC]
 
-- triumphus, triumphi (m.): triunfo
+- triennium, -ii (n.): trienio, tres anos [2BAC]
 
-- trivia, -ae: encrucillada, cruce de camiños
+- trierarchus, trierarchi (m.): trierarco (capitán de barco) [1BAC]
 
-- trudis, trudis (f.): pértega, tranca
+- triginta: trinta [4ESO]
 
-- trudo, -is, -ere, trusi, trusum: empurrar, botar fóra, afincar
+- tripes, triped-is: trespés, trepia [1BAC]
 
-- trusi: ver trudo
+- Tripolitanus, -a, -um: tripolitano, de Trípoli [2BAC]
 
-- tu, tui: ti
+- tristis, triste: triste [1BAC]
 
-- tuba, tubae (f.): trompeta
+- trivium, -ii n.: encrucillada [4ESO]
 
-- Tucca, Taccae: Tuca
+- triumpho, -are, -avi, -atum: triunfar; triumphare de: celebrar o triunfo sobre [2BAC]
 
-- tueor, tueri, tuitus sum: mirar por, protexer
+- triumphus, triumphi (m.): triunfo [1BAC]
 
-- tuli: ver fero
+- trivia, -ae: encrucillada, cruce de camiños [1BAC]
 
-- Tullius, -ii: Tulio (nome latino)
+- Troia, -ae (f.): Troia [2BAC]
 
-- tum: entón
+- trudis, trudis (f.): pértega, tranca [1BAC]
+
+- trudo, -is, -ere, trusi, trusum: empurrar, botar fóra, afincar [4ESO]
+
+- trusi: ver trudo [4ESO]
+
+- trux, trucis: feroz, ameazante [2BAC]
+
+- tu, tui: ti [4ESO]
+
+- tuba, tubae (f.): trompeta [4ESO]
+
+- Tucca, Taccae: Tuca [1BAC]
+
+- tueor, tueri, tuitus sum: mirar por, protexer [1BAC]
+
+- tuli: ver fero [4ESO]
+
+- Tullius, -ii: Tulio (nome latino) [1BAC]
+
+- Tullus, -i (m.): Tulo (Hostilio) [2BAC]
+
+- tum: entón [4ESO]
   1. tum demum: entón, por fin, só entón
 
-- tumidus, tumida, tumidum: inchado
+- tumeo, -ere, -ui: estar inchado; tumens: inchado, cheo [2BAC]
 
-- tumultus, tumulti (m.): tumulto, desorde, alboroto
+- tumidus, tumida, tumidum: inchado [1BAC]
 
-- tunc: entón
+- tumultus, tumulti (m.): tumulto, desorde, alboroto [1BAC]
 
-- tundo, tundere: golpear, bater, dar unha tunda
+- tunc: entón [1BAC]
 
-- tunica, -ae: túnica, camisa, envoltura
+- tundo, tundere: golpear, bater, dar unha tunda [1BAC]
 
-- turba, turbae (f.): multitude
+- tunica, -ae: túnica, camisa, envoltura [4ESO]
 
-- turbatus, turbata, turbatum: confuso, perturbado
+- turba, turbae (f.): multitude [4ESO]
 
-- turbulentus, -lenta, -lentum: perturbador, sedicioso
+- turbatus, turbata, turbatum: confuso, perturbado [1BAC]
 
-- turgidulus, turgidula, turgidulum: inchado
+- turbo, -are, -avi, -atum: perturbar, axitar [2BAC]
 
-- turpis, -e: torpe; feo, desagradable
+- turbulentus, -lenta, -lentum: perturbador, sedicioso [1BAC]
 
-- tutus, tuta, tutum: seguro, a salvo
+- turgidulus, turgidula, turgidulum: inchado [1BAC]
 
-- tuus, tua, tuum: teu, de ti
+- turpis, -e: torpe; feo, desagradable [1BAC]
 
-- Tychicus, -i: Tíquico (nome propio)
+- Tuscia, -ae (f.): Etruria; Tusci: etruscos [2BAC]
 
-- Tyrius, -a, -um: tirio, de Tiro
+- Tusculum, -i (n.): Túsculo [2BAC]
+
+- tutela, -ae (f.): protección, tutela [2BAC]
+
+- tutor, -oris (m.): titor [2BAC]
+
+- tutus, tuta, tutum: seguro, a salvo [4ESO]
+
+- tuus, tua, tuum: teu, de ti [4ESO]
+
+- Tychicus, -i: Tíquico (nome propio) [1BAC]
+
+- tyrannicus, -a, -um: tiránico [2BAC]
+
+- tyrannus, -i (m.): tirano [2BAC]
+
+- Tyrius, -a, -um: tirio, de Tiro [1BAC]
 
 ## U
 
-- ubi: onde, cando
+- vacca, -ae (f.): vaca [2BAC]
 
-- ubicumque: onde queira que
+- Valens, -entis (m.): Valente [2BAC]
 
-- ubique: en todas partes
+- Vandali, -orum (m. pl.): vándalos [2BAC]
 
-- ulciscor, ulcisci, ultus sum: vingarse de, vingar
+- Varro, -onis (m.): Varrón [2BAC]
 
-- ullus, ulla, ullum: algún
+- vas, vasis (n.; pl. vasa, -orum): vaso, recipiente [2BAC]
 
-- ultimus, -ima, ultimum: o máis afastado, último, o do extremo de
+- vasto, -are, -avi, -atum: devastar [2BAC]
+
+- ubi: onde, cando [4ESO]
+
+- ubicumque: onde queira que [1BAC]
+
+- ubique: en todas partes [1BAC]
+
+- Vecta, -ae (f.): Vecta (illa de Wight) [2BAC]
+
+- vector, -oris (m.): o que leva (unha carga), portador [2BAC]
+
+- vehemens, -entis: vehemente [2BAC]
+
+- Vei, -orum (m. pl.): Veios; Veientes / Veientani: veientes [2BAC]
+
+- venditio, -onis (f.): venda [2BAC]
+
+- venerabilis, -e: venerábel, respectado [2BAC]
+
+- veneratio, -onis (f.): veneración [2BAC]
+
+- Venetia, -ae (f.): Venecia [2BAC]
+
+- verum (conx.): pero [2BAC]
+
+- vespera, -ae (f.): tardiña, serán [2BAC]
+
+- vesperi: pola tarde, ao serán [4ESO]
+
+- Vesuvius, -ii m.: Vesubio [4ESO]
+
+- Veturia, -ae (f.): Veturia [2BAC]
+
+- Veturius, -ii (m.): Veturio [2BAC]
+
+- Vetus, -eris (m.): Véter (cónsul) [2BAC]
+
+- vicesimus, -a, -um: vixésimo [2BAC]
+
+- vicis (xen.; sen nom.): vez, quenda; in vicem: mutuamente [2BAC]
+
+- vicissim (adv.): á súa vez, alternativamente [2BAC]
+
+- Victoali, -orum (m. pl.): victoalos [2BAC]
+
+- victrix, -icis (f.): vencedora, vitoriosa [2BAC]
+
+- Viminalis, -is (m.): Viminal (monte) [2BAC]
+
+- Vindelici, -orum (m. pl.): vindélicos [2BAC]
+
+- vinea, -ae (f.): viña [2BAC]
+
+- Virginius, -ii (m.): Virxinio [2BAC]
+
+- Viriathus, -i (m.): Viriato [2BAC]
+
+- vitiosus, -a, -um: viciado, corrompido [2BAC]
+
+- ulciscor, ulcisci, ultus sum: vingarse de, vingar [1BAC]
+
+- ullus, ulla, ullum: algún [1BAC]
+
+- Ulpius, -ii m.: Ulpio [4ESO]
+
+- ultimus, -ima, ultimum: o máis afastado, último, o do extremo de [1BAC]
   1. supplicium ultimum: pena de morte
 
-- ultio, ultionis (f.): vinganza
+- ultio, ultionis (f.): vinganza [1BAC]
 
-- ultor, ultoris: vingador, castigador
+- ultor, ultoris: vingador, castigador [1BAC]
 
-- ultra: máis alá (de)
+- ultra: máis alá (de) [1BAC]
 
-- ululatus, ululatus (m.): alarido, lamento, ladrido 
+- ululatus, ululatus (m.): alarido, lamento, ladrido  [1BAC]
 
-- ululo, 1ª: ulular, ouvear
+- ululo, 1ª: ulular, ouvear [1BAC]
 
-- Umber, Umbri (m.): umbro, da Umbría
+- Umber, Umbri (m.): umbro, da Umbría [1BAC]
 
-- umbra, umbrae (f.): sombra, fantasma
+- umbra, umbrae (f.): sombra, fantasma [1BAC]
 
-- umerus, umeri (m.): ombro
+- umerus, umeri (m.): ombro [4ESO]
 
-- umidus, umida, umidum: húmido, chuvioso
+- umidus, umida, umidum: húmido, chuvioso [1BAC]
 
-- umquam: algunha vez
+- umquam: algunha vez [1BAC]
 
-- una: xuntamente, en compañía de
+- una: xuntamente, en compañía de [1BAC]
 
-- unda, undae (f.): onda
+- unda, undae (f.): onda [4ESO]
 
-- unde: de onde
+- unde: de onde [4ESO]
 
-- undecim: once
+- undecim: once [1BAC]
 
-- undeviginti: dezanove
+- undecimus, -a, -um: undécimo [2BAC]
 
-- undique: de todas partes, por todas partes
+- undeviginti: dezanove [1BAC]
 
-- unguentum, unguenti: ungüento, aceite 
+- undique: de todas partes, por todas partes [1BAC]
 
-- unguis, -is: uña, pezuño
+- unguentum, unguenti: ungüento, aceite  [1BAC]
 
-- unguo, unguere, unxi, unctum: untar, unxir
+- unguis, -is: unlla, pezuño [4ESO]
 
-- univira, univirae: muller que non tivo máis ca un esposo
+- ungula, -ae f.: pata, pezuño [4ESO]
 
-- unus, una, unum: un, un so
+- unguo, unguere, unxi, unctum: untar, unxir [4ESO]
 
-- unxi: ver unguo
+- universus, -a, -um: todo enteiro; (pl.) todos xuntos [2BAC]
 
-- urbanus, urbana, urbanum: fino, cortés, habitante de cidade
+- univira, univirae: muller que non tivo máis ca un esposo [1BAC]
 
-- urbs, urbis (f.): cidade
+- unus, una, unum: un, un so [4ESO]
 
-- urgeo, urgere: urxir, meter présa
+- unxi: ver unguo [4ESO]
 
-- urna, urnae: urna, caixa
+- Volsci, -orum (m. pl.): volscos [2BAC]
 
-- uro, urere, ussi, ustum: abrasar, inflamar
+- Volumnia, -ae (f.): Volumnia [2BAC]
 
-- ursa, ursae: osa
+- voluntas, -atis (f.): vontade [2BAC]
 
-- ursus, -i: oso
+- voracitas, -atis (f.): voracidade [2BAC]
 
-- usi: ver utor
+- urbanus, urbana, urbanum: fino, cortés, habitante de cidade [4ESO]
 
-- usquam: en algunha parte
+- urbs, urbis (f.): cidade [4ESO]
 
-- usque: até (+ac.); sen cesar
+- urgeo, urgere: urxir, meter présa [1BAC]
+
+- urna, urnae: urna, caixa [4ESO]
+
+- uro, urere, ussi, ustum: abrasar, inflamar [1BAC]
+
+- ursa, ursae: osa [1BAC]
+
+- ursus, -i: oso [1BAC]
+
+- Ursus, -i m.: Urso [4ESO]
+
+- usi: ver utor [1BAC]
+
+- usquam: en algunha parte [1BAC]
+
+- usque: até (+ac.); sen cesar [1BAC]
   1. usque alter: aínda outro, ou máis
   2. usque adhuc: até agora
   3. usque quaque: en todas partes, en calquera ocasión
 
-- usque quaque: en todas partes, en calquera ocasión
+- usque quaque: en todas partes, en calquera ocasión [1BAC]
 
-- usus: ver utor
+- usurpo, -are, -avi, -atum: apropiarse, usurpar [2BAC]
 
-- usus, usus (m.): uso, utilidade, proveito
+- usus: ver utor [1BAC]
 
-- ut, uti (conx.)
+- usus, usus (m.): uso, utilidade, proveito [1BAC]
+
+- ut, uti (conx.) [1BAC]
   1. + subxuntivo:
      a) final: para que
      b) consecutivo: de maneira que, que
@@ -6831,376 +8893,390 @@
      a) ut primum: tan pronto como
      b) ut quisque: como cada un (segundo...)
 
-- uterque, utraque, utrumque: un e outro, os dous, ambos
+- uterque, utraque, utrumque: un e outro, os dous, ambos [1BAC]
 
-- uterus, uteri (m.): seno, ventre, útero
+- uterus, uteri (m.): seno, ventre, útero [1BAC]
 
-- uti: ver utor
+- uti: ver utor [1BAC]
 
-- utilis, utile: útil
+- utilis, utile: útil [1BAC]
 
-- utilitas, utilitatis (f.): utilidade, proveito
+- utilitas, utilitatis (f.): utilidade, proveito [1BAC]
 
-- utor, uti, usus sum + abl.: utilizar, servirse de, usar
+- utor, uti, usus sum + abl.: utilizar, servirse de, usar [1BAC]
 
-- utque: = et ut
+- utque: = et ut [4ESO]
 
-- utrique: uns e outros
+- utrimque (adv.): por ambas as partes [2BAC]
 
-- utrum: se
+- utrique: uns e outros [1BAC]
+
+- utrum: se [1BAC]
   1. utrum... an: se... ou
 
-- utrum... an: se... ou
+- utrum... an: se... ou [1BAC]
 
-- utunicus, unica, unicum: único, un só
+- utunicus, unica, unicum: único, un só [1BAC]
 
-- uxor, uxoris (f.): esposa
+- uva, -ae (f.): uva, acio [2BAC]
+
+- vulpes, -is (f.): raposo [2BAC]
+
+- Vulso, -onis (m.): Vulsón [2BAC]
+
+- uxor, uxoris (f.): esposa [4ESO]
+
+- uxorius, -a, -um: da esposa [2BAC]
 
 ## V
 
-- Vacerra, Vacerrae: Vacerra (nome propio)
+- Vacerra, Vacerrae: Vacerra (nome propio) [1BAC]
 
-- vaco, vacare, vacavi: estar baleiro
+- vaco, vacare, vacavi: estar baleiro [1BAC]
 
-- vacuus, vacua, vacuum: baleiro
+- vacuus, vacua, vacuum: baleiro [4ESO]
 
-- vadum, vadi (n.): agua
+- vadum, vadi (n.): agua [1BAC]
 
-- vae te!: ¡ai de ti!
+- vae te!: ¡ai de ti! [1BAC]
 
-- vagio, -is, -ire, vagiivi, vagitum: chorar, xemer
+- vagio, -is, -ire, vagiivi, vagitum: chorar, xemer [1BAC]
 
-- vagitus, vagitus (m.): choro, pranto
+- vagitus, vagitus (m.): choro, pranto [1BAC]
 
-- vagor, vagari, vagatus sum: andar errante, estenderse, correr
+- vagor, vagari, vagatus sum: andar errante, estenderse, correr [1BAC]
 
-- vagus, vaga, vagum: errante
+- vagus, vaga, vagum: errante [1BAC]
 
-- vah: vaites (de admiración)
+- vah: vaites (de admiración) [1BAC]
 
-- valde: moi, moito
+- valde: moi, moito [4ESO]
 
-- vale: adeus
+- vale: adeus [4ESO]
   1. ave atque vale: adeus para sempre
 
-- valedico, -dicis, -dicere, -dixi, -dictum: dicir adeus, despedir
+- valedico, -dicis, -dicere, -dixi, -dictum: dicir adeus, despedir [1BAC]
 
-- valedixit: ver valedico
+- valedixit: ver valedico [1BAC]
 
-- valeo, valere, valui: estar ben, prosperar, estar san
+- valeo, valere, valui: estar ben, prosperar, estar san [1BAC]
 
-- Valerius, Valerii: Valerio (nome propio)
+- Valerius, Valerii: Valerio (nome propio) [1BAC]
 
-- valetudo, valetudinis: saúde (boa ou mala); enfermidade
+- valetudo, valetudinis: saúde (boa ou mala); enfermidade [1BAC]
 
-- validus, valida, validum: forte, sólido, resistente, san
+- validus, valida, validum: forte, sólido, resistente, san [1BAC]
 
-- vallum, valli: valo
+- vallum, valli: valo [1BAC]
 
-- valvae, -arum: valvas, portas batentes
+- valvae, -arum: valvas, portas batentes [1BAC]
 
-- Varica, -ae: Varica (nome propio)
+- Varica, -ae: Varica (nome propio) [4ESO]
 
-- varius, varia, varium: variado, vario, diverso
+- varius, varia, varium: variado, vario, diverso [1BAC]
 
-- vastus, vasta, vastum: inmenso, enorme, vasto
+- vastus, vasta, vastum: inmenso, enorme, vasto [1BAC]
 
-- ve (enclítico -ve): ou
+- ve (enclítico -ve): ou [1BAC]
 
-- vectus, vecta, vectum: ver veho
+- vectus, vecta, vectum: ver veho [4ESO]
 
-- vehementer: impetuosamente, violentamente
+- vehementer: impetuosamente, violentamente [4ESO]
 
-- vehiculum, vehiculi (n.): carro
+- vehiculum, vehiculi (n.): carro [1BAC]
 
-- veho, vehere, vexi, vectum: levar, transportar
+- veho, vehere, vexi, vectum: levar, transportar [4ESO]
 
-- vehor, vehi, vectus sum: ser levado, viaxar
+- vehor, vehi, vectus sum: ser levado, viaxar [1BAC]
 
-- Veientius, Veientii: Veientio (nome propio)
+- Veientius, Veientii: Veientio (nome propio) [1BAC]
 
-- vel: ou
+- vel: ou [1BAC]
   1. vel... vel: ou... ou
 
-- velim: (eu) queira
+- velim: (eu) queira [1BAC]
 
-- velim, vellem: ver volo
+- velim, vellem: ver volo [4ESO]
 
-- vellem: (eu) querería, quixera
+- vellem: (eu) querería, quixera [1BAC]
 
-- velut: como, como se
+- velut: como, como se [1BAC]
 
-- vena, venae (f.): vena, arteria
+- vena, venae (f.): vena, arteria [1BAC]
 
-- venabulum, -i: dardo
+- venabulum, -i: dardo [1BAC]
 
-- venalicius, venalicii (m.): tratante de escravos
+- venalicius, venalicii (m.): tratante de escravos [4ESO]
 
-- venatio, venationis (f.): cacería, caza
+- venatio, venationis (f.): cacería, caza [4ESO]
 
-- venator, -toris: cazador
+- venator, -toris: cazador [1BAC]
 
-- venditus, -ta,: tum ver vendo
+- venditus, -ta,: tum ver vendo [1BAC]
 
-- vendo, vendere, vendidi, venditum: vender
+- vendo, vendere, vendidi, venditum: vender [4ESO]
 
-- venenatus, -a, -um: envelenado
+- venenatus, -a, -um: envelenado [1BAC]
 
-- venenum, veneni (n.): veleno, droga
+- venenum, veneni (n.): veleno, droga [1BAC]
 
-- Veneris: ver Venus
+- Veneris: ver Venus [1BAC]
 
-- venero 1ª: venerar, adorar, respectar
+- venero 1ª: venerar, adorar, respectar [1BAC]
 
-- venia, veniae (f.): indulxencia, perdón
+- venia, veniae (f.): indulxencia, perdón [1BAC]
 
-- venio, venire, veni, ventum: vir, presentarse
+- venio, venire, veni, ventum: vir, presentarse [4ESO]
   1. in mentem venire: vir ao pensamento
 
-- venor, 1ª: cazar, perseguir, acosar animais
+- venor, 1ª: cazar, perseguir, acosar animais [1BAC]
 
-- venter, ventris (m.): ventre, estómago
+- venter, ventris (m.): ventre, estómago [1BAC]
 
-- ventito, ventitare: frecuentar, ir / vir a miúdo
+- ventito, ventitare: frecuentar, ir / vir a miúdo [1BAC]
 
-- ventus, venti (m.): vento
+- ventus, venti (m.): vento [4ESO]
 
-- ventus, -a,: um ver venio
+- ventus, -a,: um ver venio [1BAC]
 
-- Venuleius, -ii: Venuleio (nome propio)
+- Venuleius, -ii: Venuleio (nome propio) [1BAC]
 
-- Venus, Veneris (f.): Venus (deusa do amor)
+- Venus, Veneris (f.): Venus (deusa do amor) [1BAC]
 
-- venustas, -tatis: beleza, encanto
+- venustas, -tatis: beleza, encanto [1BAC]
 
-- venustus, venusta, venustum: sensible, tenro, amoroso
+- venustus, venusta, venustum: sensible, tenro, amoroso [1BAC]
 
-- ver, veris: primavera
+- ver, veris: primavera [4ESO]
 
-- verbero, verberare, verberavi, verberatum: azoutar
+- verbero, verberare, verberavi, verberatum: azoutar [4ESO]
 
-- verbum, verbi (n.): palabra
+- verbum, verbi (n.): palabra [4ESO]
 
-- vere: verdadeiramente
+- vere: verdadeiramente [1BAC]
 
-- vereor, vereri, veritus sum: temer, ter medo
+- vereor, vereri, veritus sum: temer, ter medo [1BAC]
 
-- veritas, veritatis (f.): verdade, realidade
+- veritas, veritatis (f.): verdade, realidade [1BAC]
 
-- veritus, -ta,: tum ver vereor
+- veritus, -ta,: tum ver vereor [1BAC]
 
-- vero: en verdade
+- vero: en verdade [4ESO]
 
-- verro, -is, -ere,: varrer
+- verro, -is, -ere,: varrer [4ESO]
 
-- versipelis, -is: que cambia de forma, lobis-home
+- versipelis, -is: que cambia de forma, lobis-home [1BAC]
 
-- versus, -sa, -sum: ver verto
+- versus, -sa, -sum: ver verto [4ESO]
 
-- vertex, -ticis: cumio, cima
+- vertex, -ticis: cumio, cima [1BAC]
 
-- verto, vertere, verti, versus: volver, voltear
+- verto, vertere, verti, versus: volver, voltear [4ESO]
   1. se vertere: volverse
 
-- verum, veri (n.): a verdade..
+- verum, veri (n.): a verdade.. [1BAC]
 
-- verus, vera, verum: verdadeiro
+- verus, vera, verum: verdadeiro [4ESO]
   1. re vera: realmente
 
-- vervex, vervec-is: carneiro, cabrón, idiota, estúpido
+- vervex, vervec-is: carneiro, cabrón, idiota, estúpido [1BAC]
 
-- Vespasianus, -ani: Vespasiano (emperador)
+- Vespasianus, -ani: Vespasiano (emperador) [1BAC]
 
-- vespillo, lonis: sepultureiro, enterrador
+- vespillo, lonis: sepultureiro, enterrador [1BAC]
 
-- Vesta, Vestae: Vesta (deusa do fogar)
+- Vesta, Vestae: Vesta (deusa do fogar) [1BAC]
 
-- Vestalis, -lis: Vestal, sacerdotisa de Vesta
+- Vestalis, -lis: Vestal, sacerdotisa de Vesta [1BAC]
 
-- vester, vestra, vestrum: voso
+- vester, vestra, vestrum: voso [4ESO]
 
-- vestimenta, vestimentorum, n. pl.: vestidos, roupa
+- vestimenta, vestimentorum, n. pl.: vestidos, roupa [1BAC]
 
-- vestio, vestis, vestire, vestivi: vestir, cubrir, tapar
+- vestio, vestis, vestire, vestivi: vestir, cubrir, tapar [1BAC]
 
-- vestis, vestis (f.): vestido
+- vestis, vestis (f.): vestido [1BAC]
 
-- Vesubius, Vesubii: Vesubio (volcán)
+- Vesubius, Vesubii: Vesubio (volcán) [1BAC]
 
-- vetulus, -a, -um: vello
+- vetulus, -a, -um: vello [1BAC]
 
-- vetus, xen. veteris: vello, antigo
+- vetus, xen. veteris: vello, antigo [1BAC]
 
-- vetustas, vetustatis (f.): longa duración, veteranía, antigüidade
+- vetustas, vetustatis (f.): longa duración, veteranía, antigüidade [1BAC]
 
-- vexatus, vexata, vexatum: maltreito, en desorde
+- vexatus, vexata, vexatum: maltreito, en desorde [1BAC]
 
-- vexo, vexare, vexavi, vexatum: molestar
+- vexo, vexare, vexavi, vexatum: molestar [4ESO]
 
-- vi: ver vis
+- vi: ver vis [1BAC]
 
-- via, viae (f.): rúa, calzada
+- via, viae (f.): rúa, calzada [4ESO]
 
-- viator, viatoris (m.): viaxeiro, viandante
+- viator, viatoris (m.): viaxeiro, viandante [1BAC]
 
-- Vibius, Vibii: Vibio, nome vibro 1ª -vibrar, sacudir, mover
+- Vibius, Vibii: Vibio, nome vibro 1ª -vibrar, sacudir, mover [1BAC]
 
-- vicarius, vicarii (m.): substituto, suplente
+- vicarius, vicarii (m.): substituto, suplente [1BAC]
 
-- vici: ver vinco
+- vici: ver vinco [1BAC]
 
-- vicies / viciens: vinte veces
+- vicies / viciens: vinte veces [1BAC]
 
-- vicinia, viciniae (f.): veciñanza, proximidade
+- vicinia, viciniae (f.): veciñanza, proximidade [1BAC]
 
-- vicinus, vicini (m.): veciño
+- vicinus, vicini (m.): veciño [1BAC]
 
-- victima, victimae (f.): víctima, ofrenda
+- victima, victimae (f.): víctima, ofrenda [1BAC]
 
-- victor, victoris (m.): vencedor
+- victor, victoris (m.): vencedor [4ESO]
 
-- victoria, -ae (f.): victoria
+- victoria, -ae (f.): victoria [1BAC]
 
-- victus: ver vinco
+- victus: ver vinco [1BAC]
 
-- vicus, vici: pobo, aldea
+- vicus, vici: pobo, aldea [1BAC]
 
-- videlicet: está claro, é evidente
+- videlicet: está claro, é evidente [1BAC]
 
-- video, videre, vidi, visum: ver, mirar, observar
+- video, videre, vidi, visum: ver, mirar, observar [4ESO]
 
-- videor, videri, visus sum: parecer
+- videor, videri, visus sum: parecer [1BAC]
 
-- vigilo, vigilare, vigilavi: estar esperto, vixiar
+- vigilo, vigilare, vigilavi: estar esperto, vixiar [4ESO]
 
-- viginti: vinte
+- viginti: vinte [4ESO]
 
-- Vilbia, -ae: Vilbia (nome propio)
+- Vilbia, -ae: Vilbia (nome propio) [1BAC]
 
-- vilicus, vilici (m.): capataz, caseiro
+- vilicus, vilici (m.): capataz, caseiro [4ESO]
 
-- vilis, vile: barato, de pouco valor
+- vilis, vile: barato, de pouco valor [1BAC]
 
-- villa, villae (f.): casa (de campo)
+- villa, villae (f.): casa (de campo) [4ESO]
 
-- vincio, vincire, vinxi, vinctum: amarrar, atar, encadear
+- vincio, vincire, vinxi, vinctum: amarrar, atar, encadear [1BAC]
 
-- vinco, vincere, vici, victum: vencer, derrotar
+- vinco, vincere, vici, victum: vencer, derrotar [1BAC]
 
-- vinctus, vincta, vinctum: atado, encadeado
+- vinctus, vincta, vinctum: atado, encadeado [1BAC]
 
-- vinculum, vinculi (n.): atadura, cadea, suxeición
+- vinculum, vinculi (n.): atadura, cadea, suxeición [1BAC]
 
-- vindex, -icis: fiador; vingador
+- vindex, -icis: fiador; vingador [1BAC]
 
-- vindico, 1ª: reivindicar, pedir; vingar
+- vindico, 1ª: reivindicar, pedir; vingar [4ESO]
 
-- vinum, vini (n.): viño
+- vinum, vini (n.): viño [4ESO]
 
-- violentia, violentiae (f.): violencia
+- violentia, violentiae (f.): violencia [1BAC]
 
-- vipera, viperae (f.): víbora
+- vipera, viperae (f.): víbora [1BAC]
 
-- vir, viri (m.): home, varón, macho
+- vir, viri (m.): home, varón, macho [4ESO]
 
-- vires, virium, f. pl.: forzas
+- vires, virium, f. pl.: forzas [1BAC]
 
-- virga, virgae (f.): rama, pao, bastón
+- virga, virgae (f.): rama, pao, bastón [1BAC]
 
-- virgo, virginis (f.): virxe
+- virgo, virginis (f.): virxe [1BAC]
 
-- viridis, viride: verde
+- viridis, viride: verde [1BAC]
 
-- virtus, virtutis (f.): valor, virtude
+- virtus, virtutis (f.): valor, virtude [1BAC]
 
-- vis, vis (f.): violencia, forza
+- vis, vis (f.): violencia, forza [1BAC]
  
-- visne?: acaso queres...?
+- visne?: acaso queres...? [1BAC]
 
-- visito, visitare, visitavi, visitatum: visitar
+- visito, visitare, visitavi, visitatum: visitar [4ESO]
 
-- viso, visere, visi: ir / vir a ver
+- viso, visere, visi: ir / vir a ver [1BAC]
 
-- visus: ver video
+- visus: ver video [4ESO]
 
-- vita, vitae (f.): vida
+- vita, vitae (f.): vida [4ESO]
 
-- Vitellia, -ae: Vitelia (nome propio)
+- Vitellia, -ae: Vitelia (nome propio) [1BAC]
 
-- Vitellianus, -ni: Viteliano, de Vitelio
+- Vitellianus, -ni: Viteliano, de Vitelio [1BAC]
 
-- Vitellius, -ii: Vitellio
+- Vitellius, -ii: Vitellio [1BAC]
 
-- vitium, vitii (n.): falta, culpa, defecto, vicio
+- vitium, vitii (n.): falta, culpa, defecto, vicio [1BAC]
 
-- vito, vitare, vitavi, vitatum: evitar
+- vito, vitare, vitavi, vitatum: evitar [1BAC]
 
-- vitrearius, -ii: vidreiro, obreiro do vidro
+- vitrearius, -ii: vidreiro, obreiro do vidro [1BAC]
 
-- vitreum, -ii: vidro, cristal
+- vitreum, -ii: vidro, cristal [1BAC]
 
-- vitupero,-as, -are, -ravi, -ratum: reprender
+- vitupero,-as, -are, -ravi, -ratum: reprender [4ESO]
 
-- vivo, vivere, vixi: vivir
+- vivo, vivere, vixi: vivir [4ESO]
 
-- vivus, viva, vivum: vivo
+- vivus, viva, vivum: vivo [4ESO]
 
-- vix: apenas
+- vix: apenas [4ESO]
   1. vix tandem: por fin
 
-- vobis: ver vos
+- vobis: ver vos [4ESO]
 
-- vocatus, -ta,: tum ver voco
+- vocatus, -ta,: tum ver voco [1BAC]
 
-- vocis: ver vox
+- vocis: ver vox [4ESO]
 
-- voco, vocare, vocavi, vocatum: chamar
+- voco, vocare, vocavi, vocatum: chamar [4ESO]
 
-- volatus, volatus (m.): voo
+- volatus, volatus (m.): voo [1BAC]
 
-- volo, volare, volavi: voar
+- volo, volare, volavi: voar [1BAC]
 
-- volo, velle, volui: querer
+- volo, velle, volui: querer [4ESO]
 
-- volt: vult
+- volt: vult [1BAC]
 
-- Volubilis, -is: Voluble (nome propio)
+- Volubilis, -is: Voluble (nome propio) [1BAC]
 
-- volucer, volucris, volucre: voador, ave
+- volucer, volucris, volucre: voador, ave [1BAC]
 
-- volui: ver volo
+- volui: ver volo [4ESO]
 
-- voluntarius, voluntarii (m.): voluntario
+- voluntarius, voluntarii (m.): voluntario [1BAC]
 
-- Volusius, -ii: Volusio
+- Volusius, -ii: Volusio [1BAC]
 
-- volvo, -ere, volvi, volutum: xirar, revolver, formar ondas
+- volvo, -ere, volvi, volutum: xirar, revolver, formar ondas [1BAC]
 
-- vomer, vomeris (m.): rella (do arado)
+- vomer, vomeris (m.): rella (do arado) [1BAC]
 
-- vos: vós, vos
+- vos: vós, vos [4ESO]
 
-- votum, voti (n.): voto
+- votum, voti (n.): voto [1BAC]
   1. promesa voti reus: obrigado ao cumprimento dunha promesa
 
-- vox, vocis (f.): voz
+- vox, vocis (f.): voz [4ESO]
 
-- vulgatus, -ta,: tum ver vulgo
+- vulgatus, -ta,: tum ver vulgo [1BAC]
 
-- vulgo, vulgare, vulgavi, vulgatum: propagar, divulgar
+- vulgo, vulgare, vulgavi, vulgatum: propagar, divulgar [1BAC]
 
-- vulgus, vulgi (n.): vulgo, xente corrente, home corrente
+- vulgus, vulgi (n.): vulgo, xente corrente, home corrente [1BAC]
 
-- vulnero, vulnerare, vulneravi, vulneratum: ferir
+- vulnero, vulnerare, vulneravi, vulneratum: ferir [4ESO]
 
-- vulnus, vulneris (n.): ferida
+- vulnus, vulneris (n.): ferida [4ESO]
 
-- vult: ver volo
+- vult: ver volo [4ESO]
 
-- vultus, vultus (m.): rostro, cara
+- vultus, vultus (m.): rostro, cara [1BAC]
+
+## X
+
+- Xanthippus, -i (m.): Xantipo [2BAC]
 
 ## Z
 
-- zona, -ae: faixa
+- zona, -ae: faixa [4ESO]
 
-- Zosimus, -i: Zósimo (nome propio)
+- Zosimus, -i: Zósimo (nome propio) [1BAC]

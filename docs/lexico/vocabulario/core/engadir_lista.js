@@ -58,7 +58,13 @@ function norm(text) {
 }
 
 function lemma(voz) {
-  return norm(voz.split(/[,(]/)[0]);
+  return norm(voz.split(/[,(:]/)[0]).split(" ")[0];
+}
+
+// a entrada é unha expresión (in animo volvere) e non unha palabra
+function eExpresion(voz) {
+  const primeira = voz.split(/[,(]/)[0].trim();
+  return /\s/.test(primeira) && !/\s(\+|-|1ª|2ª|3ª|4ª|adv|prep|conx)/.test(primeira);
 }
 
 function formas(voz) {
@@ -81,6 +87,61 @@ lines.forEach((line, i) => {
   if (!indice.has(key)) indice.set(key, []);
   indice.get(key).push(item);
 });
+
+// ---------------------------------------------------------------
+// Escoller a entrada que corresponde (homógrafos: adeo verbo / adeo adv.)
+// ---------------------------------------------------------------
+const STOP = new Set("para como unha unhas uns cando onde desde sobre entre polo pola polos polas outro outra cousa algo facer que con dos das por ser sen ata mais moi tan ver".split(" "));
+
+function clase(voz) {
+  const v = voz.toLowerCase();
+  const partes = v.split(",").map(x => x.trim()).filter(Boolean);
+  if (/\b(conx|adv|prep|interx)\./.test(v) && !/\((1|2|3|4)[,)]|irreg\./.test(v)) return "i";
+  if (/\((1|2|3|4)[,)]|irreg\.|\bsum\b|\b[1-4]ª/.test(v)) return "v";
+  if (partes.slice(1).some(t => /(are|ere|ire|ari|eri|iri|esse|velle|ferre)$/.test(t.replace(/\(.*\)/g, "").trim().split(" ")[0]))) return "v";
+  if (/(^|\s|\()(m|f|n)\.|(m|f|n)\. pl/.test(v)) return "n";
+  if (partes.length >= 2 && partes.slice(1).some(t => /^-?(a|um|e|is, -e)$/.test(t) || /(a|um)$/.test(t) && partes.length === 3)) return "a";
+  if (partes.length >= 2) return "n";
+  if (partes.length === 1 && !/\s/.test(partes[0])) return "i";
+  return "u";
+}
+
+function palabras(text) {
+  return new Set(norm(text).split(/[\s,]+/).filter(w => w.length >= 3 && !STOP.has(w)).map(w => w.slice(0, 5)));
+}
+
+function escoller(item, todos) {
+  if (!todos.length) return { candidatos: [] };
+  const palabrasSo = todos.filter(c => !eExpresion(c.voz) || eExpresion(item.voz));
+  const base = palabrasSo.length ? palabrasSo : todos;
+  const naoRef = base.filter(c => !/^(ver|=)\s/.test(c.significado));
+  const cands = naoRef.length ? naoRef : base;
+
+  const propio = s => /^\p{Lu}/u.test(s.trim());
+  const exactos = cands.filter(c => formas(c.voz) === formas(item.voz) && propio(c.voz) === propio(item.voz));
+  if (exactos.length === 1) return { candidatos: exactos };
+  const ci = clase(item.voz);
+  const pi = palabras(item.significado);
+
+  // forte: mesma clase; feble: a entrada do vocabulario non ten enunciado (nos: nós)
+  const puntuados = cands.map(c => {
+    const cc = clase(c.voz);
+    const mesmoTipo = propio(c.voz) === propio(item.voz);
+    const forte = mesmoTipo && (ci === cc || ci === "u" || cc === "u");
+    const mt = mesmoTipo;
+    const feble = mesmoTipo && !forte && cc === "i";
+    const pc = palabras(c.significado);
+    const ov = [...pi].some(w => pc.has(w));
+    return { c, forte, feble, ov: ov && mt, p: (forte ? 4 : feble ? 1 : 0) + (ov && mt ? 2 : 0) };
+  }).sort((a, b) => b.p - a.p);
+
+  const best = puntuados[0];
+  const empate = puntuados.filter(x => x.p === best.p).length > 1;
+
+  if (!empate && (best.forte || best.ov)) return { candidatos: [best.c] };
+  if (best.p === 0 && item.significado) return { candidatos: [] }; // homógrafo distinto: entrada nova
+  return { dubidosa: true, candidatos: cands };
+}
 
 // ---------------------------------------------------------------
 // Ler a lista do curso
@@ -123,17 +184,14 @@ for (const item of lista) {
   if (!key || vistas.has(formas(item.voz))) continue;
   vistas.add(formas(item.voz));
 
-  let candidatos = indice.get(key) || [];
+  const escolla = escoller(item, indice.get(key) || []);
 
-  if (candidatos.length > 1) {
-    const exactos = candidatos.filter(c => formas(c.voz) === formas(item.voz));
-    if (exactos.length === 1) candidatos = exactos;
-  }
-
-  if (candidatos.length > 1) {
-    informe.dubidosas.push({ item, candidatos });
+  if (escolla.dubidosa) {
+    informe.dubidosas.push({ item, candidatos: escolla.candidatos });
     continue;
   }
+
+  const candidatos = escolla.candidatos;
 
   if (candidatos.length === 1) {
     const c = candidatos[0];
@@ -179,6 +237,7 @@ const seccion = (titulo, rows) => {
   rows.forEach(r => out.push(`- ${r}`));
 };
 
+seccion("Cambian de curso", informe.marcadas.filter(x => x.antes).map(({ item, c, antes }) => `${c.voz}${antes ? ` (antes ${antes})` : ""}`));
 seccion("Novas", informe.novas.map(({ item }) => `${item.voz}: ${item.significado}`));
 seccion("Dubidosas", informe.dubidosas.map(({ item, candidatos }) =>
   `${item.voz} → ${candidatos.map(c => `«${c.voz}: ${c.significado}»`).join(" / ")}`));
@@ -211,8 +270,11 @@ for (const item of novas.sort((a, b) => collator.compare(sortKey(b.voz), sortKey
   // localizar a sección (## A, ## Β...) comparando sen acentos
   let inicio = lines.findIndex(l => /^##\s+/.test(l) && norm(l.replace(/^##\s+/, "")).toUpperCase() === norm(letra).toUpperCase());
   if (inicio === -1) {
-    // non existe: engadila ao final
-    lines.push("", `## ${letra}`, "", texto);
+    // non existe: creala no seu lugar alfabético
+    const seguinte = lines.findIndex(l => /^##\s+/.test(l) &&
+      collator.compare(norm(l.replace(/^##\s+/, "")), norm(letra)) > 0);
+    if (seguinte === -1) lines.push("", `## ${letra}`, "", texto);
+    else lines.splice(seguinte, 0, `## ${letra}`, "", texto, "");
     continue;
   }
 
