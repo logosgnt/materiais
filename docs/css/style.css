@@ -121,18 +121,13 @@ h1, h2, h3 { line-height: 1.2; }
 
 .widget { margin-bottom: 26px; }
 .widget h2 {
-  margin: 0 0 8px;
-  padding: 4px 8px;
-  background: var(--box);
-  border-left: 3px solid var(--faint);
-  color: var(--muted);
-  font-size: 0.85rem;
+  margin: 0 0 6px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  font-size: 1rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
-.widget.latin h2 { border-left-color: var(--latin); }
-.widget.greek h2 { border-left-color: var(--greek); }
 
 .widget ul { margin: 0; padding: 0; list-style: none; }
 .widget li { padding: 3px 0 3px 8px; }

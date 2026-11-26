@@ -25,18 +25,17 @@
       <p class="breadcrumb"><a href="../">Vocabulario</a> › Latín</p>
       <h1 class="page-title subject-latin">Vocabulario de latín</h1>
       <p id="print-info"></p>
-      <p class="page-intro">Vocabulario común de 4.º ESO a 2.º BAC. Cada curso inclúe o vocabulario dos anteriores. Podes buscar polo enunciado, por calquera forma (abduxi, tuli…) ou polo significado.</p>
+      <p class="page-intro">Busca polo enunciado, por calquera forma (abduxi, tuli…) ou polo significado.</p>
 
       <section class="toolbar" aria-label="Filtros do vocabulario">
         <div class="toolbar-row">
           <label for="search">Buscar:</label>
           <input id="search" class="field" type="search" placeholder="amo, abduxi, terra…" autocomplete="off" spellcheck="false">
         </div>
-        <div id="cursos" class="cursos" role="group" aria-label="Curso" hidden></div>
         <div id="letters" aria-label="Letra inicial"></div>
         <div class="status">
           <p id="count" aria-live="polite"></p>
-          <p class="actions"><button id="print-btn" type="button">Imprimir</button> · <a href="./vocabulario_latin.pdf">PDF completo</a></p>
+          <p class="actions">PDF: <a href="./vocabulario_latin_4ESO.pdf">4.º ESO</a> · <a href="./vocabulario_latin_1BAC.pdf">1.º BAC</a> · <a href="./vocabulario_latin.pdf">2.º BAC</a></p>
         </div>
       </section>
 
@@ -48,7 +47,7 @@
     </footer>
   </div>
   <script>
-    window.VOCABULARIO_CONFIG = { mode: "latin", dataUrl: "./vocabulario_latin.json", cursos: true };
+    window.VOCABULARIO_CONFIG = { mode: "latin", dataUrl: "./vocabulario_latin.json", cursos: true, selector: false };
   </script>
   <script src="../core/vocabulario.js"></script>
 </body>

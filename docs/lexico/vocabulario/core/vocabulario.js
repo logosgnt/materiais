@@ -66,7 +66,7 @@ fetch(DATA_URL)
       .sort((a, b) => collator.compare(a.sortKey, b.sortKey));
 
     if (search) search.value = state.q;
-    if (USE_CURSOS) createCursos();
+    if (USE_CURSOS && config.selector !== false) createCursos();
     update();
   })
   .catch(err => {

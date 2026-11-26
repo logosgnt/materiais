@@ -25,7 +25,7 @@
       <p class="breadcrumb"><a href="../">Vocabulario</a> › Grego</p>
       <h1 class="page-title subject-greek">Vocabulario de grego</h1>
       <p id="print-info"></p>
-      <p class="page-intro">Léxico dos textos de Grego I e II. Podes buscar en grego, con letras latinas (logos → λόγος) ou polo significado.</p>
+      <p class="page-intro">Busca en grego, con letras latinas (logos → λόγος) ou polo significado.</p>
 
       <section class="toolbar" aria-label="Filtros do vocabulario">
         <div class="toolbar-row">
@@ -35,7 +35,7 @@
         <div id="letters" aria-label="Letra inicial"></div>
         <div class="status">
           <p id="count" aria-live="polite"></p>
-          <p class="actions"><button id="print-btn" type="button">Imprimir</button> · <a href="./vocabulario_grego.pdf">PDF completo</a></p>
+          <p class="actions"><a href="./vocabulario_grego.pdf">PDF</a></p>
         </div>
       </section>
 
@@ -47,7 +47,7 @@
     </footer>
   </div>
   <script>
-    window.VOCABULARIO_CONFIG = { mode: "greek", dataUrl: "./vocabulario_grego.json", cursos: false };
+    window.VOCABULARIO_CONFIG = { mode: "greek", dataUrl: "./vocabulario_grego.json", cursos: false, selector: false };
   </script>
   <script src="../core/vocabulario.js"></script>
 </body>

@@ -13,7 +13,6 @@
     return '<li><a href="' + href + '" target="_blank" rel="noopener">' + label + "</a></li>";
   }
 
-  var vocabLatin = root + "/lexico/vocabulario/latin/";
 
   var html =
     '<a class="skip-link" href="#main">Saltar ao contido</a>' +
@@ -30,19 +29,12 @@
     '<aside class="sidebar" id="sidebar" aria-label="Menú">' +
       '<nav class="widget"><h2>Navegación</h2><ul>' +
         item("inicio", root + "/", "Inicio") +
-        item("vocab-latin", vocabLatin, "Vocabulario de latín") +
+        item("vocab-latin", root + "/lexico/vocabulario/latin/", "Vocabulario de latín") +
         item("vocab-grego", root + "/lexico/vocabulario/grego/", "Vocabulario de grego") +
         item("dicionarios", root + "/lexico/diccionarios.html", "Dicionarios") +
         item("recursos", root + "/recursos/", "Blogs e webs") +
       "</ul></nav>" +
-      '<div class="widget latin"><h2>Latín por cursos</h2><ul>' +
-        item("", vocabLatin + "?curso=4ESO", "4.º ESO") +
-        item("", vocabLatin + "?curso=1BAC", "1.º BAC (Latín I)") +
-        item("", vocabLatin + "?curso=2BAC", "2.º BAC (Latín II)") +
-      "</ul></div>" +
-      '<div class="widget greek"><h2>Teoría e exercicios</h2><ul>' +
-        ext("https://moronbandin.github.io/latout/", "Latín") +
-        ext("https://moronbandin.github.io/grego/", "Grego") +
+      '<div class="widget"><h2>Ligazóns</h2><ul>' +
         ext("https://moronbandin.github.io/pau/", "PAU Clásicas") +
       "</ul></div>" +
     "</aside>";
