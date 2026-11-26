@@ -351,13 +351,6 @@ function renderEntry(e) {
     }
   }
 
-  if (USE_CURSOS && e.curso) {
-    const badge = document.createElement("span");
-    badge.className = "curso-badge";
-    badge.textContent = cursoLabel(e.curso);
-    div.appendChild(badge);
-  }
-
   return div;
 }
 
