@@ -3,41 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vocabulario</title>
+  <title>Vocabulario · Latín e Grego</title>
   <link rel="stylesheet" href="../../css/style.css">
 </head>
 
 <body>
 
-  <h1>Vocabulario</h1>
-  <p style="text-align:center; opacity:.7;">
-    Selecciona a materia para consultar o vocabulario correspondente.
-  </p>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../../">Latín <span>&amp;</span> Grego</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../../">Inicio</a>
+        <a href="./" aria-current="page">Vocabulario</a>
+        <a href="../diccionarios.html">Dicionarios</a>
+        <a href="../../recursos/">Recursos</a>
+      </nav>
+    </div>
+  </header>
 
-  <div class="dashboard">
+  <main class="page">
 
-    <!-- PANEL VOCABULARIO -->
-    <div class="panel">
-      <h2>Materias</h2>
+    <h1>Vocabulario</h1>
+    <p class="lead">Escolle a materia. No latín podes ver só o vocabulario ata o teu curso.</p>
 
-      <div class="panel-grid">
+    <div class="cards">
 
-        <a class="card" href="./grego/index.html">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=fL3l97yLsvL3&format=png&color=000000">
-          <strong>Grego</strong>
-          <p>Listaxe alfabética · vocabulario de curso</p>
-        </a>
-
-        <a class="card" href="./latin/index.html">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=UbieiONdMZXZ&format=png&color=000000">
-          <strong>Latín</strong>
-          <p>Vocabulario básico e etimoloxías</p>
-        </a>
-
+      <div class="card feature">
+        <span class="glyph" aria-hidden="true">L</span>
+        <a class="main-link" href="./latin/"><strong>Latín</strong></a>
+        <p>Vocabulario común de 4.º ESO a 2.º BAC. Cada curso inclúe o dos anteriores.</p>
+        <div class="chips">
+          <a class="chip" href="./latin/?curso=4ESO">4.º ESO</a>
+          <a class="chip" href="./latin/?curso=1BAC">1.º BAC</a>
+          <a class="chip" href="./latin/?curso=2BAC">2.º BAC</a>
+        </div>
       </div>
+
+      <div class="card feature">
+        <span class="glyph" aria-hidden="true">Γ</span>
+        <a class="main-link" href="./grego/"><strong>Grego</strong></a>
+        <p>Listaxe alfabética do vocabulario de curso. Pódese buscar escribindo con letras latinas.</p>
+      </div>
+
     </div>
 
-  </div>
+  </main>
 
 </body>
 </html>

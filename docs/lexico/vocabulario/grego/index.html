@@ -3,44 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vocabulario de Grego</title>
+  <title>Vocabulario de Grego · Latín e Grego</title>
+  <link rel="stylesheet" href="../../../css/style.css">
   <link rel="stylesheet" href="../core/vocabulario.css">
 </head>
 
-<body class="vocabulario-page">
+<body class="vocab-page">
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../../../">Latín <span>&amp;</span> Grego</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../../../">Inicio</a>
+        <a href="../" aria-current="page">Vocabulario</a>
+        <a href="../../diccionarios.html">Dicionarios</a>
+        <a href="../../../recursos/">Recursos</a>
+      </nav>
+    </div>
+  </header>
+
   <main class="page">
 
-    <h1>Vocabulario de Grego</h1>
-    <p class="lead">Listaxe alfabética de vocabulario fundamental.</p>
+    <p class="crumbs"><a href="../">Vocabulario</a> › Grego</p>
+    <h1>Vocabulario de grego</h1>
+    <p id="print-info"></p>
+    <p class="lead">Listaxe alfabética do vocabulario de curso. Podes buscar en grego, en letras latinas (logos → λογος) ou polo significado.</p>
 
     <section class="toolbar" aria-label="Filtros do vocabulario">
-      <input id="search" placeholder="Buscar (logos, anabainw, etc.)">
-      <div id="letters"></div>
-      <p id="count" aria-live="polite"></p>
+      <input id="search" type="search" placeholder="Buscar: λόγος, logos, casa…" autocomplete="off" spellcheck="false" aria-label="Buscar no vocabulario">
+      <div id="letters" aria-label="Letra inicial"></div>
+      <div class="status">
+        <p id="count" aria-live="polite"></p>
+        <div class="actions">
+          <button id="print-btn" type="button">Imprimir</button>
+          <a href="./vocabulario_grego.pdf">PDF completo</a>
+        </div>
+      </div>
     </section>
 
     <div id="results"></div>
 
-    <p class="footer-link">
-      <a id="pdf-btn" href="./vocabulario_grego.pdf">Abrir PDF</a>
-    </p>
-
-    <p class="footer-link">
-      <a href="../">← Volver á portada</a>
-    </p>
-
   </main>
 
-  <!-- CONFIGURACIÓN -->
   <script>
     window.VOCABULARIO_CONFIG = {
       mode: "greek",
       dataUrl: "./vocabulario_grego.json",
-      title: "Grego"
+      cursos: false
     };
   </script>
-
-  <!-- MOTOR -->
   <script src="../core/vocabulario.js"></script>
+
 </body>
 </html>

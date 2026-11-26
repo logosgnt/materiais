@@ -3,95 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Diccionarios — Latín e Grego</title>
+  <title>Dicionarios · Latín e Grego</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-  <h1>Diccionarios</h1>
-  <p style="text-align:center; opacity:.7;">
-    Consulta rápida de todos os diccionarios en liña para Grego e Latín.
-  </p>
-
-  <!-- DASHBOARD -->
-  <div class="dashboard">
-
-    <!-- PANEL — GREGO -->
-    <div class="panel">
-      <h2>Grego</h2>
-      <div class="panel-grid">
-
-        <a class="card" href="https://logeion.uchicago.edu" target="_blank">
-          <img class="favicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fb/45/b5/fb45b5af-36f0-9539-85f8-2c2334a6f170/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg">
-          <strong>Logeion</strong>
-          <p>LSJ, Dicionario bilingüe, Frases de exemplo</p>
-        </a>
-
-        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&la=greek" target="_blank">
-          <img class="favicon" src="../assets/perseus.png">
-          <strong>Perseus Morphology</strong>
-          <p>Análise morfolóxica e dicionario</p>
-        </a>
-
-        <a class="card" href="./vocabulario/vox.pdf" target="_blank">
-          <img class="favicon" src="https://m.media-amazon.com/images/I/61n1q5scQ1L._AC_UF1000,1000_QL80_.jpg">
-          <strong>Diccionario Griego Clásico</strong>
-          <p>PDF completo (castelán)</p>
-        </a>
-
-        <a class="card" href="https://www.dicciogriego.es/index.php#lemas" target="_blank">
-          <img class="favicon" src="https://www.estudiosclasicos.org/wp-content/uploads/diccionariologo.jpg">
-          <strong>DiccioGrego</strong>
-          <p>Diccionario escolar en español</p>
-        </a>
-
-      </div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../">Latín <span>&amp;</span> Grego</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="../">Inicio</a>
+        <a href="../lexico/vocabulario/">Vocabulario</a>
+        <a href="../lexico/diccionarios.html" aria-current="page">Dicionarios</a>
+        <a href="../recursos/">Recursos</a>
+      </nav>
     </div>
+  </header>
 
-    <!-- PANEL — LATÍN -->
-    <div class="panel">
+  <main class="page">
+
+    <h1>Dicionarios</h1>
+    <p class="lead">Dicionarios en liña e en PDF para traducir e consultar a morfoloxía.</p>
+
+    <section class="section">
       <h2>Latín</h2>
-      <div class="panel-grid">
-
-        <a class="card" href="https://logeion.uchicago.edu" target="_blank">
-          <img class="favicon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/fb/45/b5/fb45b5af-36f0-9539-85f8-2c2334a6f170/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg">
-          <strong>Logeion Latín</strong>
-          <p>Lewis & Short · Dic. escolar · Frases</p>
+      <div class="cards">
+        <a class="card" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
+          <strong>Logeion</strong>
+          <p>Lewis &amp; Short, dicionario escolar e frases de exemplo</p>
+          <span class="domain">logeion.uchicago.edu</span>
         </a>
-
-        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&la=la" target="_blank">
-          <img class="favicon" src="../assets/perseus.png">
+        <a class="card" href="https://outils.biblissima.fr/en/collatinus-web/" target="_blank" rel="noopener">
+          <strong>Collatinus</strong>
+          <p>Analizador, dicionario e conxugador</p>
+          <span class="domain">outils.biblissima.fr</span>
+        </a>
+        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=la" target="_blank" rel="noopener">
           <strong>Perseus Morphology</strong>
           <p>Análise morfolóxica e dicionario</p>
+          <span class="domain">perseus.tufts.edu</span>
         </a>
-
-        <a class="card" href="./vocabulario/vox_lat.pdf" target="_blank">
-          <img class="favicon" src="https://m.media-amazon.com/images/I/71PB8NeNMlL._AC_UF350,350_QL50_.jpg">
-          <strong>Diccionario Latín</strong>
-          <p>PDF completo (castelán)</p>
-        </a>
-
-        <a class="card" href="https://latin-dictionary.net/" target="_blank">
-          <img class="favicon" src="https://m.media-amazon.com/images/I/81G0aM8wKFL._AC_UF1000,1000_QL80_.jpg">
+        <a class="card" href="https://latin-dictionary.net/" target="_blank" rel="noopener">
           <strong>Latin Dictionary</strong>
-          <p>Diccionario básico en liña</p>
+          <p>Dicionario básico en liña</p>
+          <span class="domain">latin-dictionary.net</span>
         </a>
-
-        <a class="card" href="https://outils.biblissima.fr/en/collatinus-web/" target="_blank">
-          <img class="favicon" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Tarquinius-Collatinus.jpg">
-          <strong>Collatinus</strong>
-          <p>Analizador, diccionario e conxugador</p>
+        <a class="card" href="./vocabulario/latin/vox_lat.pdf" target="_blank" rel="noopener">
+          <strong>Dicionario de latín</strong>
+          <p>PDF completo (castelán)</p>
+          <span class="domain">PDF</span>
         </a>
-
       </div>
-    </div>
+    </section>
 
-  </div> <!-- /dashboard -->
+    <section class="section">
+      <h2>Grego</h2>
+      <div class="cards">
+        <a class="card" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
+          <strong>Logeion</strong>
+          <p>LSJ, dicionario bilingüe e frases de exemplo</p>
+          <span class="domain">logeion.uchicago.edu</span>
+        </a>
+        <a class="card" href="https://www.dicciogriego.es/index.php#lemas" target="_blank" rel="noopener">
+          <strong>DiccioGriego</strong>
+          <p>Dicionario escolar en español</p>
+          <span class="domain">dicciogriego.es</span>
+        </a>
+        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=greek" target="_blank" rel="noopener">
+          <strong>Perseus Morphology</strong>
+          <p>Análise morfolóxica e dicionario</p>
+          <span class="domain">perseus.tufts.edu</span>
+        </a>
+        <a class="card" href="./vocabulario/vox.pdf" target="_blank" rel="noopener">
+          <strong>Dicionario de grego clásico</strong>
+          <p>PDF completo (castelán)</p>
+          <span class="domain">PDF</span>
+        </a>
+      </div>
+    </section>
 
-  <p class="footer-link">
-    <a href="./">← Volver á portada</a>
-  </p>
+  </main>
 
 </body>
 </html>

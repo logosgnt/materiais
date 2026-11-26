@@ -1,173 +1,344 @@
-:root {
-  --vocab-bg: #f6f3ee;
-  --vocab-surface: #fffaf2;
-  --vocab-text: #1f1c18;
-  --vocab-muted: #6f675f;
-  --vocab-line: rgba(31, 28, 24, 0.12);
-  --vocab-accent: #7c5c2e;
-  --vocab-accent-soft: #efe3d0;
-  --vocab-max: 900px;
+/* Páxinas de vocabulario (usa os tokens de ../../css/style.css) */
+
+.vocab-page .page {
+  max-width: 880px;
 }
 
-body.vocabulario-page {
-  margin: 0;
-  background:
-    radial-gradient(circle at top left, rgba(124, 92, 46, 0.16), transparent 30rem),
-    var(--vocab-bg);
-  color: var(--vocab-text);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.5;
+.vocab-page .lead {
+  margin-bottom: 1.2rem;
 }
 
-.vocabulario-page * {
-  box-sizing: border-box;
-}
-
-.vocabulario-page .page {
-  max-width: var(--vocab-max);
-  margin: auto;
-  padding: 2rem 1rem;
-}
-
-.vocabulario-page h1 {
-  margin: 0 0 0.4rem;
-  font-size: clamp(2rem, 8vw, 4rem);
-  line-height: 0.95;
-  letter-spacing: -0.04em;
-}
-
-.lead {
-  margin: 0 0 1.5rem;
-  color: var(--vocab-muted);
-}
+/* ---------- Barra de ferramentas ---------- */
 
 .toolbar {
   position: sticky;
   top: 0;
-  z-index: 1;
-  padding: 0.8rem 0 1rem;
-  background: linear-gradient(to bottom, var(--vocab-bg) 70%, rgba(246, 243, 238, 0));
+  z-index: 2;
+  padding: 0.75rem 0 0.6rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
 }
 
 #search {
   width: 100%;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--vocab-line);
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--line-strong);
   border-radius: 999px;
-  background: var(--vocab-surface);
-  color: var(--vocab-text);
+  background: var(--surface);
+  color: var(--text);
   font: inherit;
   font-size: 1rem;
 }
 
 #search:focus {
-  border-color: var(--vocab-accent);
-  outline: 3px solid var(--vocab-accent-soft);
+  border-color: var(--accent);
+  outline: 3px solid var(--accent-soft);
 }
 
+/* Selector de curso */
+.cursos {
+  display: flex;
+  margin-top: 0.7rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.seg {
+  flex: 1 1 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.4rem;
+  border: 0;
+  border-left: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.seg:first-child {
+  border-left: 0;
+}
+
+.seg small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.seg:hover {
+  background: var(--surface-hover);
+}
+
+.seg[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+.seg[aria-pressed="true"] small {
+  color: inherit;
+  opacity: 0.8;
+}
+
+.cursos-help {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Letras */
 #letters {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 1rem 0 0.6rem;
+  gap: 0.3rem;
+  margin: 0.7rem 0 0.5rem;
 }
 
 .letter-chip {
-  padding: 0.4rem 0.65rem;
-  border: 1px solid var(--vocab-line);
-  border-radius: 999px;
-  cursor: pointer;
-  background: var(--vocab-surface);
-  color: var(--vocab-text);
+  min-width: 2rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
   font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
 }
 
-.letter-chip.active,
-.letter-chip:hover {
-  background: var(--vocab-accent);
-  color: white;
+.letter-chip:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.letter-chip[aria-pressed="true"] {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+}
+
+.letter-chip:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
 #count {
-  color: var(--vocab-muted);
-  font-size: 0.9rem;
+  margin: 0;
 }
 
-#results {
-  border-top: 1px solid var(--vocab-line);
+.actions {
+  display: flex;
+  gap: 0.9rem;
+}
+
+.actions a,
+.actions button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.actions a:hover,
+.actions button:hover {
+  color: var(--text);
+}
+
+/* ---------- Entradas ---------- */
+
+.letter-heading {
+  margin: 1.6rem 0 0.2rem;
+  font-size: 1.5rem;
+  color: var(--accent);
 }
 
 .entry {
-  padding: 0.75rem 0;
-  border-bottom: 1px solid var(--vocab-line);
+  position: relative;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.02rem;
 }
 
 .headword,
 .subterm {
-  color: var(--vocab-text);
+  font-family: var(--serif);
   font-weight: 700;
-}
-
-.greek {
-  font-family: "Times New Roman", Times, serif;
-  font-weight: 700;
+  font-size: 1.08em;
 }
 
 .meaning {
-  color: var(--vocab-muted);
+  color: var(--muted);
+}
+
+a.ref {
+  color: var(--accent);
+  font-family: var(--serif);
+  font-weight: 700;
+  text-underline-offset: 2px;
+}
+
+.curso-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.45rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  vertical-align: 0.12em;
+  white-space: nowrap;
 }
 
 .subs {
-  margin: 0.35rem 0 0.1rem 1.2rem;
+  margin: 0.3rem 0 0.1rem 1.2rem;
   padding: 0;
-  color: var(--vocab-muted);
+  color: var(--muted);
 }
 
 .subs li {
-  margin: 0.15rem 0;
+  margin: 0.12rem 0;
+}
+
+.subs .subterm {
+  color: var(--text);
 }
 
 .sub-note {
-  margin-top: 0.12rem;
+  margin-top: 0.1rem;
   padding-left: 0.8rem;
 }
 
 .empty {
   margin: 1.5rem 0;
   padding: 1rem;
-  border: 1px solid var(--vocab-line);
+  border: 1px solid var(--line);
   border-radius: 12px;
-  background: var(--vocab-surface);
-  color: var(--vocab-muted);
+  background: var(--surface);
+  color: var(--muted);
 }
 
-#pdf-btn {
-  display: block;
-  margin: 2.5rem auto;
-  padding: 0.7rem 1.4rem;
-  border: 1px solid var(--vocab-line);
-  border-radius: 999px;
-  background: var(--vocab-text);
-  color: var(--vocab-bg);
-  cursor: pointer;
-  font: inherit;
+#print-info,
+.print-only {
+  display: none;
 }
 
-.footer-link {
-  margin-top: 2rem;
-  text-align: center;
-}
-
-.footer-link a {
-  color: var(--vocab-muted);
-}
-
-@media (max-width: 700px) {
-  .vocabulario-page .page {
-    padding: 1.2rem 0.85rem;
-  }
-
+@media (max-width: 600px) {
   .toolbar {
     position: static;
+  }
+
+  .seg {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    font-size: 0.85rem;
+  }
+
+  #letters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.3rem;
+    scrollbar-width: thin;
+  }
+
+  .letter-chip {
+    flex: 0 0 auto;
+  }
+}
+
+/* ---------- Impresión: branco e negro, dúas columnas ---------- */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+
+  :root {
+    --text: #000;
+    --muted: #000;
+    --accent: #000;
+    --line: #bbb;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 9.5pt;
+  }
+
+  .site-header,
+  .crumbs,
+  .lead,
+  .toolbar,
+  .vocab-footer {
+    display: none !important;
+  }
+
+  .vocab-page .page {
+    max-width: none;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: 16pt;
+    margin: 0 0 2pt;
+  }
+
+  #print-info {
+    display: block;
+    margin: 0 0 8pt;
+    font-size: 9pt;
+  }
+
+  #results {
+    columns: 2;
+    column-gap: 8mm;
+  }
+
+  .letter-heading {
+    margin: 6pt 0 2pt;
+    font-size: 12pt;
+    break-after: avoid;
+  }
+
+  .entry {
+    padding: 1.5pt 0;
+    border-bottom: 0;
+    font-size: 9.5pt;
+    break-inside: avoid;
+  }
+
+  .meaning,
+  .subs {
+    color: #000;
+  }
+
+  a.ref {
+    text-decoration: none;
+    font-style: italic;
+  }
+
+  .curso-badge {
+    display: none;
   }
 }

@@ -50,8 +50,6 @@
 
 - acceptus: ver accipio
 
-- acceptus: ver accipio
-
 - Accerronia, Accerroniae: Acerronia (nome propio)
 
 - accido, accidere, accidi: suceder
@@ -989,8 +987,6 @@
 - circum, prep. + ac.: arredor de
 
 - circumeo, circumire, circumii: recorrer, visitar, rodear
-
-- circumflectere cursum: xirar, volver dando un rodeo
 
 - circumflectere cursum: xirar, volver dando un rodeo
 
@@ -2417,8 +2413,6 @@
 
 - fidem fallere: faltar á palabra dada
 
-- fidem fallere: faltar a la palabra dada
-
 - Fidentinus, Fidentini: Fidentino
 
 - fides, fidei (f.): lealdade, fidelidade
@@ -3800,8 +3794,6 @@
   1. medius fidius!: a boa fe que
 
 - mei: ver ego
-
-- mei loco: no meu lugar
 
 - mei loco: no meu lugar
 
@@ -5621,8 +5613,6 @@
 
 - rem referre: contar o sucedido
 
-- rem referre: contar o sucedido
-
 - remaneo, remanere, remansi, remansum: quedarse
 
 - remansi: ver remaneo
@@ -5670,8 +5660,6 @@
 - repulsus, -a, -um: rexeitado
 
 - requiro, -ere, -isivi, -situm: preguntar, buscar
-
-- res adversae: a adversidade
 
 - res adversae: a adversidade
 

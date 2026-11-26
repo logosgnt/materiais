@@ -1,349 +1,448 @@
 (() => {
-// -----------------------------
-// Configuración (desde HTML)
-// -----------------------------
+// ------------------------------------------------------------
+// Configuración (desde o HTML)
+// ------------------------------------------------------------
 const config = window.VOCABULARIO_CONFIG || {};
-const MODE = config.mode || window.MODE || "greek";
-const DATA_URL = config.dataUrl || window.DATA_URL || "vocabulario_grego.json";
-const TITLE = config.title || "";
+const MODE = config.mode === "latin" ? "latin" : "greek";
+const DATA_URL = config.dataUrl || "vocabulario_grego.json";
+const USE_CURSOS = Boolean(config.cursos);
 
-// -----------------------------
-let data = [];
-let currentLetter = "Todo";
-let currentQuery = "";
+const CURSOS = [
+  { id: "4ESO", label: "4.º ESO" },
+  { id: "1BAC", label: "1.º BAC" },
+  { id: "2BAC", label: "2.º BAC" }
+];
+const CURSO_ORDE = Object.fromEntries(CURSOS.map((c, i) => [c.id, i]));
+const cursoLabel = id => (CURSOS.find(c => c.id === id) || {}).label || id;
 
 const GREEK_ALPHABET = [
-  "Α","Β","Γ","Δ","Ε","Ζ","Η","Θ",
-  "Ι","Κ","Λ","Μ","Ν","Ξ","Ο","Π",
-  "Ρ","Σ","Τ","Υ","Φ","Χ","Ψ","Ω"
+  "Α","Β","Γ","Δ","Ε","Ζ","Η","Θ","Ι","Κ","Λ","Μ",
+  "Ν","Ξ","Ο","Π","Ρ","Σ","Τ","Υ","Φ","Χ","Ψ","Ω"
 ];
+const LATIN_ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+const ALPHABET = MODE === "greek" ? GREEK_ALPHABET : LATIN_ALPHABET;
+const LOCALE = MODE === "greek" ? "el" : "gl";
 
-const results = document.getElementById("results");
-const search = document.getElementById("search");
-const lettersDiv = document.getElementById("letters");
-const count = document.getElementById("count");
+// ------------------------------------------------------------
+// Elementos
+// ------------------------------------------------------------
+const $ = id => document.getElementById(id);
+const results = $("results");
+const search = $("search");
+const lettersDiv = $("letters");
+const cursosDiv = $("cursos");
+const count = $("count");
+const printBtn = $("print-btn");
+const printInfo = $("print-info");
 
-// -----------------------------
-// Cargar JSON
-// -----------------------------
-if (!results || !lettersDiv) {
-  throw new Error("Faltan os contedores #results ou #letters para renderizar o vocabulario.");
-}
+// ------------------------------------------------------------
+// Estado (sincronizado coa URL: ?curso=1BAC&q=amo&letra=A)
+// ------------------------------------------------------------
+const params = new URLSearchParams(location.search);
+const state = {
+  q: params.get("q") || "",
+  curso: USE_CURSOS && CURSO_ORDE[(params.get("curso") || "").toUpperCase()] !== undefined
+    ? params.get("curso").toUpperCase()
+    : "",
+  letra: params.get("letra") || ""
+};
 
+let data = [];
+
+// ------------------------------------------------------------
+// Carga
+// ------------------------------------------------------------
 fetch(DATA_URL)
   .then(res => {
-    if (!res.ok) {
-      throw new Error(`Non se puido cargar ${DATA_URL} (${res.status})`);
-    }
+    if (!res.ok) throw new Error(`${DATA_URL}: ${res.status}`);
     return res.json();
   })
   .then(json => {
-    data = json.map(e => ({
-      ...e,
-      initial: getInitial(e.voz)
-    }));
+    const collator = new Intl.Collator(LOCALE);
+    data = json
+      .filter(e => e.voz)
+      .map(e => prepare(e))
+      .sort((a, b) => collator.compare(a.sortKey, b.sortKey));
 
-    data.sort((a, b) =>
-      normalize(a.voz).localeCompare(
-        normalize(b.voz),
-        MODE === "greek" ? "el" : "es"
-      )
-    );
-
-    createLetters();
-    applyFilters();
+    if (search) search.value = state.q;
+    if (USE_CURSOS) createCursos();
+    update();
   })
   .catch(err => {
-    console.error("Erro cargando JSON:", err);
-    showMessage(`Non se puido cargar o vocabulario${TITLE ? ` de ${TITLE}` : ""}. Revisa que exista o ficheiro JSON configurado.`);
+    console.error("Erro cargando o vocabulario:", err);
+    showMessage("Non se puido cargar o vocabulario. Proba a recargar a páxina.");
   });
 
-// -----------------------------
-// Busca
-// -----------------------------
+function prepare(e) {
+  const vozNorm = normalize(e.voz);
+  const tokens = vozNorm
+    .split(/[\s,;/()]+/)
+    .map(t => t.replace(/^-+/, ""))
+    .filter(Boolean);
+  const ref = (e.significado || "").match(/^(?:ver|=)\s+(.+)$/);
+
+  return {
+    ...e,
+    initial: getInitial(e.voz),
+    sortKey: vozNorm.replace(/^[^\p{L}]+/u, ""),
+    tokens,
+    vozNorm,
+    sigNorm: normalize(e.significado),
+    ref: ref ? ref[1].trim() : null
+  };
+}
+
+// ------------------------------------------------------------
+// Eventos
+// ------------------------------------------------------------
+let timer = null;
 if (search) {
   search.addEventListener("input", () => {
-    currentQuery = search.value.trim();
-    applyFilters();
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      state.q = search.value.trim();
+      if (state.q) state.letra = "";
+      update();
+    }, 90);
+  });
+
+  search.addEventListener("keydown", ev => {
+    if (ev.key === "Escape") {
+      search.value = "";
+      state.q = "";
+      update();
+    }
   });
 }
 
-// -----------------------------
+document.addEventListener("keydown", ev => {
+  if (ev.key === "/" && document.activeElement !== search) {
+    ev.preventDefault();
+    search?.focus();
+  }
+});
+
+if (printBtn) printBtn.addEventListener("click", () => window.print());
+
+results.addEventListener("click", ev => {
+  const link = ev.target.closest("a.ref");
+  if (!link) return;
+  ev.preventDefault();
+  state.q = link.dataset.q;
+  state.letra = "";
+  if (search) search.value = state.q;
+  update();
+  search?.scrollIntoView({ block: "nearest" });
+});
+
+// ------------------------------------------------------------
 // Filtros
-// -----------------------------
-function applyFilters() {
-  const q = normalize(currentQuery);
-
-  const qLatin = MODE === "greek"
-    ? normalize(latinToGreek(currentQuery))
-    : null;
-
-  const filtered = data.filter(e => {
-    const voz = normalize(e.voz);
-    const sig = normalize(e.significado);
-
-    const matchesQuery =
-      currentQuery === "" ||
-      sig.includes(q) ||
-      voz.startsWith(q) ||
-      (MODE === "greek" && qLatin && voz.startsWith(qLatin));
-
-    const matchesLetter =
-      currentLetter === "Todo" || e.initial === currentLetter;
-
-    return matchesQuery && matchesLetter;
-  });
-
-  render(filtered);
+// ------------------------------------------------------------
+function inCurso(e) {
+  if (!state.curso) return true;
+  return e.curso !== undefined && CURSO_ORDE[e.curso] <= CURSO_ORDE[state.curso];
 }
 
-// -----------------------------
+function score(e, q, qAlt) {
+  if (!q) return 0;
+  const starts = t => t.startsWith(q) || (qAlt && t.startsWith(qAlt));
+  if (e.tokens[0] && starts(e.tokens[0])) return e.tokens[0] === q || e.tokens[0] === qAlt ? 1 : 2;
+  if (e.tokens.some(starts)) return 3;
+  if (e.vozNorm.includes(q) || (qAlt && e.vozNorm.includes(qAlt))) return 4;
+  if (e.sigNorm.includes(q)) return 5;
+  return 0;
+}
+
+function update() {
+  const q = normalize(state.q);
+  const qAlt = MODE === "greek" ? normalize(latinToGreek(state.q)) : null;
+
+  const base = data.filter(inCurso);
+  let list = base;
+
+  if (q) {
+    list = base
+      .map(e => ({ e, s: score(e, q, qAlt) }))
+      .filter(x => x.s > 0)
+      .sort((a, b) => a.s - b.s)
+      .map(x => x.e);
+  }
+
+  createLetters(base);
+
+  if (state.letra) list = list.filter(e => e.initial === state.letra);
+
+  render(list, Boolean(q), base.length);
+  syncUrl();
+}
+
+function syncUrl() {
+  const p = new URLSearchParams();
+  if (state.curso) p.set("curso", state.curso);
+  if (state.q) p.set("q", state.q);
+  if (state.letra) p.set("letra", state.letra);
+  const qs = p.toString();
+  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+}
+
+// ------------------------------------------------------------
+// Cursos
+// ------------------------------------------------------------
+function createCursos() {
+  if (!cursosDiv) return;
+  cursosDiv.hidden = false;
+  cursosDiv.innerHTML = "";
+
+  const options = [{ id: "", label: "Todo" }, ...CURSOS];
+  options.forEach(c => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "seg";
+    btn.dataset.curso = c.id;
+    const total = c.id ? data.filter(e => e.curso && CURSO_ORDE[e.curso] <= CURSO_ORDE[c.id]).length : data.length;
+    btn.innerHTML = `<span>${c.label}</span><small>${total}</small>`;
+    btn.addEventListener("click", () => {
+      state.curso = c.id;
+      state.letra = "";
+      markCursos();
+      update();
+    });
+    cursosDiv.appendChild(btn);
+  });
+
+  markCursos();
+}
+
+function markCursos() {
+  cursosDiv?.querySelectorAll(".seg").forEach(b => {
+    b.setAttribute("aria-pressed", String(b.dataset.curso === state.curso));
+  });
+}
+
+// ------------------------------------------------------------
+// Letras
+// ------------------------------------------------------------
+function createLetters(base) {
+  if (!lettersDiv) return;
+  const present = new Set(base.map(e => e.initial));
+  lettersDiv.innerHTML = "";
+
+  const make = (letter, label) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "letter-chip";
+    btn.textContent = label;
+    btn.setAttribute("aria-pressed", String(state.letra === letter));
+    if (letter && !present.has(letter)) btn.disabled = true;
+    btn.addEventListener("click", () => {
+      state.letra = letter;
+      if (letter && state.q) {
+        state.q = "";
+        if (search) search.value = "";
+      }
+      update();
+    });
+    lettersDiv.appendChild(btn);
+  };
+
+  make("", "Todo");
+  ALPHABET.forEach(l => make(l, l));
+}
+
+// ------------------------------------------------------------
 // Render
-// -----------------------------
-function render(list) {
+// ------------------------------------------------------------
+function render(list, isSearch, baseTotal) {
   results.innerHTML = "";
-  updateCount(list.length);
+  updateCount(list.length, baseTotal, isSearch);
+  updatePrintInfo();
 
   if (list.length === 0) {
-    showMessage("Non hai resultados para esa busca.");
+    if (state.curso && baseTotal === 0) {
+      showMessage(`Aínda non hai palabras marcadas para ${cursoLabel(state.curso)}. Mentres tanto, podes consultar todo o vocabulario en «Todo».`);
+    } else {
+      showMessage("Non hai resultados para esa busca.");
+    }
     return;
   }
 
+  const frag = document.createDocumentFragment();
+  let section = null;
+
   list.forEach(e => {
+    if (!isSearch && e.initial !== section) {
+      section = e.initial;
+      const h = document.createElement("h2");
+      h.className = "letter-heading";
+      h.textContent = section;
+      frag.appendChild(h);
+    }
+    frag.appendChild(renderEntry(e));
+  });
+
+  results.appendChild(frag);
+}
+
+function renderEntry(e) {
+  const div = document.createElement("div");
+  div.className = "entry";
+
+  const head = document.createElement("span");
+  head.className = "headword";
+  head.lang = MODE === "greek" ? "grc" : "la";
+  head.textContent = e.voz;
+  div.appendChild(head);
+
+  if (e.ref) {
+    const sep = document.createElement("span");
+    sep.className = "meaning";
+    const verb = e.significado.startsWith("=") ? " = " : " → ver ";
+    sep.append(verb);
+    const a = document.createElement("a");
+    a.className = "ref";
+    a.href = `?q=${encodeURIComponent(e.ref)}`;
+    a.dataset.q = e.ref.split(/[\s,]+/)[0];
+    a.lang = head.lang;
+    a.textContent = e.ref;
+    sep.appendChild(a);
+    div.appendChild(sep);
+  } else if (e.significado) {
     const { main, subs } = parseMeaning(e.significado);
-
-    const div = document.createElement("div");
-    div.className = "entry";
-
-    const headword = document.createElement("span");
-    headword.className = `headword ${MODE === "greek" ? "greek" : "latin"}`;
-    headword.textContent = e.voz;
-    div.appendChild(headword);
-    div.append(": ");
-
-    const meaning = document.createElement("span");
-    meaning.className = "meaning";
-    meaning.textContent = main;
-    div.appendChild(meaning);
-
-    if (subs.length > 0) {
+    if (main) {
+      div.append(": ");
+      const meaning = document.createElement("span");
+      meaning.className = "meaning";
+      meaning.textContent = main;
+      div.appendChild(meaning);
+    }
+    if (subs.length) {
       const ul = document.createElement("ul");
       ul.className = "subs";
-
       subs.forEach(s => {
         const li = document.createElement("li");
-        appendStructuredSubentry(li, s);
-
+        appendStructuredSubentry(li, s, head.lang);
         ul.appendChild(li);
       });
-
       div.appendChild(ul);
     }
+  }
 
-    results.appendChild(div);
-  });
+  if (USE_CURSOS && e.curso) {
+    const badge = document.createElement("span");
+    badge.className = "curso-badge";
+    badge.textContent = cursoLabel(e.curso);
+    div.appendChild(badge);
+  }
+
+  return div;
 }
 
 function showMessage(text) {
   results.innerHTML = "";
-  updateCount(0);
-
   const p = document.createElement("p");
   p.className = "empty";
   p.textContent = text;
   results.appendChild(p);
 }
 
-function updateCount(total) {
+function updateCount(shown, baseTotal, isSearch) {
   if (!count) return;
-
-  const label = total === 1 ? "entrada" : "entradas";
-  count.textContent = `${total} ${label}`;
+  const filtered = isSearch || state.letra;
+  const label = n => `${n} ${n === 1 ? "entrada" : "entradas"}`;
+  count.textContent = filtered ? `${shown} de ${label(baseTotal)}` : label(shown);
 }
 
-// -----------------------------
-// Parse significado
-// -----------------------------
-function parseMeaning(text) {
-  const lines = text.split("\n");
+function updatePrintInfo() {
+  if (!printInfo) return;
+  const parts = [];
+  if (state.curso) {
+    const idx = CURSO_ORDE[state.curso];
+    const prev = CURSOS.slice(0, idx).map(c => c.label);
+    parts.push(`Vocabulario ata ${cursoLabel(state.curso)}${prev.length ? ` (inclúe ${prev.join(" e ")})` : ""}`);
+  }
+  if (state.q) parts.push(`Busca: «${state.q}»`);
+  if (state.letra) parts.push(`Letra ${state.letra}`);
+  printInfo.textContent = parts.join(" · ");
+}
 
+// ------------------------------------------------------------
+// Significados con subentradas
+// ------------------------------------------------------------
+function parseMeaning(text) {
   const main = [];
   const subs = [];
-  let currentSub = null;
-
-  lines.forEach(l => {
+  text.split("\n").forEach(l => {
     const line = l.trim();
     if (!line) return;
-
     if (/^\d+\./.test(line)) {
-      currentSub = line.replace(/^\d+\.\s*/, "");
-      subs.push(currentSub);
+      subs.push(line.replace(/^\d+\.\s*/, ""));
+    } else if (subs.length) {
+      subs[subs.length - 1] += `\n${line}`;
     } else {
-      if (currentSub) {
-        subs[subs.length - 1] += `\n${line}`;
-      } else {
-        main.push(line);
-      }
+      main.push(line);
     }
   });
-
-  return {
-    main: main.join(" "),
-    subs
-  };
+  return { main: main.join(" "), subs };
 }
 
-function appendStructuredSubentry(container, text) {
-  const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
-  if (lines.length === 0) return;
-
-  appendSubLine(container, lines[0], true);
-
+function appendStructuredSubentry(container, text, lang) {
+  const lines = text.split("\n").map(l => l.trim()).filter(Boolean);
+  if (!lines.length) return;
+  appendSubLine(container, lines[0], true, lang);
   lines.slice(1).forEach(line => {
     const extra = document.createElement("div");
     extra.className = "sub-note";
-    appendSubLine(extra, line, false);
+    appendSubLine(extra, line, false, lang);
     container.appendChild(extra);
   });
 }
 
-function appendSubLine(container, text, highlightTerm) {
-  const separator = text.indexOf(":");
-
-  if (separator > -1 && highlightTerm) {
-    const subterm = document.createElement("span");
-    subterm.className = `subterm ${MODE === "greek" ? "greek" : "latin"}`;
-    subterm.textContent = text.slice(0, separator);
-    container.appendChild(subterm);
-    container.append(`:${text.slice(separator + 1)}`);
+function appendSubLine(container, text, highlight, lang) {
+  const sep = text.indexOf(":");
+  if (sep > -1 && highlight) {
+    const term = document.createElement("span");
+    term.className = "subterm";
+    term.lang = lang;
+    term.textContent = text.slice(0, sep);
+    container.appendChild(term);
+    container.append(`:${text.slice(sep + 1)}`);
     return;
   }
-
   container.append(text);
 }
 
-// -----------------------------
-// Letras
-// -----------------------------
-function createLetters() {
-  lettersDiv.innerHTML = "";
-
-  const all = createBtn("Todo");
-  lettersDiv.appendChild(all);
-
-  const alphabet = MODE === "greek"
-    ? GREEK_ALPHABET
-    : "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-
-  alphabet.forEach(l => {
-    const btn = createBtn(l);
-    lettersDiv.appendChild(btn);
-  });
-
-  updateActive();
-}
-
-function createBtn(letter) {
-  const btn = document.createElement("button");
-  btn.textContent = letter;
-  btn.className = "letter-chip";
-
-  btn.onclick = () => {
-    currentLetter = letter;
-    updateActive();
-    applyFilters();
-  };
-
-  return btn;
-}
-
-function updateActive() {
-  document.querySelectorAll(".letter-chip").forEach(b => {
-    b.classList.toggle("active", b.textContent === currentLetter);
-  });
-}
-
-// -----------------------------
+// ------------------------------------------------------------
 // Normalización
-// -----------------------------
+// ------------------------------------------------------------
 function normalize(str) {
-  if (MODE === "greek") return normalizeGreek(str);
-  return normalizeText(str);
-}
-
-function normalizeGreek(str) {
-  return (str || "")
+  let s = (str || "")
     .toLowerCase()
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/ς/g, "σ")
-    .replace(/\s+/g, "");
+    .replace(/[̀-ͯ]/g, "");
+  if (MODE === "greek") return s.replace(/ς/g, "σ").replace(/\s+/g, " ").trim();
+  return s.replace(/j/g, "i").replace(/v/g, "u").replace(/\s+/g, " ").trim();
 }
 
-function normalizeText(str) {
-  return (str || "")
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/\s+/g, "");
-}
-
-// -----------------------------
-// Inicial
-// -----------------------------
 function getInitial(voz) {
-  if (MODE === "greek") return getGreekInitial(voz);
-  const clean = normalizeText(voz);
-  return clean?.[0]?.toUpperCase() || "#";
-}
-
-function getGreekInitial(voz) {
-  const clean = voz
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "");
-
-  for (let c of clean) {
+  const clean = (voz || "").normalize("NFD").replace(/[̀-ͯ]/g, "");
+  for (const c of clean) {
     const u = c.toUpperCase();
-    if (GREEK_ALPHABET.includes(u)) return u;
+    if (ALPHABET.includes(u)) return u;
   }
-
   return "#";
 }
 
-// -----------------------------
-// Latín → grego (básico)
-// -----------------------------
+// Latín → grego (básico), para buscar no grego con teclado latino
 function latinToGreek(str) {
-  return (str || "")
-    .toLowerCase()
-    .replace(/ph/g,"φ")
-    .replace(/f/g,"φ")
-    .replace(/th/g,"θ")
-    .replace(/ch/g,"χ")
-    .replace(/ps/g,"ψ")
-    .replace(/ks/g,"ξ")
-    .replace(/3/g,"ξ")
-    .replace(/8/g,"θ")
-    .replace(/a/g,"α")
-    .replace(/b/g,"β")
-    .replace(/g/g,"γ")
-    .replace(/d/g,"δ")
-    .replace(/e/g,"ε")
-    .replace(/z/g,"ζ")
-    .replace(/h/g,"η")
-    .replace(/i/g,"ι")
-    .replace(/k/g,"κ")
-    .replace(/l/g,"λ")
-    .replace(/m/g,"μ")
-    .replace(/n/g,"ν")
-    .replace(/x/g,"χ")
-    .replace(/o/g,"ο")
-    .replace(/p/g,"π")
-    .replace(/r/g,"ρ")
-    .replace(/s/g,"σ")
-    .replace(/t/g,"τ")
-    .replace(/u/g,"υ")
-    .replace(/y/g,"υ")
-    .replace(/w/g,"ω");
+  const pairs = [
+    ["ph","φ"],["th","θ"],["ch","χ"],["ps","ψ"],["ks","ξ"],
+    ["f","φ"],["3","ξ"],["8","θ"],["a","α"],["b","β"],["g","γ"],["d","δ"],
+    ["e","ε"],["z","ζ"],["h","η"],["i","ι"],["k","κ"],["c","κ"],["l","λ"],["m","μ"],
+    ["n","ν"],["x","χ"],["o","ο"],["p","π"],["r","ρ"],["s","σ"],["t","τ"],
+    ["u","υ"],["y","υ"],["w","ω"]
+  ];
+  let s = (str || "").toLowerCase();
+  pairs.forEach(([a, b]) => { s = s.split(a).join(b); });
+  return s;
 }
 })();

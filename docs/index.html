@@ -4,77 +4,111 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Recursos de Latín e Grego</title>
+  <meta name="description" content="Vocabulario, dicionarios e recursos do departamento de Latín e Grego.">
   <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
 
-  <h1>Recursos de Latín e Grego</h1>
-  <p style="text-align:center; opacity:.7;">
-    Dashboard de acceso rápido a todos os materiais do curso.
-  </p>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="./">Latín <span>&amp;</span> Grego</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="./" aria-current="page">Inicio</a>
+        <a href="./lexico/vocabulario/">Vocabulario</a>
+        <a href="./lexico/diccionarios.html">Dicionarios</a>
+        <a href="./recursos/">Recursos</a>
+      </nav>
+    </div>
+  </header>
 
-  <!-- ====================== -->
-  <!--      DASHBOARD         -->
-  <!-- ====================== -->
+  <main class="page">
 
-  <div class="dashboard">
+    <h1>Recursos de Latín e Grego</h1>
+    <p class="lead">Vocabulario dos cursos, dicionarios e ligazóns para traballar na aula e na casa.</p>
 
-    <!-- PANEL 1 — LÉXICO -->
-    <div class="panel">
-      <h2>Léxico</h2>
-      <div class="panel-grid">
+    <form class="quick-search" action="./lexico/vocabulario/latin/" method="get" role="search">
+      <label class="visually-hidden" for="q">Buscar unha palabra</label>
+      <input id="q" name="q" type="search" placeholder="Buscar unha palabra: amo, terra, λόγος…" autocomplete="off">
+      <select id="materia" aria-label="Materia">
+        <option value="latin">Latín</option>
+        <option value="grego">Grego</option>
+      </select>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <section class="section">
+      <h2>Vocabulario</h2>
+      <div class="cards">
+
+        <div class="card feature">
+          <span class="glyph" aria-hidden="true">L</span>
+          <a class="main-link" href="./lexico/vocabulario/latin/"><strong>Latín</strong></a>
+          <p>Vocabulario común de 4.º ESO a 2.º BAC. Cada curso inclúe o dos anteriores.</p>
+          <div class="chips">
+            <a class="chip" href="./lexico/vocabulario/latin/?curso=4ESO">4.º ESO</a>
+            <a class="chip" href="./lexico/vocabulario/latin/?curso=1BAC">1.º BAC</a>
+            <a class="chip" href="./lexico/vocabulario/latin/?curso=2BAC">2.º BAC</a>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <span class="glyph" aria-hidden="true">Γ</span>
+          <a class="main-link" href="./lexico/vocabulario/grego/"><strong>Grego</strong></a>
+          <p>Listaxe alfabética do vocabulario de curso. Pódese buscar escribindo con letras latinas.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Consulta</h2>
+      <div class="cards">
 
         <a class="card" href="./lexico/diccionarios.html">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=wvQVovrcFjsn&format=png&color=000000">
-          <strong>Diccionarios</strong>
-          <p>Acceso aos principais diccionarios en liña</p>
+          <strong>Dicionarios</strong>
+          <p>Logeion, Perseus, Collatinus e outros dicionarios en liña.</p>
         </a>
 
-        <a class="card" href="./lexico/vocabulario/index.html">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=zr1a66gAt6E6&format=png&color=000000">
-          <strong>Vocabulario</strong>
-          <p>Listas completas de vocabulario</p>
-        </a>
-
-      </div>
-    </div>
-
-    <!-- PANEL 2 — RECURSOS -->
-    <div class="panel">
-      <h2>Recursos</h2>
-      <div class="panel-grid">
-
-        <a class="card" href="./recursos/index.html">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=2EoznY9ByBXD&format=png&color=000000">
+        <a class="card" href="./recursos/">
           <strong>Blogs e webs</strong>
-          <p>Selección de recursos didácticos</p>
+          <p>Selección de espazos didácticos doutros docentes.</p>
         </a>
 
       </div>
-    </div>
+    </section>
 
-    <!-- PANEL 3 — MATERIAS -->
-    <div class="panel">
+    <section class="section">
       <h2>Materias</h2>
-      <div class="panel-grid">
+      <div class="cards">
 
-        <a class="card" href="https://moronbandin.github.io/grego/">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=fL3l97yLsvL3&format=png&color=000000">
-          <strong>Grego</strong>
-          <p>Teoría, exercicios e materiais</p>
+        <a class="card" href="https://moronbandin.github.io/latout/" target="_blank" rel="noopener">
+          <strong>Latín</strong>
+          <p>Teoría, exercicios e materiais.</p>
         </a>
 
-        <a class="card" href="https://moronbandin.github.io/latout/">
-          <img class="favicon" src="https://img.icons8.com/?size=100&id=UbieiONdMZXZ&format=png&color=000000">
-          <strong>Latín</strong>
-          <p>Teoría, exercicios e materiais</p>
+        <a class="card" href="https://moronbandin.github.io/grego/" target="_blank" rel="noopener">
+          <strong>Grego</strong>
+          <p>Teoría, exercicios e materiais.</p>
         </a>
 
       </div>
-    </div>
+    </section>
 
-  </div> <!-- /dashboard -->
+  </main>
+
+  <footer class="site-footer">
+    Departamento de Latín e Grego
+  </footer>
+
+  <script>
+    // A busca rápida vai ao vocabulario da materia escollida
+    const form = document.querySelector(".quick-search");
+    const materia = document.getElementById("materia");
+    form.addEventListener("submit", () => {
+      form.action = `./lexico/vocabulario/${materia.value}/`;
+    });
+  </script>
 
 </body>
 </html>
