@@ -4,50 +4,60 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vocabulario · Latín e Grego</title>
+  <meta name="description" content="Vocabulario de latín e grego.">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("tema"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230c1b2e'/%3E%3Ctext x='20' y='26' font-family='Georgia, serif' font-size='17' fill='%23ffffff' text-anchor='middle'%3ELg%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Gentium+Book+Plus:wght@400;700&display=swap">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
 
-<body>
+<body data-root="../.." data-page="vocab">
+  <script src="../../js/site.js"></script>
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="brand" href="../../">Latín <span>&amp;</span> Grego</a>
-      <nav class="site-nav" aria-label="Principal">
-        <a href="../../">Inicio</a>
-        <a href="./" aria-current="page">Vocabulario</a>
-        <a href="../diccionarios.html">Dicionarios</a>
-        <a href="../../recursos/">Recursos</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="page">
-
-    <h1>Vocabulario</h1>
-    <p class="lead">Escolle a materia. No latín podes ver só o vocabulario ata o teu curso.</p>
-
-    <div class="cards">
-
-      <div class="card feature">
-        <span class="glyph" aria-hidden="true">L</span>
-        <a class="main-link" href="./latin/"><strong>Latín</strong></a>
-        <p>Vocabulario común de 4.º ESO a 2.º BAC. Cada curso inclúe o dos anteriores.</p>
-        <div class="chips">
-          <a class="chip" href="./latin/?curso=4ESO">4.º ESO</a>
-          <a class="chip" href="./latin/?curso=1BAC">1.º BAC</a>
-          <a class="chip" href="./latin/?curso=2BAC">2.º BAC</a>
+  <div class="content-area">
+    <main id="main">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Vocabulario</p>
+          <h1>Vocabulario</h1>
+          <p>Escolle a materia. No latín podes ver só o vocabulario ata o teu curso.</p>
+        </header>
+        <div class="subject-grid page-body">
+          <div class="glass-card subject-card latin">
+            <p class="kicker">Materia</p>
+            <h2>Latín</h2>
+            <ul>
+              <li><a href="./latin/?curso=4ESO">Ata 4.º ESO</a><span>textos de 4.º</span></li>
+              <li><a href="./latin/?curso=1BAC">Ata 1.º BAC</a><span>Latín I</span></li>
+              <li><a href="./latin/?curso=2BAC">Ata 2.º BAC</a><span>Fedro e Eutropio</span></li>
+            </ul>
+            <a class="btn btn-latin btn-small" href="./latin/">Abrir</a>
+          </div>
+          <div class="glass-card subject-card greek">
+            <p class="kicker">Materia</p>
+            <h2>Grego</h2>
+            <ul>
+              <li><a href="./grego/">Léxico dos textos</a><span>Grego I e II</span></li>
+              <li><a href="./grego/vocabulario_grego.pdf">Versión para imprimir</a><span>PDF</span></li>
+            </ul>
+            <a class="btn btn-greek btn-small" href="./grego/">Abrir</a>
+          </div>
         </div>
       </div>
+    </main>
 
-      <div class="card feature">
-        <span class="glyph" aria-hidden="true">Γ</span>
-        <a class="main-link" href="./grego/"><strong>Grego</strong></a>
-        <p>Listaxe alfabética do vocabulario de curso. Pódese buscar escribindo con letras latinas.</p>
-      </div>
-
-    </div>
-
-  </main>
+    <footer class="site-footer">
+      <p>Departamento de Latín e Grego · Materiais de apoio para o alumnado de 4.º ESO a 2.º BAC.</p>
+    </footer>
+  </div>
 
 </body>
 </html>

@@ -34,6 +34,7 @@ const cursosDiv = $("cursos");
 const count = $("count");
 const printBtn = $("print-btn");
 const printInfo = $("print-info");
+results.classList.add(MODE === "greek" ? "vocab-greek" : "vocab-latin");
 
 // ------------------------------------------------------------
 // Estado (sincronizado coa URL: ?curso=1BAC&q=amo&letra=A)

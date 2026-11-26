@@ -218,6 +218,8 @@
 
 - Ἁλπηνός, -οῦ: alpeno (cidade próxima ás Termópilas)
 
+- Ἀλυάττης: Aliates
+
 - Ἅλυς, -εως: Halis (río de Asia Menor)
 
 - Ἀλφειός, -οῦ: Alfeo
@@ -286,6 +288,8 @@
 
 - ἀναξυρίδες: anaxaridas (especie de botíns)
 
+- ἀναξυρίς, -δος: pantalón longo
+
 - ἀναπαύομαι: descansar
 
 - ἀναπέμπω: elevar
@@ -338,6 +342,8 @@
 
 - ἀνέῳγα: perf. de ἀνοίγω
 
+- ἀνέῳξα: aor. de ἀνοίγω
+
 - ἀνήρ, ἀνδρός: home varón
 
 - ἀνθίσταμαι: resistir
@@ -385,6 +391,8 @@
 - ἀπαγωγή, -ῆς: condución
 
 - ἄπαιδος, -ον: sen fillos
+
+- ἄπαις, -αιδος: sen fillos
 
 - ἀπάλλαξις, -εως: retirada, fuxida
 
@@ -474,6 +482,8 @@
 
 - ἀποσφάζω: degolar
 
+- ἀποσφάττω: degolar
+
 - ἀποσῴζω: levar san e salvo
 
 - ἀποτέμνω: cortar
@@ -547,6 +557,7 @@
 - ἀρχιτέκτων, -ονος: arquitecto
 
 - ἄρχω: comezar; gobernar  (+ xen.); originar; (med.) + inf.: comezar a.
+  1. ἄρχομαι +inf.: comezar a + inf.
 
 - ἄρχων, -οντος: xefe, gobernador, arconte
 
@@ -642,6 +653,8 @@
 
 - Ἀχαιοί, -ῶν: aqueos
 
+- ἀχαριστία, -ας: ingratitude
+
 - ἀχάριστος, -ον: ingrato
 
 - ἄχθομαι, ἀχθέσομαι, ἠχθέσθην: desgustarse (+ dat.)
@@ -714,6 +727,8 @@
 
 - Βοιωτία, -ας: Beocia (rexión ao norte da Ática)
 
+- Βοιώτιος, -α, -ον: Beocio, de Beocia
+
 - Βοιωτός, -α, -ον: beocio, de Beocia
 
 - βορά, -ᾶς: cebo
@@ -784,6 +799,8 @@
 
 - γένος, -ους: raza
 
+- γεραιός, -ά, -όν: vello
+
 - Γέργιθες, -ων: Xerxitas, habitantes de Xerxis
 
 - γέρων, -τρός: home vello
@@ -824,6 +841,8 @@
 - γνώμη, -ης: entendemento; opinión; proposta; intención
 
 - Γορδίας, -ου: Gordias
+
+- Γορδίης, -ου: Gordias
 
 - γράμμα, -ατος: letra; (plural) escritura
 
@@ -878,6 +897,8 @@
 - δεῖπνον, -ου: comida, o xantar
 
 - δέκα: dez
+
+- δεκαετής, -ές: de dez anos
 
 - δέκατος, -η, -ον: décimo
 
@@ -959,6 +980,8 @@
 
 - διακομίζω: transportar
 
+- διακόσιοι, -αι, -α: douscentos
+
 - διαλέγομαι: falar a (+ dat.), conversar con
 
 - διαλύω: disolver(se), desfacer, desprender; (med.) resolver
@@ -975,6 +998,8 @@
 
 - διαφέρει: difre, é diferente de (impersoal + xen./dat.)
 
+- διαφερόντως: sobre todo
+
 - διαφέρωπυς: sobre todo
 
 - διαφεύγω: escapar
@@ -987,11 +1012,15 @@
 
 - δίδωμι, δώσω, ἔδωκα, δέδωκα: dar
 
+- διεξέρχομαι: interpretar
+
 - διερχόμαι: interpretar
 
 - διέρχομαι: atravesar, relatar
 
 - διηγέομαι: relatar
+
+- διίσταμαι: separar, dividir
 
 - διΐστημι: separar, dividir
 
@@ -1002,6 +1031,8 @@
 - δικαστής, -οῦ: xuíz
 
 - δικάφαλος, -ον: de dúas cabezas
+
+- δικέφαλος, -ον: de dúas cabezas
 
 - δίκη, -ης: xustiza
 
@@ -1035,6 +1066,7 @@
 2. δοκεῖ μοι: paréceme ben
 
 - δοκέω, δόξω, ἔδοξα, δέδογμαι: parecer, crer
+  1. δοκεῖ, ἔδοξε (+dat. + infinitivo): parece (ben)
 
 - δόκιμος, -ου: reputado
 
@@ -1154,6 +1186,7 @@
 - εἴθε = εἰ
 
 - εἰκός, -ότος: verosímil, lóxico
+  1. (εἰκός ἐστι) + infin.: é lóxico que
 1. εἰκός ἐστι + inf.: é natural/lóxico que
 
 - εἴκοσι: vinte
@@ -1201,6 +1234,8 @@
 - εἰσκομίζω: (+ med.) Levar dentro
 
 - εἴσοδος, -ου: entrada
+
+- εἰσπίπτω: caer sobre
 
 - εἰσπλέω: navegar cara, atracar
 
@@ -1282,7 +1317,11 @@
 
 - ἐκφεύγω: fuxir
 
+- ἐλάα, -ας: oliveira
+
 - ἔλαβον: aor. de λαμβάνω
+
+- ἔλαθον: aor. de λανθάνω
 
 - ἐλαία, -ας: olivo
 
@@ -1305,6 +1344,8 @@
 - ἐλευθερόω: liberar
 
 - Ἐλευσίς, -ῖνος: eleusis (cidade sagrada próxima a Atenas)
+
+- ἐλεφάντινος, -η, -ον: de marfil
 
 - ἐλεφήντινος, -η, -ον: de marfil
 
@@ -1335,6 +1376,10 @@
 - ἐμβιβάζω: meter, embarcar
 
 - ἐμένω: quedar, permanecer
+
+- ἔμηνα: aor. de μαίνω
+
+- ἐμμένω: quedar, permanecer
 
 - ἔμμων: aor. de εἴωθα
 
@@ -1367,6 +1412,10 @@
 - ἔνδοξος, -ον: famoso
 
 - ἐνδύω: vestir
+
+- ἔνειμα: aor. de νέμω
+
+- ἔνειμι, ἐνέσομαι, ἐνῆν: estar en
 
 - ἕνεκα: (+ xen. anteposto) A causa de
 
@@ -1463,11 +1512,15 @@
 
 - ἐπανέρχομαι: (+ εἰς ou πρὸς + ac.) Volver, regresar
 
+- ἐπεί: despois que
+
 - ἐπειδάν: (+ subxuntivo) Despois de que
 
 - ἐπειδή: despois que; posto que
 
 - ἔπειμι: estar enriba
+
+- ἐπεισβαίνω: ir cara
 
 - ἔπειτα: despois
 
@@ -1484,8 +1537,19 @@
 - ἐπέσον: aor. de πίπτω
 
 - ἐπί: (+ ac.) Cara a; durante (+ xen., dat.) Enriba de; (+ dat.) A continuación de
+  1. ἐφ’ ᾧ: a condición de que
 
 - ἐπὶ τούτοις: nestas condicións
+
+- ἐπιβαίνω: (+xen.) montar
+
+- ἐπιβάτης, -ου: pasaxeiro
+
+- ἐπιβοηθέω: (+dat.) axudar
+
+- ἐπιβουλεύω: (+dat.) tramar, maquinar contra
+
+- ἐπιγίγνομαι: sobrevir, vir despois
 
 - ἐπίγραμμα, -ατος: inscrición
 
@@ -1547,6 +1611,8 @@
 
 - ἐπιχειρέω: (+ dat.) Intentar; emprender un ataque
 
+- ἐπιχώριος, -ον: do país, indíxena
+
 - ἐπίχωρος, -ον: do país, indíxena
 
 - ἕπομαι = ἐπέρχομαι
@@ -1559,9 +1625,13 @@
 
 - ἑπτά: sete
 
+- ἐπτόμην: aor. de πέτομαι
+
 - ἕπτος, -η, -ον: sétimo
 
 - ἑπτύμην: aor. de πέτομαι
+
+- ἐπυθόμην: aor. de πυνθάνομαι
 
 - ἐράω: (+ xen.) Namorarse de
 
@@ -1591,6 +1661,8 @@
 
 - Ἐρυθραίος, -α, -ον: de monte Eritano
 
+- Ἐρυμάνθιος, -α, -ον: Do monte Erimanto
+
 - ἔρχομαι, εἶμι, ἦλθον, ἐλήλυθα: vir, ir
 
 - ἐρωτάω, ἐρωτήσω, ἠρόμην, ἠρώτηκα: preguntar
@@ -1602,6 +1674,8 @@
 - ἐσκομίζω: levar, traer
 
 - ἑσπέρα, -ας: atardecer
+
+- ἑσπόμην: aor. de ἕπομαι
 
 - ἔστησα: aor. de ἵστημι
 
@@ -1632,6 +1706,8 @@
 - ἔτος, -ους: ano
 
 - ἔτραπον: aor. de τρέπω
+
+- ἔτρησα: aor. de τιτράω
 
 - ἔτρωσα: aor. de τιτρώσκω
 
@@ -1671,6 +1747,8 @@
 
 - εὐρύς, -εῖα, -ύ: ancho
 
+- Εὐρυσθεύς, -έως: Euristeo
+
 - Εὐρωπαῖος, -α, -ον: euristeo
 
 - εὐσέβεια, -ας: piedade
@@ -1690,6 +1768,10 @@
 - εὔχομαι: suplicar a (+ dat.)
 
 - ἔφαγον: aor. de ἐσθίω
+
+- ἐφέλκω: arrastrar
+
+- ἐφέστιος, -ον: protector do fogar
 
 - Ἥφαιστος, -ου: protector do fogar
 
@@ -1775,6 +1857,8 @@
 
 - ἡγέομαι: comandar (+ xen., dat.); considerar (+inf.)
 
+- ἡδέως: docemente
+
 - ἤδη: xa
 
 - ἥδιστα: máis docemente, máis agradablemente
@@ -1815,6 +1899,7 @@
 - ἡμεῖς: nós
 
 - ἡμέρα, -ας: día
+  1. καθ’ ἡμέραν: cada día
 1. καθ᾽ ἡμέραν: cada día
 
 - ἥμερος, -ον: manso
@@ -1852,6 +1937,8 @@
 - ἡσυχάζω: estar tranquilo, descansar
 
 - ἡσυχία, -ας: tranquilidade
+  1. δι’ ἡσυχίας: en calma
+  2. καθ’ ἡσυχίαν: con tranquilidade
 1. δι᾽ ἡσυχίας: en calma
 2. καθ᾽ ἡσυχίαν: con tranquilidade
 
@@ -1882,6 +1969,8 @@
 
 - θᾶσσον, θᾶττον: máis rápido
 
+- θάσσων, θᾶσσον: máis rápido
+
 - θαῦμα, -ατος: maravilla, cousa asombrosa
 
 - θαυμάζω: admirar (+ac); admirarase de (xen., dat.); preguntarse con admiración
@@ -1893,6 +1982,8 @@
 - θεάομαι: mirar
 
 - θέατρον, -ου: teatro
+
+- θέλγω: enfeitizar
 
 - Θεμιστοκλῆς, -ους: temistocles
 
@@ -1927,6 +2018,8 @@
 - Θήβη, -ης: teba (cidade de Asia Menor)
 
 - θῆλυς, -εια, -υ: feminino
+
+- θήρα, -ας: caza
 
 - θηράω: cazar
 
@@ -2002,6 +2095,8 @@
 - ἱμάτιον, -ου: manto
 
 - ἵνα:  (+ subxuntivo / optativo) para que
+
+- Ἰόλη, -ης: Iole
 
 - ἱππάζομαι: cabalgar
 
@@ -2128,6 +2223,8 @@
 
 - κάμνω, καμοῦμαι, ἔκαμον, κέκμηκα: estar cansado
 
+- Κάνη, -ης: Cane (monte de Asia Menor)
+
 - καπνός, -οῦ: fume
 
 - καππαδόκης, -ου: capadocio
@@ -2140,11 +2237,17 @@
 
 - καρπός, -οῦ: froito
 
+- καρτερός, -ά, -όν: forte
+
 - Καρχηδόνιος, -α, -ον: forte
 
 - Κασάνδρα, -ας: casandra
 
+- Κασσάνδρα, -ας: Casandra
+
 - κατά: (+ac.) por...(abaixo); en relación con; (+xen.) desde o alto de
+  1. κατ’ ἔτος: cada ano, de ano en ano
+  2. κατ’ εἰκός: probablemente
 1. κατὰ γῆν: por terra
 2. κατὰ μέσον: polo medio
 3. κατὰ μίαν ναῦν: en filas dunha nave
@@ -2166,6 +2269,8 @@
 - κατακαίω: queimar
 
 - κατάκειμαι: xacer
+
+- κατακοιμίζω: adormecer
 
 - καταλαμβάνω: coller, reter; ocupar
 
@@ -2193,6 +2298,8 @@
 
 - κατατείνω: esnaquizar
 
+- κατατέμνω: esnaquizar
+
 - κατατίθημι: colocar
 
 - κατατοξεύω: asaetear
@@ -2203,7 +2310,7 @@
 
 - καταφρονέω: desprezar (+xen.)
 
-- καταφυγή, -ῆς: refuxio, asilo
+- καταφυγή, -ῆς (ἡ): refuxio, asilo
 
 - καταχέω: derramar
 
@@ -2227,9 +2334,9 @@
 
 - κεῖμαι: xacer
 
-- κεῖνος, -ή, ὄν = ἐκεῖνος
+- κεῖνος, -ή, -ο = ἐκεῖνος
 
-- κελαινός, -ή, ὄν: escuro, negro
+- κελαινός, -ή, -όν: escuro, negro
 
 - κελεύω: mandar
 
@@ -2340,6 +2447,8 @@
 
 - κρέας, -ατος: (anaco de) carne
 
+- κρείσσων, -ον: máis forte
+
 - κρείττων, -ον: máis forte
 
 - κρήνη, -ης: fonte
@@ -2388,6 +2497,8 @@
 
 - κυλιδέω: rolar
 
+- κυλινδέω: rolar
+
 - Κυλλήνη, -ης: Cilene
 
 - κῦμα, ατος: onda
@@ -2395,6 +2506,8 @@
 - κυνός: xen. de κύων
 
 - Κύπρος, -ου, ἡ: Chipre
+
+- Κυρβασία, -ας: gorro persa
 
 - κυρέω: encontrar, obter; encontrarse con (+dat.)
 
@@ -2424,6 +2537,8 @@
 
 - Λακεδαιμόνιοι, -ων: lacedemonio
 
+- Λακεδαιμόνιος, -α, -ον: Lacedemonio
+
 - Λάκων, -ωνος: laconio, espartano
 
 - λακωνικός, -ή, -όν: laconio
@@ -2441,6 +2556,8 @@
 - λέγω, λέξω ou ἐρῶ, εἶπον, εἴρηκα: dicir, falar
 
 - λείπω, λείψω, ἔλιπον, λέλοιπα: deixar, abandonar; (med.) quedar atrás, ser inferior
+
+- Λέρνα, -ης: Lerna
 
 - Λερναῖος, -α, -ον: de Lerna
 
@@ -2615,6 +2732,8 @@
 - μεσημβρία, -ας: mediodía
 
 - μέσος, -η, -ον: medio
+  1. ἐν μέσῳ (+xen.): no medio de
+  2. κατὰ μέσον (+xen.): polo medio de
 1. ἐν μέσῳ: no medio de  (+xen.)
 2. κατὰ μέσον: polo medio de  (+xen.)
 
@@ -2631,6 +2750,8 @@
 - μετανίσταμαι, aor. μετανέστην: cambiar de posición
 
 - μεταξύ: entre
+
+- μεταπέμπομαι: mandar buscar
 
 - μεταπέμπω: mandar buscar
 
@@ -2653,11 +2774,15 @@
 
 - μηδέτερος, -α, -ον: ningún dos dous
 
+- Μηδικός, -ή, -όν: Médico, de Media
+
 - Μῆδος, -ου: medo, de Media (rexión do imperio persa)
 
 - μηκέτι: xa non
 
 - Μηλίεις, -εως: de Mélide (rexión da Tesalia)
+
+- Μηλιεύς, -έως: De Málide (rexión da Tesalia)
 
 - μῆλον, -ου: mazá.
 
@@ -2696,6 +2821,8 @@
 - Μίνως, -ωος: minos, rei de Creta
 
 - Μινώταυρος, -ου: minotauro
+
+- μίσγω: mesturar
 
 - μισέω: odiar
 
@@ -2760,6 +2887,8 @@
 - ναυάγιον, -ου: naufragio
 
 - ναυαρχεύω: mandar o exército naval
+
+- ναυαρχέω: mandar o exército naval
 
 - ναύαρχος, -ου: almirante
 
@@ -2873,6 +3002,8 @@
 
 - ὄγδοος, -η, -ον: oitavo
 
+- ὄδαξ: cos dentes
+
 - ὅδε, ἥδε, τόδε: este
 
 - ὁδός, οῦ, ἡ: camiño
@@ -2925,6 +3056,8 @@
 
 - οἰνοπωλεῖον, -ου: tenda de viño, pousada
 
+- οἰνοπώλιον, -ου: tenda de viño, pousada
+
 - οἶνος, -ου: viño
 
 - οἴομαι, ᾠήμην, οἰήσομαι, ᾠήθην: pensar, crer
@@ -2932,6 +3065,8 @@
 - οἷόν τ᾽ ἐστί: é posible
 
 - οἷος, -α, -ον: (tal...) cal
+  1. οἷός τ’ εἰμί: ser capaz
+  2. οἷόν τ’ ἐστί: é posible
 
 - οἷός τ᾽ εἰμί: ser capaz
 
@@ -2958,6 +3093,7 @@
 - ὀλίγιστος, η, ον: o máis pequeno, moi pouco
 
 - ὀλίγος, η, ον: pouco (adxectivo)
+  1. δι’ ὀλίγου: pronto, en pouco tempo
 1. δι᾽ ὀλίγου: pronto, en pouco tempo
 
 - ὀλίγῳ: pouco (adverbio)
@@ -3041,6 +3177,11 @@
 
 - ὀργίζω, ὤργισα: enfadar
 
+
+- ὀρέγω: estender
+
+- ὄρθιος, -ον: empinado
+  1. ὄρθιος νόμος: canto alto
 
 - ὀρθός, -ή, -όν: correcto, recto
 1. ὀρθῶς γιγνώσκω: estar seguro (coñecer correctamente)
@@ -3239,6 +3380,8 @@
 
 - Παρθενών, -ος: o Partenón
 
+- παρίσταμαι (+dat.): permanecer preto, soster
+
 - παρίστημι: permanecer preto, soster (+dat.)
 
 - παροράω: desprezar
@@ -3259,11 +3402,39 @@
 
 - πεδίον, -ου: chaira
 
+- πεζῇ: a pé
+
 - πεζός, -ή, -όν: pedestre, de a pé
 1. ὁ πεζός (στρατός): a infantería
 2. πεζῇ: a pé, por terra
 
 - πείθω: persuadir, convencer; inducir a alguén a facer algo; (voz media/pasiva) obedecer, confiar, deixarse convencer
+
+- πεῖρα, -ας: ensaio, intento
+
+- Πειραιεύς, Πειραιῶς, ὁ: O Pireo (porto de Atenas)
+
+- πειράω (+med): intentar, probar
+
+- πέλαγος: mar
+
+- Πελοποννήσιος, -α, -ον: Peloponesio, do Peloponeso
+
+- Πελοπόννησος, -ου, ἡ: Peloponeso
+
+- Πέλοψ, -οπος: Pélope
+
+- πέμπτος, -η, -ον: quinto
+
+- πέμπω: enviar
+
+- πένης, -ητος: pobre
+
+- πεντακόσιοι, -αι, -α: quiñentos
+
+- πέντε: cinco
+
+- πεντήκοντα: cincuenta
 
 - πέος, -ους: pene
 
@@ -3277,6 +3448,8 @@
 
 - περὶ πολλοῦ / πλείστου ποιοῦμαι: considerar de grande / grandísima importancia
 
+- περιαγγέλλω: divulgar
+
 - περιάγω: guiar ao redor
 
 - περιγγέλλω: divulgar
@@ -3286,6 +3459,8 @@
 - περίειμι: sobrevivir; ser superior
 
 - περιέχω: conter; (med.) agarrarse a (+xen.), pretender
+
+- περιίσταμαι: permanecer
 
 - Περικλῆς, -εους: pericles
 
@@ -3419,6 +3594,8 @@
 
 - πολεμικός, -ή, -όν: da guerra, guerreiro
 
+- πολέμιοι, -ίων: os inimigos
+
 - πολέμιος, -α, -ον: hostil, inimigo
 
 - πόλεμοι, -ων: os inimigos
@@ -3471,7 +3648,11 @@
 
 - πορθέω: saquear
 
+- πόρρω: adiante
+
 - Ποσειδῶν, -ῶνος: poseidón
+
+- προβαίνω: avanzar
 
 - πρόρρω: adiante
 
@@ -3496,6 +3677,7 @@
 - πότερος, -α, -ον: ¿cal?
 
 - που: (enclítico) nalgunha parte, dalgunha maneira
+  1. ποῦ γῆς: ¿en que lugar da terra?
 
 - ποῦ: ¿onde?
 
@@ -3728,6 +3910,8 @@
 
 - Σκύθης, -ου: Escita
 
+- Σκυθία, -ας: Escitia
+
 - Σκύλλη, -ης: Escila
 
 - σμικρός, -ά, -όν: pequeno
@@ -3764,6 +3948,8 @@
 - σπονδή, -ῆς: libación
 
 - σποράς, -άδος: esparcido
+
+- σπουδαῖος, -α, -ον: activo, áxil
 
 - σπουδή, -ῆς: presa
 1. σπουδῇ: apresuradamente, con presa
@@ -3806,6 +3992,8 @@
 
 - στρατιώτης, -ου: soldado
 
+- στρατοπεδεύομαι: acampar
+
 - στρατόπεδον, -ου: campamento
 
 - στρατός, -οῦ: exército
@@ -3816,6 +4004,8 @@
 
 - στυγέω: odiar
 
+- Στυμφάλιος, -α, -ον: De Estinfalos
+
 - Στυμφαλίς, -ίδος: de Estinfalos
 
 - Στυμφαλός, -α, -ον: de Estinfala
@@ -3825,6 +4015,8 @@
 - συγγνώμη, -ης: perdón
 
 - συγκαλέω: convocar
+
+- συγχόω: cubrir de terra, enterrar
 
 - συγχώνω: cubrir de terra, enterrar
 
@@ -3894,6 +4086,8 @@
 
 - σῦς, συός: porco, xabarín
 
+- συφειός, -οῦ: cortello
+
 - σφάζω, σφάξω, ἔσφαξα, ἔσφαγμαι: degollar
 
 - σφάλλω: enganar
@@ -3901,6 +4095,8 @@
 - σφᾶς, σφῶν, σφίσι(ν): (pronome reflexivo) eles.
 
 - σφειός, -οῦ: cortello
+
+- σφενδονήτης, -ου: hondeiro
 
 - σφενδονίτης, -ου: hondeiro
 
@@ -3993,9 +4189,13 @@
 
 - τεκνόω: enxendrar, procrear
 
+- τεκών, τεκόντος, ὁ: pai
+
 - τελευταῖος, -α, -ον: último
 
 - τελευταῖω: acabar; morrer
+
+- τελευτάω: acabar; morrer
 
 - τελευτή, -ῆς: fin
 
@@ -4275,6 +4475,8 @@
 
 - φθία, -ας: ptia
 
+- φθίω: consumir
+
 - φθογγή, -ῆς: ruído
 
 - φθονερός, -ή, -όν: envexoso
@@ -4350,6 +4552,10 @@
 - Φρύγιος, -α, -ον: frixio
 
 - φρύγω: asar
+
+- φρυκτός, -ή, -όν: asado
+
+- Φρύξ, -υγός: Frixio
 
 - φρυτός, ή, όν: asado
 

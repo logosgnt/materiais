@@ -4,60 +4,66 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blogs e webs · Latín e Grego</title>
+  <meta name="description" content="Blogs e webs de Latín e Grego.">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("tema"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230c1b2e'/%3E%3Ctext x='20' y='26' font-family='Georgia, serif' font-size='17' fill='%23ffffff' text-anchor='middle'%3ELg%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Gentium+Book+Plus:wght@400;700&display=swap">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body data-root=".." data-page="recursos">
+  <script src="../js/site.js"></script>
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="brand" href="../">Latín <span>&amp;</span> Grego</a>
-      <nav class="site-nav" aria-label="Principal">
-        <a href="../">Inicio</a>
-        <a href="../lexico/vocabulario/">Vocabulario</a>
-        <a href="../lexico/diccionarios.html">Dicionarios</a>
-        <a href="../recursos/" aria-current="page">Recursos</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="page">
-
-    <h1>Blogs e webs</h1>
-    <p class="lead">Selección de espazos didácticos para Latín, Grego e Cultura Clásica.</p>
-
-    <section class="section">
-      <h2>Recursos de profesorado</h2>
-      <div class="cards">
-        <a class="card" href="https://latinlatinlatin.wordpress.com/" target="_blank" rel="noopener">
-          <strong>latinlatinlatin</strong>
-          <p>Materiais de Latín e Cultura Clásica</p>
-          <span class="domain">latinlatinlatin.wordpress.com</span>
-        </a>
-        <a class="card" href="https://iespedrosoto.es/departamentos/latin/text.html" target="_blank" rel="noopener">
-          <strong>IES Pedro Soto</strong>
-          <p>Textos, exercicios e teoría</p>
-          <span class="domain">iespedrosoto.es</span>
-        </a>
-        <a class="card" href="https://sanjuanbosco.es/aulos/index.htm#AUL%C3%93S" target="_blank" rel="noopener">
-          <strong>AULÓS</strong>
-          <p>Clásicas: recursos estruturados</p>
-          <span class="domain">sanjuanbosco.es</span>
-        </a>
-        <a class="card" href="https://clasicasnieto.wordpress.com/griego-1o/" target="_blank" rel="noopener">
-          <strong>Clásicas Nieto</strong>
-          <p>Materiais de Grego I e II</p>
-          <span class="domain">clasicasnieto.wordpress.com</span>
-        </a>
-        <a class="card" href="http://clasicashuelin.es/scauro.htm" target="_blank" rel="noopener">
-          <strong>Clásicas Huelin · Scauro</strong>
-          <p>Recursos amplos para Latín e Grego</p>
-          <span class="domain">clasicashuelin.es</span>
-        </a>
+  <div class="content-area">
+    <main id="main">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Recursos</p>
+          <h1>Blogs e webs</h1>
+          <p>Selección de espazos didácticos para Latín, Grego e Cultura Clásica.</p>
+        </header>
+        <div class="glass-card link-list page-body">
+          <a class="link-row" href="https://latinlatinlatin.wordpress.com/" target="_blank" rel="noopener">
+            <span class="ref">Blogue</span>
+            <span class="link-row-body"><h3>latinlatinlatin</h3><p>Materiais de Latín e Cultura Clásica</p></span>
+            <span class="domain">latinlatinlatin.wordpress.com</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://iespedrosoto.es/departamentos/latin/text.html" target="_blank" rel="noopener">
+            <span class="ref">Web</span>
+            <span class="link-row-body"><h3>IES Pedro Soto</h3><p>Textos, exercicios e teoría</p></span>
+            <span class="domain">iespedrosoto.es</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://sanjuanbosco.es/aulos/index.htm#AUL%C3%93S" target="_blank" rel="noopener">
+            <span class="ref">Web</span>
+            <span class="link-row-body"><h3>AULÓS</h3><p>Clásicas: recursos estruturados</p></span>
+            <span class="domain">sanjuanbosco.es</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://clasicasnieto.wordpress.com/griego-1o/" target="_blank" rel="noopener">
+            <span class="ref">Blogue</span>
+            <span class="link-row-body"><h3>Clásicas Nieto</h3><p>Materiais de Grego I e II</p></span>
+            <span class="domain">clasicasnieto.wordpress.com</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="http://clasicashuelin.es/scauro.htm" target="_blank" rel="noopener">
+            <span class="ref">Web</span>
+            <span class="link-row-body"><h3>Clásicas Huelin · Scauro</h3><p>Recursos amplos para Latín e Grego</p></span>
+            <span class="domain">clasicashuelin.es</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+        </div>
       </div>
-    </section>
+    </main>
 
-  </main>
+    <footer class="site-footer">
+      <p>Departamento de Latín e Grego · Materiais de apoio para o alumnado de 4.º ESO a 2.º BAC.</p>
+    </footer>
+  </div>
 
 </body>
 </html>

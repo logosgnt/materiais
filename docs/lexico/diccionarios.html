@@ -4,86 +4,96 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dicionarios · Latín e Grego</title>
+  <meta name="description" content="Dicionarios de latín e grego.">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("tema"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230c1b2e'/%3E%3Ctext x='20' y='26' font-family='Georgia, serif' font-size='17' fill='%23ffffff' text-anchor='middle'%3ELg%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Gentium+Book+Plus:wght@400;700&display=swap">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body data-root=".." data-page="dicionarios">
+  <script src="../js/site.js"></script>
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="brand" href="../">Latín <span>&amp;</span> Grego</a>
-      <nav class="site-nav" aria-label="Principal">
-        <a href="../">Inicio</a>
-        <a href="../lexico/vocabulario/">Vocabulario</a>
-        <a href="../lexico/diccionarios.html" aria-current="page">Dicionarios</a>
-        <a href="../recursos/">Recursos</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="page">
-
-    <h1>Dicionarios</h1>
-    <p class="lead">Dicionarios en liña e en PDF para traducir e consultar a morfoloxía.</p>
-
-    <section class="section">
-      <h2>Latín</h2>
-      <div class="cards">
-        <a class="card" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
-          <strong>Logeion</strong>
-          <p>Lewis &amp; Short, dicionario escolar e frases de exemplo</p>
-          <span class="domain">logeion.uchicago.edu</span>
-        </a>
-        <a class="card" href="https://outils.biblissima.fr/en/collatinus-web/" target="_blank" rel="noopener">
-          <strong>Collatinus</strong>
-          <p>Analizador, dicionario e conxugador</p>
-          <span class="domain">outils.biblissima.fr</span>
-        </a>
-        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=la" target="_blank" rel="noopener">
-          <strong>Perseus Morphology</strong>
-          <p>Análise morfolóxica e dicionario</p>
-          <span class="domain">perseus.tufts.edu</span>
-        </a>
-        <a class="card" href="https://latin-dictionary.net/" target="_blank" rel="noopener">
-          <strong>Latin Dictionary</strong>
-          <p>Dicionario básico en liña</p>
-          <span class="domain">latin-dictionary.net</span>
-        </a>
-        <a class="card" href="./vocabulario/latin/vox_lat.pdf" target="_blank" rel="noopener">
-          <strong>Dicionario de latín</strong>
-          <p>PDF completo (castelán)</p>
-          <span class="domain">PDF</span>
-        </a>
+  <div class="content-area">
+    <main id="main">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Consulta</p>
+          <h1>Dicionarios</h1>
+          <p>Dicionarios en liña e en PDF para traducir e consultar a morfoloxía.</p>
+        </header>
+        <div class="two-col page-body">
+          <section class="latin">
+            <h2 class="col-title">Latín</h2>
+            <div class="glass-card link-list">
+          <a class="link-row" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Logeion</h3><p>Lewis &amp; Short, dicionario escolar e frases de exemplo</p></span>
+            <span class="domain">logeion.uchicago.edu</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://outils.biblissima.fr/en/collatinus-web/" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Collatinus</h3><p>Analizador, dicionario e conxugador</p></span>
+            <span class="domain">outils.biblissima.fr</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=la" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Perseus</h3><p>Análise morfolóxica e dicionario</p></span>
+            <span class="domain">perseus.tufts.edu</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://latin-dictionary.net/" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Latin Dictionary</h3><p>Dicionario básico en liña</p></span>
+            <span class="domain">latin-dictionary.net</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="./vocabulario/latin/vox_lat.pdf">
+            <span class="ref">PDF</span>
+            <span class="link-row-body"><h3>Dicionario de latín</h3><p>PDF completo (castelán)</p></span>
+            <span class="domain"></span>
+          </a>
+            </div>
+          </section>
+          <section class="greek">
+            <h2 class="col-title">Grego</h2>
+            <div class="glass-card link-list">
+          <a class="link-row" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Logeion</h3><p>LSJ, dicionario bilingüe e frases de exemplo</p></span>
+            <span class="domain">logeion.uchicago.edu</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://www.dicciogriego.es/index.php#lemas" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>DiccioGriego</h3><p>Dicionario escolar en español</p></span>
+            <span class="domain">dicciogriego.es</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=greek" target="_blank" rel="noopener">
+            <span class="ref">En liña</span>
+            <span class="link-row-body"><h3>Perseus</h3><p>Análise morfolóxica e dicionario</p></span>
+            <span class="domain">perseus.tufts.edu</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6"/><path d="M20 4 11 13"/></svg>
+          </a>
+          <a class="link-row" href="./vocabulario/vox.pdf">
+            <span class="ref">PDF</span>
+            <span class="link-row-body"><h3>Dicionario de grego clásico</h3><p>PDF completo (castelán)</p></span>
+            <span class="domain"></span>
+          </a>
+            </div>
+          </section>
+        </div>
       </div>
-    </section>
+    </main>
 
-    <section class="section">
-      <h2>Grego</h2>
-      <div class="cards">
-        <a class="card" href="https://logeion.uchicago.edu" target="_blank" rel="noopener">
-          <strong>Logeion</strong>
-          <p>LSJ, dicionario bilingüe e frases de exemplo</p>
-          <span class="domain">logeion.uchicago.edu</span>
-        </a>
-        <a class="card" href="https://www.dicciogriego.es/index.php#lemas" target="_blank" rel="noopener">
-          <strong>DiccioGriego</strong>
-          <p>Dicionario escolar en español</p>
-          <span class="domain">dicciogriego.es</span>
-        </a>
-        <a class="card" href="https://www.perseus.tufts.edu/hopper/morph?l=a&amp;la=greek" target="_blank" rel="noopener">
-          <strong>Perseus Morphology</strong>
-          <p>Análise morfolóxica e dicionario</p>
-          <span class="domain">perseus.tufts.edu</span>
-        </a>
-        <a class="card" href="./vocabulario/vox.pdf" target="_blank" rel="noopener">
-          <strong>Dicionario de grego clásico</strong>
-          <p>PDF completo (castelán)</p>
-          <span class="domain">PDF</span>
-        </a>
-      </div>
-    </section>
-
-  </main>
+    <footer class="site-footer">
+      <p>Departamento de Latín e Grego · Materiais de apoio para o alumnado de 4.º ESO a 2.º BAC.</p>
+    </footer>
+  </div>
 
 </body>
 </html>

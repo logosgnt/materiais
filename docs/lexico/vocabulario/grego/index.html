@@ -3,56 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vocabulario de Grego · Latín e Grego</title>
+  <title>Vocabulario de grego · Latín e Grego</title>
+  <meta name="description" content="Vocabulario de grego.">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("tema"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230c1b2e'/%3E%3Ctext x='20' y='26' font-family='Georgia, serif' font-size='17' fill='%23ffffff' text-anchor='middle'%3ELg%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=Gentium+Book+Plus:wght@400;700&display=swap">
   <link rel="stylesheet" href="../../../css/style.css">
   <link rel="stylesheet" href="../core/vocabulario.css">
 </head>
 
-<body class="vocab-page">
+<body data-root="../../.." data-page="vocab-grego" data-subject="greek">
+  <script src="../../../js/site.js"></script>
 
-  <header class="site-header">
-    <div class="inner">
-      <a class="brand" href="../../../">Latín <span>&amp;</span> Grego</a>
-      <nav class="site-nav" aria-label="Principal">
-        <a href="../../../">Inicio</a>
-        <a href="../" aria-current="page">Vocabulario</a>
-        <a href="../../diccionarios.html">Dicionarios</a>
-        <a href="../../../recursos/">Recursos</a>
-      </nav>
-    </div>
-  </header>
+  <div class="content-area">
+    <main id="main">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="breadcrumb"><a href="../">Vocabulario</a> › Grego</p>
+          <h1>Vocabulario de grego</h1>
+          <p class="lead">Léxico dos textos de Grego I e II. Podes buscar en grego, con letras latinas (logos → λόγος) ou polo significado.</p>
+          <p id="print-info"></p>
+        </header>
 
-  <main class="page">
+        <section class="toolbar glass-card" aria-label="Filtros do vocabulario">
+          <label class="search-wrap">
+            <span class="visually-hidden">Buscar no vocabulario</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
+            <input id="search" type="search" placeholder="Buscar: λόγος, logos, casa…" autocomplete="off" spellcheck="false">
+          </label>
+          <div id="letters" aria-label="Letra inicial"></div>
+          <div class="status">
+            <p id="count" aria-live="polite"></p>
+            <div class="actions">
+              <button id="print-btn" type="button">Imprimir</button>
+              <a href="./vocabulario_grego.pdf">PDF completo</a>
+            </div>
+          </div>
+        </section>
 
-    <p class="crumbs"><a href="../">Vocabulario</a> › Grego</p>
-    <h1>Vocabulario de grego</h1>
-    <p id="print-info"></p>
-    <p class="lead">Listaxe alfabética do vocabulario de curso. Podes buscar en grego, en letras latinas (logos → λογος) ou polo significado.</p>
-
-    <section class="toolbar" aria-label="Filtros do vocabulario">
-      <input id="search" type="search" placeholder="Buscar: λόγος, logos, casa…" autocomplete="off" spellcheck="false" aria-label="Buscar no vocabulario">
-      <div id="letters" aria-label="Letra inicial"></div>
-      <div class="status">
-        <p id="count" aria-live="polite"></p>
-        <div class="actions">
-          <button id="print-btn" type="button">Imprimir</button>
-          <a href="./vocabulario_grego.pdf">PDF completo</a>
-        </div>
+        <div id="results" class="glass-card vocab-list"></div>
       </div>
-    </section>
+    </main>
 
-    <div id="results"></div>
-
-  </main>
-
+    <footer class="site-footer">
+      <p>Departamento de Latín e Grego · Materiais de apoio para o alumnado de 4.º ESO a 2.º BAC.</p>
+    </footer>
+  </div>
   <script>
-    window.VOCABULARIO_CONFIG = {
-      mode: "greek",
-      dataUrl: "./vocabulario_grego.json",
-      cursos: false
-    };
+    window.VOCABULARIO_CONFIG = { mode: "greek", dataUrl: "./vocabulario_grego.json", cursos: false };
   </script>
   <script src="../core/vocabulario.js"></script>
-
 </body>
 </html>

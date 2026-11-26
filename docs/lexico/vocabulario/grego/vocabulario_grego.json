@@ -432,6 +432,10 @@
     "significado": "alpeno (cidade próxima ás Termópilas)"
   },
   {
+    "voz": "Ἀλυάττης",
+    "significado": "Aliates"
+  },
+  {
     "voz": "Ἅλυς, -εως",
     "significado": "Halis (río de Asia Menor)"
   },
@@ -568,6 +572,10 @@
     "significado": "anaxaridas (especie de botíns)"
   },
   {
+    "voz": "ἀναξυρίς, -δος",
+    "significado": "pantalón longo"
+  },
+  {
     "voz": "ἀναπαύομαι",
     "significado": "descansar"
   },
@@ -672,6 +680,10 @@
     "significado": "perf. de ἀνοίγω"
   },
   {
+    "voz": "ἀνέῳξα",
+    "significado": "aor. de ἀνοίγω"
+  },
+  {
     "voz": "ἀνήρ, ἀνδρός",
     "significado": "home varón"
   },
@@ -765,6 +777,10 @@
   },
   {
     "voz": "ἄπαιδος, -ον",
+    "significado": "sen fillos"
+  },
+  {
+    "voz": "ἄπαις, -αιδος",
     "significado": "sen fillos"
   },
   {
@@ -944,6 +960,10 @@
     "significado": "degolar"
   },
   {
+    "voz": "ἀποσφάττω",
+    "significado": "degolar"
+  },
+  {
     "voz": "ἀποσῴζω",
     "significado": "levar san e salvo"
   },
@@ -1089,7 +1109,7 @@
   },
   {
     "voz": "ἄρχω",
-    "significado": "comezar; gobernar (+ xen.); originar; (med.) + inf.: comezar a."
+    "significado": "comezar; gobernar (+ xen.); originar; (med.) + inf.: comezar a.\n1. ἄρχομαι +inf.: comezar a + inf."
   },
   {
     "voz": "ἄρχων, -οντος",
@@ -1280,6 +1300,10 @@
     "significado": "aqueos"
   },
   {
+    "voz": "ἀχαριστία, -ας",
+    "significado": "ingratitude"
+  },
+  {
     "voz": "ἀχάριστος, -ον",
     "significado": "ingrato"
   },
@@ -1420,6 +1444,10 @@
     "significado": "Beocia (rexión ao norte da Ática)"
   },
   {
+    "voz": "Βοιώτιος, -α, -ον",
+    "significado": "Beocio, de Beocia"
+  },
+  {
     "voz": "Βοιωτός, -α, -ον",
     "significado": "beocio, de Beocia"
   },
@@ -1556,6 +1584,10 @@
     "significado": "raza"
   },
   {
+    "voz": "γεραιός, -ά, -όν",
+    "significado": "vello"
+  },
+  {
     "voz": "Γέργιθες, -ων",
     "significado": "Xerxitas, habitantes de Xerxis"
   },
@@ -1625,6 +1657,10 @@
   },
   {
     "voz": "Γορδίας, -ου",
+    "significado": "Gordias"
+  },
+  {
+    "voz": "Γορδίης, -ου",
     "significado": "Gordias"
   },
   {
@@ -1726,6 +1762,10 @@
   {
     "voz": "δέκα",
     "significado": "dez"
+  },
+  {
+    "voz": "δεκαετής, -ές",
+    "significado": "de dez anos"
   },
   {
     "voz": "δέκατος, -η, -ον",
@@ -1888,6 +1928,10 @@
     "significado": "transportar"
   },
   {
+    "voz": "διακόσιοι, -αι, -α",
+    "significado": "douscentos"
+  },
+  {
     "voz": "διαλέγομαι",
     "significado": "falar a (+ dat.), conversar con"
   },
@@ -1920,6 +1964,10 @@
     "significado": "difre, é diferente de (impersoal + xen./dat.)"
   },
   {
+    "voz": "διαφερόντως",
+    "significado": "sobre todo"
+  },
+  {
     "voz": "διαφέρωπυς",
     "significado": "sobre todo"
   },
@@ -1944,6 +1992,10 @@
     "significado": "dar"
   },
   {
+    "voz": "διεξέρχομαι",
+    "significado": "interpretar"
+  },
+  {
     "voz": "διερχόμαι",
     "significado": "interpretar"
   },
@@ -1954,6 +2006,10 @@
   {
     "voz": "διηγέομαι",
     "significado": "relatar"
+  },
+  {
+    "voz": "διίσταμαι",
+    "significado": "separar, dividir"
   },
   {
     "voz": "διΐστημι",
@@ -1973,6 +2029,10 @@
   },
   {
     "voz": "δικάφαλος, -ον",
+    "significado": "de dúas cabezas"
+  },
+  {
+    "voz": "δικέφαλος, -ον",
     "significado": "de dúas cabezas"
   },
   {
@@ -2033,7 +2093,7 @@
   },
   {
     "voz": "δοκέω, δόξω, ἔδοξα, δέδογμαι",
-    "significado": "parecer, crer"
+    "significado": "parecer, crer\n1. δοκεῖ, ἔδοξε (+dat. + infinitivo): parece (ben)"
   },
   {
     "voz": "δόκιμος, -ου",
@@ -2265,7 +2325,7 @@
   },
   {
     "voz": "εἰκός, -ότος",
-    "significado": "verosímil, lóxico\n1. εἰκός ἐστι + inf.: é natural/lóxico que"
+    "significado": "verosímil, lóxico\n1. (εἰκός ἐστι) + infin.: é lóxico que\n1. εἰκός ἐστι + inf.: é natural/lóxico que"
   },
   {
     "voz": "εἴκοσι",
@@ -2358,6 +2418,10 @@
   {
     "voz": "εἴσοδος, -ου",
     "significado": "entrada"
+  },
+  {
+    "voz": "εἰσπίπτω",
+    "significado": "caer sobre"
   },
   {
     "voz": "εἰσπλέω",
@@ -2520,8 +2584,16 @@
     "significado": "fuxir"
   },
   {
+    "voz": "ἐλάα, -ας",
+    "significado": "oliveira"
+  },
+  {
     "voz": "ἔλαβον",
     "significado": "aor. de λαμβάνω"
+  },
+  {
+    "voz": "ἔλαθον",
+    "significado": "aor. de λανθάνω"
   },
   {
     "voz": "ἐλαία, -ας",
@@ -2566,6 +2638,10 @@
   {
     "voz": "Ἐλευσίς, -ῖνος",
     "significado": "eleusis (cidade sagrada próxima a Atenas)"
+  },
+  {
+    "voz": "ἐλεφάντινος, -η, -ον",
+    "significado": "de marfil"
   },
   {
     "voz": "ἐλεφήντινος, -η, -ον",
@@ -2628,6 +2704,14 @@
     "significado": "quedar, permanecer"
   },
   {
+    "voz": "ἔμηνα",
+    "significado": "aor. de μαίνω"
+  },
+  {
+    "voz": "ἐμμένω",
+    "significado": "quedar, permanecer"
+  },
+  {
     "voz": "ἔμμων",
     "significado": "aor. de εἴωθα"
   },
@@ -2686,6 +2770,14 @@
   {
     "voz": "ἐνδύω",
     "significado": "vestir"
+  },
+  {
+    "voz": "ἔνειμα",
+    "significado": "aor. de νέμω"
+  },
+  {
+    "voz": "ἔνειμι, ἐνέσομαι, ἐνῆν",
+    "significado": "estar en"
   },
   {
     "voz": "ἕνεκα",
@@ -2876,6 +2968,10 @@
     "significado": "(+ εἰς ou πρὸς + ac.) Volver, regresar"
   },
   {
+    "voz": "ἐπεί",
+    "significado": "despois que"
+  },
+  {
     "voz": "ἐπειδάν",
     "significado": "(+ subxuntivo) Despois de que"
   },
@@ -2886,6 +2982,10 @@
   {
     "voz": "ἔπειμι",
     "significado": "estar enriba"
+  },
+  {
+    "voz": "ἐπεισβαίνω",
+    "significado": "ir cara"
   },
   {
     "voz": "ἔπειτα",
@@ -2917,11 +3017,31 @@
   },
   {
     "voz": "ἐπί",
-    "significado": "(+ ac.) Cara a; durante (+ xen., dat.) Enriba de; (+ dat.) A continuación de"
+    "significado": "(+ ac.) Cara a; durante (+ xen., dat.) Enriba de; (+ dat.) A continuación de\n1. ἐφ’ ᾧ: a condición de que"
   },
   {
     "voz": "ἐπὶ τούτοις",
     "significado": "nestas condicións"
+  },
+  {
+    "voz": "ἐπιβαίνω",
+    "significado": "(+xen.) montar"
+  },
+  {
+    "voz": "ἐπιβάτης, -ου",
+    "significado": "pasaxeiro"
+  },
+  {
+    "voz": "ἐπιβοηθέω",
+    "significado": "(+dat.) axudar"
+  },
+  {
+    "voz": "ἐπιβουλεύω",
+    "significado": "(+dat.) tramar, maquinar contra"
+  },
+  {
+    "voz": "ἐπιγίγνομαι",
+    "significado": "sobrevir, vir despois"
   },
   {
     "voz": "ἐπίγραμμα, -ατος",
@@ -3044,6 +3164,10 @@
     "significado": "(+ dat.) Intentar; emprender un ataque"
   },
   {
+    "voz": "ἐπιχώριος, -ον",
+    "significado": "do país, indíxena"
+  },
+  {
     "voz": "ἐπίχωρος, -ον",
     "significado": "do país, indíxena"
   },
@@ -3068,12 +3192,20 @@
     "significado": "sete"
   },
   {
+    "voz": "ἐπτόμην",
+    "significado": "aor. de πέτομαι"
+  },
+  {
     "voz": "ἕπτος, -η, -ον",
     "significado": "sétimo"
   },
   {
     "voz": "ἑπτύμην",
     "significado": "aor. de πέτομαι"
+  },
+  {
+    "voz": "ἐπυθόμην",
+    "significado": "aor. de πυνθάνομαι"
   },
   {
     "voz": "ἐράω",
@@ -3132,6 +3264,10 @@
     "significado": "de monte Eritano"
   },
   {
+    "voz": "Ἐρυμάνθιος, -α, -ον",
+    "significado": "Do monte Erimanto"
+  },
+  {
     "voz": "ἔρχομαι, εἶμι, ἦλθον, ἐλήλυθα",
     "significado": "vir, ir"
   },
@@ -3154,6 +3290,10 @@
   {
     "voz": "ἑσπέρα, -ας",
     "significado": "atardecer"
+  },
+  {
+    "voz": "ἑσπόμην",
+    "significado": "aor. de ἕπομαι"
   },
   {
     "voz": "ἔστησα",
@@ -3214,6 +3354,10 @@
   {
     "voz": "ἔτραπον",
     "significado": "aor. de τρέπω"
+  },
+  {
+    "voz": "ἔτρησα",
+    "significado": "aor. de τιτράω"
   },
   {
     "voz": "ἔτρωσα",
@@ -3292,6 +3436,10 @@
     "significado": "ancho"
   },
   {
+    "voz": "Εὐρυσθεύς, -έως",
+    "significado": "Euristeo"
+  },
+  {
     "voz": "Εὐρωπαῖος, -α, -ον",
     "significado": "euristeo"
   },
@@ -3330,6 +3478,14 @@
   {
     "voz": "ἔφαγον",
     "significado": "aor. de ἐσθίω"
+  },
+  {
+    "voz": "ἐφέλκω",
+    "significado": "arrastrar"
+  },
+  {
+    "voz": "ἐφέστιος, -ον",
+    "significado": "protector do fogar"
   },
   {
     "voz": "Ἥφαιστος, -ου",
@@ -3488,6 +3644,10 @@
     "significado": "comandar (+ xen., dat.); considerar (+inf.)"
   },
   {
+    "voz": "ἡδέως",
+    "significado": "docemente"
+  },
+  {
     "voz": "ἤδη",
     "significado": "xa"
   },
@@ -3565,7 +3725,7 @@
   },
   {
     "voz": "ἡμέρα, -ας",
-    "significado": "día\n1. καθ᾽ ἡμέραν: cada día"
+    "significado": "día\n1. καθ’ ἡμέραν: cada día\n1. καθ᾽ ἡμέραν: cada día"
   },
   {
     "voz": "ἥμερος, -ον",
@@ -3637,7 +3797,7 @@
   },
   {
     "voz": "ἡσυχία, -ας",
-    "significado": "tranquilidade\n1. δι᾽ ἡσυχίας: en calma\n2. καθ᾽ ἡσυχίαν: con tranquilidade"
+    "significado": "tranquilidade\n1. δι’ ἡσυχίας: en calma\n2. καθ’ ἡσυχίαν: con tranquilidade\n1. δι᾽ ἡσυχίας: en calma\n2. καθ᾽ ἡσυχίαν: con tranquilidade"
   },
   {
     "voz": "ἥσυχος, -ον",
@@ -3688,6 +3848,10 @@
     "significado": "máis rápido"
   },
   {
+    "voz": "θάσσων, θᾶσσον",
+    "significado": "máis rápido"
+  },
+  {
     "voz": "θαῦμα, -ατος",
     "significado": "maravilla, cousa asombrosa"
   },
@@ -3710,6 +3874,10 @@
   {
     "voz": "θέατρον, -ου",
     "significado": "teatro"
+  },
+  {
+    "voz": "θέλγω",
+    "significado": "enfeitizar"
   },
   {
     "voz": "Θεμιστοκλῆς, -ους",
@@ -3778,6 +3946,10 @@
   {
     "voz": "θῆλυς, -εια, -υ",
     "significado": "feminino"
+  },
+  {
+    "voz": "θήρα, -ας",
+    "significado": "caza"
   },
   {
     "voz": "θηράω",
@@ -3922,6 +4094,10 @@
   {
     "voz": "ἵνα",
     "significado": "(+ subxuntivo / optativo) para que"
+  },
+  {
+    "voz": "Ἰόλη, -ης",
+    "significado": "Iole"
   },
   {
     "voz": "ἱππάζομαι",
@@ -4164,6 +4340,10 @@
     "significado": "estar cansado"
   },
   {
+    "voz": "Κάνη, -ης",
+    "significado": "Cane (monte de Asia Menor)"
+  },
+  {
     "voz": "καπνός, -οῦ",
     "significado": "fume"
   },
@@ -4188,6 +4368,10 @@
     "significado": "froito"
   },
   {
+    "voz": "καρτερός, -ά, -όν",
+    "significado": "forte"
+  },
+  {
     "voz": "Καρχηδόνιος, -α, -ον",
     "significado": "forte"
   },
@@ -4196,8 +4380,12 @@
     "significado": "casandra"
   },
   {
+    "voz": "Κασσάνδρα, -ας",
+    "significado": "Casandra"
+  },
+  {
     "voz": "κατά",
-    "significado": "(+ac.) por...(abaixo); en relación con; (+xen.) desde o alto de\n1. κατὰ γῆν: por terra\n2. κατὰ μέσον: polo medio\n3. κατὰ μίαν ναῦν: en filas dunha nave\n4. κατὰ πόλεις: por cidades, de cidade en cidade\n5. κατὰ τάχος: de presa"
+    "significado": "(+ac.) por...(abaixo); en relación con; (+xen.) desde o alto de\n1. κατ’ ἔτος: cada ano, de ano en ano\n2. κατ’ εἰκός: probablemente\n1. κατὰ γῆν: por terra\n2. κατὰ μέσον: polo medio\n3. κατὰ μίαν ναῦν: en filas dunha nave\n4. κατὰ πόλεις: por cidades, de cidade en cidade\n5. κατὰ τάχος: de presa"
   },
   {
     "voz": "καταβαίνω",
@@ -4230,6 +4418,10 @@
   {
     "voz": "κατάκειμαι",
     "significado": "xacer"
+  },
+  {
+    "voz": "κατακοιμίζω",
+    "significado": "adormecer"
   },
   {
     "voz": "καταλαμβάνω",
@@ -4284,6 +4476,10 @@
     "significado": "esnaquizar"
   },
   {
+    "voz": "κατατέμνω",
+    "significado": "esnaquizar"
+  },
+  {
     "voz": "κατατίθημι",
     "significado": "colocar"
   },
@@ -4304,7 +4500,7 @@
     "significado": "desprezar (+xen.)"
   },
   {
-    "voz": "καταφυγή, -ῆς",
+    "voz": "καταφυγή, -ῆς (ἡ)",
     "significado": "refuxio, asilo"
   },
   {
@@ -4352,11 +4548,11 @@
     "significado": "xacer"
   },
   {
-    "voz": "κεῖνος, -ή, ὄν = ἐκεῖνος",
+    "voz": "κεῖνος, -ή, -ο = ἐκεῖνος",
     "significado": ""
   },
   {
-    "voz": "κελαινός, -ή, ὄν",
+    "voz": "κελαινός, -ή, -όν",
     "significado": "escuro, negro"
   },
   {
@@ -4576,6 +4772,10 @@
     "significado": "(anaco de) carne"
   },
   {
+    "voz": "κρείσσων, -ον",
+    "significado": "máis forte"
+  },
+  {
     "voz": "κρείττων, -ον",
     "significado": "máis forte"
   },
@@ -4672,6 +4872,10 @@
     "significado": "rolar"
   },
   {
+    "voz": "κυλινδέω",
+    "significado": "rolar"
+  },
+  {
     "voz": "Κυλλήνη, -ης",
     "significado": "Cilene"
   },
@@ -4686,6 +4890,10 @@
   {
     "voz": "Κύπρος, -ου, ἡ",
     "significado": "Chipre"
+  },
+  {
+    "voz": "Κυρβασία, -ας",
+    "significado": "gorro persa"
   },
   {
     "voz": "κυρέω",
@@ -4740,6 +4948,10 @@
     "significado": "lacedemonio"
   },
   {
+    "voz": "Λακεδαιμόνιος, -α, -ον",
+    "significado": "Lacedemonio"
+  },
+  {
     "voz": "Λάκων, -ωνος",
     "significado": "laconio, espartano"
   },
@@ -4774,6 +4986,10 @@
   {
     "voz": "λείπω, λείψω, ἔλιπον, λέλοιπα",
     "significado": "deixar, abandonar; (med.) quedar atrás, ser inferior"
+  },
+  {
+    "voz": "Λέρνα, -ης",
+    "significado": "Lerna"
   },
   {
     "voz": "Λερναῖος, -α, -ον",
@@ -5117,7 +5333,7 @@
   },
   {
     "voz": "μέσος, -η, -ον",
-    "significado": "medio\n1. ἐν μέσῳ: no medio de (+xen.)\n2. κατὰ μέσον: polo medio de (+xen.)"
+    "significado": "medio\n1. ἐν μέσῳ (+xen.): no medio de\n2. κατὰ μέσον (+xen.): polo medio de\n1. ἐν μέσῳ: no medio de (+xen.)\n2. κατὰ μέσον: polo medio de (+xen.)"
   },
   {
     "voz": "μεστός, -ή, -όν",
@@ -5146,6 +5362,10 @@
   {
     "voz": "μεταξύ",
     "significado": "entre"
+  },
+  {
+    "voz": "μεταπέμπομαι",
+    "significado": "mandar buscar"
   },
   {
     "voz": "μεταπέμπω",
@@ -5188,6 +5408,10 @@
     "significado": "ningún dos dous"
   },
   {
+    "voz": "Μηδικός, -ή, -όν",
+    "significado": "Médico, de Media"
+  },
+  {
     "voz": "Μῆδος, -ου",
     "significado": "medo, de Media (rexión do imperio persa)"
   },
@@ -5198,6 +5422,10 @@
   {
     "voz": "Μηλίεις, -εως",
     "significado": "de Mélide (rexión da Tesalia)"
+  },
+  {
+    "voz": "Μηλιεύς, -έως",
+    "significado": "De Málide (rexión da Tesalia)"
   },
   {
     "voz": "μῆλον, -ου",
@@ -5270,6 +5498,10 @@
   {
     "voz": "Μινώταυρος, -ου",
     "significado": "minotauro"
+  },
+  {
+    "voz": "μίσγω",
+    "significado": "mesturar"
   },
   {
     "voz": "μισέω",
@@ -5389,6 +5621,10 @@
   },
   {
     "voz": "ναυαρχεύω",
+    "significado": "mandar o exército naval"
+  },
+  {
+    "voz": "ναυαρχέω",
     "significado": "mandar o exército naval"
   },
   {
@@ -5604,6 +5840,10 @@
     "significado": "oitavo"
   },
   {
+    "voz": "ὄδαξ",
+    "significado": "cos dentes"
+  },
+  {
     "voz": "ὅδε, ἥδε, τόδε",
     "significado": "este"
   },
@@ -5708,6 +5948,10 @@
     "significado": "tenda de viño, pousada"
   },
   {
+    "voz": "οἰνοπώλιον, -ου",
+    "significado": "tenda de viño, pousada"
+  },
+  {
     "voz": "οἶνος, -ου",
     "significado": "viño"
   },
@@ -5721,7 +5965,7 @@
   },
   {
     "voz": "οἷος, -α, -ον",
-    "significado": "(tal...) cal"
+    "significado": "(tal...) cal\n1. οἷός τ’ εἰμί: ser capaz\n2. οἷόν τ’ ἐστί: é posible"
   },
   {
     "voz": "οἷός τ᾽ εἰμί",
@@ -5773,7 +6017,7 @@
   },
   {
     "voz": "ὀλίγος, η, ον",
-    "significado": "pouco (adxectivo)\n1. δι᾽ ὀλίγου: pronto, en pouco tempo"
+    "significado": "pouco (adxectivo)\n1. δι’ ὀλίγου: pronto, en pouco tempo\n1. δι᾽ ὀλίγου: pronto, en pouco tempo"
   },
   {
     "voz": "ὀλίγῳ",
@@ -5934,6 +6178,14 @@
   {
     "voz": "ὀργίζω, ὤργισα",
     "significado": "enfadar"
+  },
+  {
+    "voz": "ὀρέγω",
+    "significado": "estender"
+  },
+  {
+    "voz": "ὄρθιος, -ον",
+    "significado": "empinado\n1. ὄρθιος νόμος: canto alto"
   },
   {
     "voz": "ὀρθός, -ή, -όν",
@@ -6312,6 +6564,10 @@
     "significado": "o Partenón"
   },
   {
+    "voz": "παρίσταμαι (+dat.)",
+    "significado": "permanecer preto, soster"
+  },
+  {
     "voz": "παρίστημι",
     "significado": "permanecer preto, soster (+dat.)"
   },
@@ -6352,12 +6608,68 @@
     "significado": "chaira"
   },
   {
+    "voz": "πεζῇ",
+    "significado": "a pé"
+  },
+  {
     "voz": "πεζός, -ή, -όν",
     "significado": "pedestre, de a pé\n1. ὁ πεζός (στρατός): a infantería\n2. πεζῇ: a pé, por terra"
   },
   {
     "voz": "πείθω",
     "significado": "persuadir, convencer; inducir a alguén a facer algo; (voz media/pasiva) obedecer, confiar, deixarse convencer"
+  },
+  {
+    "voz": "πεῖρα, -ας",
+    "significado": "ensaio, intento"
+  },
+  {
+    "voz": "Πειραιεύς, Πειραιῶς, ὁ",
+    "significado": "O Pireo (porto de Atenas)"
+  },
+  {
+    "voz": "πειράω (+med)",
+    "significado": "intentar, probar"
+  },
+  {
+    "voz": "πέλαγος",
+    "significado": "mar"
+  },
+  {
+    "voz": "Πελοποννήσιος, -α, -ον",
+    "significado": "Peloponesio, do Peloponeso"
+  },
+  {
+    "voz": "Πελοπόννησος, -ου, ἡ",
+    "significado": "Peloponeso"
+  },
+  {
+    "voz": "Πέλοψ, -οπος",
+    "significado": "Pélope"
+  },
+  {
+    "voz": "πέμπτος, -η, -ον",
+    "significado": "quinto"
+  },
+  {
+    "voz": "πέμπω",
+    "significado": "enviar"
+  },
+  {
+    "voz": "πένης, -ητος",
+    "significado": "pobre"
+  },
+  {
+    "voz": "πεντακόσιοι, -αι, -α",
+    "significado": "quiñentos"
+  },
+  {
+    "voz": "πέντε",
+    "significado": "cinco"
+  },
+  {
+    "voz": "πεντήκοντα",
+    "significado": "cincuenta"
   },
   {
     "voz": "πέος, -ους",
@@ -6384,6 +6696,10 @@
     "significado": "considerar de grande / grandísima importancia"
   },
   {
+    "voz": "περιαγγέλλω",
+    "significado": "divulgar"
+  },
+  {
     "voz": "περιάγω",
     "significado": "guiar ao redor"
   },
@@ -6402,6 +6718,10 @@
   {
     "voz": "περιέχω",
     "significado": "conter; (med.) agarrarse a (+xen.), pretender"
+  },
+  {
+    "voz": "περιίσταμαι",
+    "significado": "permanecer"
   },
   {
     "voz": "Περικλῆς, -εους",
@@ -6664,6 +6984,10 @@
     "significado": "da guerra, guerreiro"
   },
   {
+    "voz": "πολέμιοι, -ίων",
+    "significado": "os inimigos"
+  },
+  {
     "voz": "πολέμιος, -α, -ον",
     "significado": "hostil, inimigo"
   },
@@ -6764,8 +7088,16 @@
     "significado": "saquear"
   },
   {
+    "voz": "πόρρω",
+    "significado": "adiante"
+  },
+  {
     "voz": "Ποσειδῶν, -ῶνος",
     "significado": "poseidón"
+  },
+  {
+    "voz": "προβαίνω",
+    "significado": "avanzar"
   },
   {
     "voz": "πρόρρω",
@@ -6813,7 +7145,7 @@
   },
   {
     "voz": "που",
-    "significado": "(enclítico) nalgunha parte, dalgunha maneira"
+    "significado": "(enclítico) nalgunha parte, dalgunha maneira\n1. ποῦ γῆς: ¿en que lugar da terra?"
   },
   {
     "voz": "ποῦ",
@@ -7260,6 +7592,10 @@
     "significado": "Escita"
   },
   {
+    "voz": "Σκυθία, -ας",
+    "significado": "Escitia"
+  },
+  {
     "voz": "Σκύλλη, -ης",
     "significado": "Escila"
   },
@@ -7330,6 +7666,10 @@
   {
     "voz": "σποράς, -άδος",
     "significado": "esparcido"
+  },
+  {
+    "voz": "σπουδαῖος, -α, -ον",
+    "significado": "activo, áxil"
   },
   {
     "voz": "σπουδή, -ῆς",
@@ -7412,6 +7752,10 @@
     "significado": "soldado"
   },
   {
+    "voz": "στρατοπεδεύομαι",
+    "significado": "acampar"
+  },
+  {
     "voz": "στρατόπεδον, -ου",
     "significado": "campamento"
   },
@@ -7432,6 +7776,10 @@
     "significado": "odiar"
   },
   {
+    "voz": "Στυμφάλιος, -α, -ον",
+    "significado": "De Estinfalos"
+  },
+  {
     "voz": "Στυμφαλίς, -ίδος",
     "significado": "de Estinfalos"
   },
@@ -7450,6 +7798,10 @@
   {
     "voz": "συγκαλέω",
     "significado": "convocar"
+  },
+  {
+    "voz": "συγχόω",
+    "significado": "cubrir de terra, enterrar"
   },
   {
     "voz": "συγχώνω",
@@ -7588,6 +7940,10 @@
     "significado": "porco, xabarín"
   },
   {
+    "voz": "συφειός, -οῦ",
+    "significado": "cortello"
+  },
+  {
     "voz": "σφάζω, σφάξω, ἔσφαξα, ἔσφαγμαι",
     "significado": "degollar"
   },
@@ -7602,6 +7958,10 @@
   {
     "voz": "σφειός, -οῦ",
     "significado": "cortello"
+  },
+  {
+    "voz": "σφενδονήτης, -ου",
+    "significado": "hondeiro"
   },
   {
     "voz": "σφενδονίτης, -ου",
@@ -7772,11 +8132,19 @@
     "significado": "enxendrar, procrear"
   },
   {
+    "voz": "τεκών, τεκόντος, ὁ",
+    "significado": "pai"
+  },
+  {
     "voz": "τελευταῖος, -α, -ον",
     "significado": "último"
   },
   {
     "voz": "τελευταῖω",
+    "significado": "acabar; morrer"
+  },
+  {
+    "voz": "τελευτάω",
     "significado": "acabar; morrer"
   },
   {
@@ -8324,6 +8692,10 @@
     "significado": "ptia"
   },
   {
+    "voz": "φθίω",
+    "significado": "consumir"
+  },
+  {
     "voz": "φθογγή, -ῆς",
     "significado": "ruído"
   },
@@ -8474,6 +8846,14 @@
   {
     "voz": "φρύγω",
     "significado": "asar"
+  },
+  {
+    "voz": "φρυκτός, -ή, -όν",
+    "significado": "asado"
+  },
+  {
+    "voz": "Φρύξ, -υγός",
+    "significado": "Frixio"
   },
   {
     "voz": "φρυτός, ή, όν",
